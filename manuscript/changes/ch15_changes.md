@@ -1,0 +1,38 @@
+# Chapter 15 — change log
+
+## (a) Formatting fixes
+Split chapter heading joined; learning objectives and key takeaways converted to bullet lists, and a glued takeaway split into two bullets ("...manufacturer-validated combination." / "Choose a cement by..."); PDF line-break hyphens repaired ("resin- bonded", "moisture- control", "well- retained", "etch- and- rinse", "self- cured", "dual- cure", "amine- free", "metal- ceramic", "fitting- surface", "self- adhesive", "long- term", "meta- analysis", "dual- cured"); suspended hyphens "self- or dual-cured" kept; "Part III" line and figure kept; references kept as a numbered list. US spelling: labours → labors, sulphinate → sulfinate, emphasised → emphasized.
+
+## (b) Reference audit (PubMed)
+All 8 original references verified; no bibliographic errors found.
+
+| Old # → New # | Reference | PMID | Status / change |
+|---|---|---|---|
+| 1 → 1 | Pick et al. 2010, Eur J Dent 4(3):314–323 | 20613921 | Verified (no DOI indexed; PMC2897866) |
+| 2 → 2 | Ferracane, Stansbury, Burke 2011, J Oral Rehabil 38(4):295–314 | 21133983 | Verified |
+| 3 → 3 | Radovic et al. 2008, J Adhes Dent 10(4):251–258 | 18792695 | Verified (no DOI indexed). Content mismatch fixed in text, see (d) |
+| 4 → 4 | Suh, Feng, Pashley, Tay 2003, J Adhes Dent 5(4):267–282 | 15008334 | Verified (no DOI indexed) |
+| 5 → 5 | Tay et al. 2003, J Adhes Dent 5(1):27–40 | 12729081 | Verified (no DOI indexed) |
+| 6 → 6 | Manso, Carvalho 2017, Dent Clin North Am 61(4):821–834 | 28886770 | Verified |
+| 7 → 7 | Alvarenga et al. 2024, J Prosthet Dent 132(5):880.e1–880.e8 | 38797576 | Verified |
+| 8 → 9 | Bansal, Taneja, Kumari 2016, J Conserv Dent 19(5):414–418 | 27656058 | Verified; renumbered |
+
+## (c) New references added
+| New # | Reference | PMID / DOI | Sentence supported |
+|---|---|---|---|
+| 8 | Pfister JL, et al. Dent Mater. 2026;42(4):628–635 (RCT, split-mouth, 12 years) | 41402152 / 10.1016/j.dental.2025.12.001 | "...in a 12-year randomized split-mouth trial of CAD-CAM partial ceramic crowns, Kaplan–Meier survival was 36.4% with a self-adhesive resin cement, against 60.7% and 80.8% with a conventional luting composite used with a universal adhesive without and with selective enamel etching ... although only 87 restorations in 35 patients entered the survival analysis [8]." |
+| 10 | Marchionatti AME, et al. Clin Oral Investig. 2025;29(10):476 (RCT, split-mouth, 9 years) | 41003761 / 10.1007/s00784-025-06512-0 | "...in a small 9-year split-mouth RCT (10 participants) of 0.3-mm ceramic laminates ... color change did not differ significantly between the two modes, exceeded the threshold of clinical acceptability in both, and marginal discoloration developed around every veneer [10]." |
+
+Renumbering: old [8] (Bansal) → [9]; in-text "[1,8]" → "[1,9]".
+
+## (d) Text changes
+- Three classes section: "their bond — especially to dentin, and to enamel that has not been separately etched — is generally lower" → "their bond — especially to enamel that has not been separately etched, and in many studies to dentin — is generally lower". Reason: cited ref 3 (Radovic 2008) reports dentin adhesion of self-adhesive cements as "satisfactory and comparable to other multistep resin cements" with enamel the weak link.
+- Cure section: "and they are color-stable, because they contain no self-curing amine to discolor." → "and, because they contain no self-curing amine to discolor, they are expected to be the most color-stable option, although long-term clinical data (see Evidence & controversies) show a smaller advantage than the chemistry suggests." (Ref 10.)
+- Evidence §1: new sentence on the 12-year partial-crown RCT (ref 8).
+- Evidence §3: new closing sentence on the 9-year veneer RCT (ref 10).
+- Key takeaways, last bullet: added "and a 12-year trial of partial ceramic crowns found markedly better survival with them."
+
+## (e) UNVERIFIED / author attention
+- None unverified.
+- Heading "The three classes of resin cement" while the text describes "Two broad families" (plus intermediate variants); wording left unchanged — please reconcile heading, text and figure.
+- Ref 8: PubMed lists the e-pub as Dec 2025; volume 42 is the 2026 volume, so year given as 2026.
