@@ -23,5 +23,5 @@ Runs every 3 months (scheduled task). Last completed update: **2026-11-17** (ful
    and a change-log docx of this quarter's sections only → `output/Bonding_in_Dentistry_change_log_<YYYY-MM>.docx`.
 5. Update `output/AUTHOR_ACTION_ITEMS.md` (remove resolved items, add new ones) and set "Last completed update" above to END.
 6. Commit and push to a new branch `quarterly-update-<YYYY-MM>`. No pull request unless the author asks.
-7. Report to the author in Arabic: counts per chapter (completed epubs, new refs, text changes, retractions),
+7. Report to the author in English: counts per chapter (completed epubs, new refs, text changes, retractions),
    the most important clinical changes, and open decisions.
