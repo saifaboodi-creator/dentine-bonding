@@ -1,0 +1,47 @@
+# Chapter 24 — Bonding in Pediatric Dentistry: change log
+
+## (a) Formatting fixes
+Learning objectives and key takeaways turned into bullet lists. Two glued paragraphs separated ("**Primary enamel.**" had been attached to the section's opening paragraph; "**Glass-ionomer cement.**" to the opening paragraph of "Restoring primary teeth"). Hyphen-space artefacts repaired ("glass- ionomer" ×7, "resin- modified", "moisture- compromised", "etch-and- rinse", "high- viscosity", "resin- based", "six- year-old", page range "286– 297"); suspended hyphen "single- and multiple-surface" kept. Figure line kept in place. No tables or trailing Part title.
+
+## (b) Reference audit: corrections
+
+All 11 original references were found in PubMed and checked.
+
+| Old # | New # | Reference | PMID | Correction |
+|---|---|---|---|---|
+| 1 | 1 | Pires et al., J Adhes Dent 2018 | 29675511 | None |
+| 2 | 2 | Gindri et al., Int J Paediatr Dent 2021 | 33405356 | None |
+| 3 | 3 | Zhao et al., Int J Paediatr Dent 2018 | 28732120 | None |
+| 4 | 4 | Lagarde et al., Int J Paediatr Dent 2020 | 31990108 | None |
+| 5 | 5 | Ahovuo-Saloranta et al., Cochrane 2017 | 28759120 | None |
+| 6 | 6 | Kapoor et al., Evid Based Dent 2023 | 36882497 | Title artefact "resin- based" → "resin-based"; citing sentence corrected (see d) |
+| 7 | 8 | Frencken et al., Br Dent J 2021 | 33883705 | Still "Epub ahead of print": PubMed lists no volume/issue/pages (checked Nov 2026); renumbered |
+| 8 | 10 | Hu et al., Jpn Dent Sci Rev 2022 | 36185501 | Page artefact "286– 297" → "286–297"; renumbered |
+| 9 | 11 | Innes et al., Cochrane 2015 | 26718872 | None; renumbered |
+| 10 | 12 | Mazur et al., Healthcare (Basel) 2023 | 37372913 | None; renumbered |
+| 11 | 13 | Almulhim, JNMA J Nepal Med Assoc 2021 | 34506432 | None; renumbered |
+
+## (c) New references added
+
+| New # | Reference | PMID / DOI | Sentence supported |
+|---|---|---|---|
+| 7 | Kaur N et al. J Indian Soc Pedod Prev Dent. 2025;43(4):457–467 (SR of 13 RCTs) | 41235550 / 10.4103/jisppd.jisppd_371_25 | "...a 2025 systematic review of 13 RCTs in permanent molars likewise found consistently higher retention for resin-based sealants but generally comparable caries-preventive efficacy, leaving glass-ionomer a viable alternative where isolation is difficult [7]." |
+| 9 | Sahebalam R et al. BMC Oral Health. 2025;25(1):1469 (SR and network MA of 68 RCTs) | 41013342 / 10.1186/s12903-025-06832-3 | "...conventional restorations were significantly more successful than ART at 6 and 12 months (odds ratios 2.67 and 2.10), and the Hall technique was the most successful approach at every time point, outperforming both ART and conventional restorations up to 24 months [9]." |
+| 14 | Gizani S et al. Eur Arch Paediatr Dent. 2026. Epub ahead of print (SR) | 42301611 / 10.1007/s40368-026-01221-y | "...mean clinical success of 84% at 12 months and 83% at 36 months, lowest for glass-ionomer cements (53% at 12 months) and highest for laboratory-fabricated ceramic restorations and preformed metal crowns (100% at 18 and 24 months, respectively); heterogeneity and unclear risk of bias precluded meta-analysis and firm recommendations [14]." |
+
+Renumbering map (old → new): 1–6 unchanged; 7→8, 8→10, 9→11, 10→12, 11→13; new refs 7, 9, 14.
+
+## (d) Text changes
+
+| Old | New | Reason |
+|---|---|---|
+| "...is smaller [1], and shortening the etch may help — in a meta-analysis, a reduced etching time..." | "...is smaller [1]. Shortening the etch may help: in a meta-analysis of laboratory studies, a reduced etching time..." | Run-on sentence; study type stated. |
+| "...found that resin-based sealants are retained better than glass-ionomer sealants, though on low-certainty evidence [6]. The practical reading is settled... — so retention, which depends on isolation, matters more than the brand." | "...found that hydrophilic resin-based sealants were retained better than glass-ionomer sealants and similarly to hydrophobic resin-based sealants, on very-low- to low-certainty evidence [6], and a 2025 systematic review... [7]. The practical reading is settled...: resin is retained better where the fissure can be kept dry, while a glass-ionomer sealant appears to protect comparably where it cannot." | Kapoor compared hydrophilic resin sealants specifically, at very-low to low certainty; new SR; "brand" removed (chemistry not brands). |
+| "ART is thus not merely a field expedient but an evidence-supported option on its own merits." | Sahebalam 2025 sentence inserted before it; now "ART is thus an evidence-supported option on its own merits, especially where conventional treatment is not feasible, but not a like-for-like substitute for every conventional restoration." | NMA of 68 RCTs found conventional restorations more successful than ART at 6–12 months. |
+| "...clinical data are sparse [4] —, which is why pragmatic choices..." | "...clinical data are sparse [4] — which is why pragmatic choices..." followed by the Gizani 2026 sentence and "Glass-ionomer, in other words, earns its place as a holding measure rather than a definitive restoration for the MIH molar." | Punctuation; new SR. |
+| Takeaway: "...ART with high-viscosity glass-ionomer, and the Hall technique — are evidence-supported and often as good as or better than conventional restoration in primary molars." | "Minimally invasive, sealing-based approaches are evidence-supported in primary molars: the Hall technique has the highest success of the approaches compared, while ART with high-viscosity glass-ionomer performs close to, though in some analyses below, conventional restoration." | Sahebalam 2025. |
+| Takeaway: "...glass-ionomer interims, and full-coverage crowns..." | "...glass-ionomer interims (not definitive restorations), and full-coverage crowns..." | Gizani 2026. |
+| "[7]"–"[11]" | Renumbered per map. | Renumbering. |
+
+## (e) UNVERIFIED items / for the author's attention
+- None unverified. Note: Frencken et al. 2021 (ref 8) is still listed in PubMed without volume/issue/pages, so it remains "Epub ahead of print"; Gizani et al. 2026 (ref 14) is likewise epub only.
