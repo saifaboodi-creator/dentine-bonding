@@ -37,3 +37,17 @@ Split chapter heading joined into one line; "Enamel and dentin compared" pipe ro
 ## (e) UNVERIFIED items for the author
 - Ref 5 — Boyde A, Bromage TG. "Histology of dental hard tissues", in *Vertebrate Skeletal Histology and Paleohistology* (CRC Press, 2021), Chapter 13. Book chapter, not indexed in PubMed; authorship, chapter number and pages not checked. Please confirm and add the editors (Padian K, Lamm ET, if that is the volume) and page range. It is also used to support a bonding claim (weak self-etch bonds to aprismatic enamel), which a histology chapter may not cover; consider adding a bonding source for that clause.
 - Ref 16 — Schmalz G, Arenholt-Bindslev D, eds. *Biocompatibility of Dental Materials*. Springer, 2009, "Chapter 5, Resin-based composites". Book, not in PubMed; it looks genuine but chapter number, chapter authors and pages need checking.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 14 journal references re-verified in PubMed.
+(c) New references: none (verified candidates listed in `reviews/ch02_review.md`: Vidal 2014 PMID 24356440; Reis 2009 PMID 19363974; Lagarde 2020 PMID 31990108; fluorosis reviews PMIDs 10086925, 2179331).
+(d) Text changes (Round 1, wording restored to the abstracts):
+- Ref 15: "universal adhesives gave lower retention loss than several self-etch strategies" → "universal adhesives and nanocomposites gave lower retention loss than some self-etch strategies" (PMID 42042267).
+- Ref 9: "can give enough retention" → "can probably give enough retention" (PMID 15001284).
+(e) For the author:
+- UNVERIFIED: refs 5 and 16 (books, already open); "more abundant and more readily activated" enzymes in caries-affected dentin [10–12] (same as Ch 11; Vidal 2014 supports "more abundant" only); further items in the review file.
+- Author-decision findings listed in `reviews/ch02_review.md`.
