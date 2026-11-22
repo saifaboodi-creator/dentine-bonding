@@ -41,3 +41,28 @@
 | S7 | "by a thorough 30-second air-water spray [4]" | "..., according to a case report with SEM analysis [4]" | 28459245 |
 
 All re-checked by the orchestrator against the PubMed abstracts. After S2a/S2b, figure p138_414.png still shows leucite at ~60 s (Author item).
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three new independent checkers; all 13 references still match PubMed. Round-1 fixes S1, S2a, S2b, S4, S6, S7 confirmed; S3 and S5 each left a problem (corrected below). Raw 16 → merged 10. Filter done by the orchestrator (abstracts re-read: PMIDs 35227047, 28597007, 31508723, 28708007, 40866239). **10 confirmed: 0 critical, 3 major (1 corrected by SAFE edit F1; 2 Author), 7 minor.** 4 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 52 (round-1 S3) | "because the single-step chemistry is more forgiving of a damp or warm field, it gave higher bond strengths…" — ref 10 found the primer higher under all conditions, laboratory included; lower sensitivity to heat/humidity is a separate finding (A, B, C) | PMID 35227047: "Regardless of the environmental and storage conditions (24 h or TC), MEP showed a significantly higher mean TBS than GBL"; "MEP was less sensitive to environmental influences than GBL" | See F1 | major | SAFE | |
+| R2-2 | Line 78 (round-1 S5) | "only one of five all-in-one products gave durable bonding" — the durable one was the separate silane-plus-phosphate primer (A, B, C) | PMID 28597007: "Monobond Plus, which contains silane and phosphate monomer, showed significantly higher bond strengths"; "Only one of five so-called universal primers and adhesives provided durable bonding" | See F2 | minor | SAFE | |
+| R2-3 | Takeaway (line 88), line 38 | "never longer" / "more is emphatically not better" — refs 1 and 2 found etch time made no difference at 5–10% HF; pressed lithium disilicate bonded best with 10% HF for 60 s (A, B); takeaway also omitted leucite-reinforced CAD ceramic (fixed by F3) | PMID 31508723: "'conditioning time' (p = 0.260) ... did not influence the results"; "for pressed lithium disilicate ceramic, 10% HF for 60 s showed significantly higher bond strength"; PMID 28708007 | Reword to "no longer than recommended" and note the flexural-strength cost [3]; LINKED to round-1 #2 and Ch 16 | major | AUTHOR (leucite part SAFE, F3) | |
+| R2-4 | Lines 50, 52, box | "milder etch than HF", "less aggressively etched", "must be actively rubbed", and the primer's chemistry (fluoride source plus silane) are uncited (A) | Verified candidates: PMID 31432046 (Cardenas 2019, in vitro: HF dissolved more glass matrix; "active and prolonged application" recommended); PMID 30106332 (milder etch, but primer bond strength lower than all HF groups — must be stated if cited) | Cite a verified source or soften | major | AUTHOR | |
+| R2-5 | Line 82, ref 13 | Study type not named; Ch 16 calls it a review of 15 in-vitro studies (B) | PMID 40866239 | See F4 | minor | SAFE | |
+| R2-6 | Line 82, ref 13 | "preserved bond strength" stated more strongly than the per-contaminant results (B) | PMID 40866239 | Report per contaminant | minor | AUTHOR | |
+| R2-7 | Line 80 | "Two meta-analyses [8,9]" — ref 7 (PMID 35282935, MA of in-vitro studies) also found the primer comparable; line 52 cites [7–9] (C) | PMID 35282935 | "Three meta-analyses … [7–9]" | minor | AUTHOR | |
+| R2-8 | Line 52 | "bonds made in the mouth remain lower" — ref 10 simulated oral conditions in an incubator; uncited (A, B) | PMID 35227047 | "under simulated intraoral conditions [10]" | minor | AUTHOR | |
+| R2-9 | Line 40 (round-1 S7) | Sentence hard to read after the label insert (B) | — | Split | minor | AUTHOR | |
+| R2-10 | Change log | Study-type labels logged for refs "10 and 11" — should be 6 and 10 (C) | — | Corrected in the change log | minor | Done | |
+
+### Fixes applied (round 2)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "and because the single-step chemistry is more forgiving of a damp or warm field, it gave higher bond strengths than grit blasting plus primer under simulated intraoral conditions in an in vitro repair study [10]" | "and in an in vitro repair study it gave higher bond strengths than grit blasting plus primer under every simulated condition and was less affected by heat and humidity [10]" | 35227047 |
+| F2 | "indeed only one of five all-in-one products gave durable bonding" | "indeed only one of the five products tested, the separate silane-plus-phosphate primer, gave durable bonding" | 28597007 |
+| F3 | "(around 20 s for lithium disilicate), never longer" | "(around 20 s for lithium disilicate and leucite-reinforced CAD ceramic), never longer" | 31508723 |
+| F4 | "A recent systematic review and network meta-analysis of contaminated lithium disilicate" | "A recent systematic review and network meta-analysis of in-vitro studies on contaminated lithium disilicate" | 40866239 |
