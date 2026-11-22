@@ -56,3 +56,16 @@ All 10 references re-checked against PubMed; bibliographic details correct. Chan
 | Style | Stock phrasing ("Two patterns are worth holding onto", "The honest position is", "the drier the technique…") | Plain wording |
 
 For the author: the "rinse ~15 s" saliva protocol in the table is not stated in the abstract of ref 1; confirm against the full text or a primary source.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 10 references re-verified in PubMed.
+(c) New references: none.
+(d) Text changes (Round 1): eugenol row restated as in ref 2's results (self-etch adhesives only; PMID 17518904); saliva rinse "~15 s" → "10–30 s" (PMID 38574846; resolves the earlier note in this log); relative isolation "better tolerated" → "cheaper" (ref 6 found no difference in pain or behavior; PMID 36217147); blood "usually blocks" → "hinders" infiltration (PMID 40409703); study-type labels for refs 6, 8, 10 (PMIDs 36217147, 42059156, 42850099); ref 9 "same cleaner", compared with water rinsing (PMID 39321102).
+(e) For the author:
+- UNVERIFIED: "re-etch [1]; etched enamel tolerates this well" (not in the ref 1 abstract); affinity / "cannot push aside" mechanism cited to [1] (line 27); handpiece-oil table row (no source).
+- Ref 3 article number: PubMed has none; publisher page gives 26(1):1540 — confirm at proof stage. Ref 10 still Epub ahead of print.
+- Critical/major Author-decision findings in `reviews/ch09_review.md` (primary-molar and NCCL trials generalized to "small, supragingival" restorations; blood "the most damaging" uncited; re-preparation "sometimes" vs "often").
