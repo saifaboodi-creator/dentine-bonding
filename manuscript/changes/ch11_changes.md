@@ -44,3 +44,18 @@ No bibliographic errors found.
 - Ref 8 (de Abreu 2026) is Epub ahead of print; complete volume/pages before press.
 - Ref 14 (3-s etch SR) concerns sound dentin, not CAD; it is now worded that way. Consider whether a CAD-specific source is wanted for the short-etch statement.
 - Chapter 8 is cross-referenced for MMP inhibitors and cross-linkers; check that it now reflects the negative clinical chlorhexidine SR/MA (ref 13).
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 15 references re-verified in PubMed. Ref 8 (de Abreu 2026, PMID 42670772) still Epub ahead of print.
+(c) New references: none.
+(d) Text changes (Round 1, study-type labels only):
+- CAD section: "in laboratory studies, adding a phosphoric-acid etch" → "a 2024 systematic review and meta-analysis of 26 in-vitro studies found that adding a phosphoric-acid etch" [6] (PMID 39633107).
+- Sclerotic dentin section: "in natural NCCLs, aluminum-oxide air abrasion took off" → "in an in-vitro study of extracted premolars with natural NCCLs, aluminum-oxide air abrasion took off" [8] (PMID 42670772).
+(e) For the author:
+- UNVERIFIED: "MMPs and cysteine cathepsins are more abundant and more readily activated than in sound dentin" [3–5] — not in the three abstracts (the same sentence appears in Ch 2).
+- UNVERIFIED: "on sound dentin" for ref 14 — the abstract says "human or bovine dentin".
+- Author-decision findings listed in `reviews/ch11_review.md`.
