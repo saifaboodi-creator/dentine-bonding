@@ -51,3 +51,15 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - Ref 18 (Fu 2026): still Epub ahead of print in PubMed; add volume/issue/pages at proof stage.
 - Ref 15 (Karaduman 2026, BMC Oral Health): PubMed record gives volume 26(1) but no article number; add the e-location number at proof stage.
 - Learning objective/table rank GPDM below 4-MET on chemical-bond stability; note that Fehrenbach 2021 found GPDM adhesives highest in bond strength — text now states this explicitly; author may wish to revisit the ranking wording.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 18 references re-verified in PubMed. Ref 15 article number still absent in PubMed (publisher page: 26(1):1632 — confirm at proof); ref 18 still Epub ahead of print.
+(c) New references: none.
+(d) Text changes (Round 1): GPDM sentence — "(in vitro)" label added for ref 9 (PMID 29716740).
+(e) For the author:
+- UNVERIFIED: "~4-nm periodicity" (cited abstracts give ~3.7 nm in ref 12); spacer-chain hydrolysis claim (uncited).
+- Critical/major Author-decision findings listed in `reviews/ch04_review.md` (nano-layering stated as "the structural reason" for durability, contradicted by refs 7 and 12).

@@ -79,4 +79,5 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Minor: 1 mm remaining-dentin threshold (book only; Ch 12 says 0.5 mm); calcium hydroxide offered as equal to calcium silicate (Ch 12 prefers calcium silicate); "simplest systems … least durable" vs ref 15 (no clinical difference at 6 years); "suppress" pulp-cell function and "especially TEGDMA" stronger than ref 6; elution "first hours to days" (book only).
 - UNVERIFIED: ref 4 (book) and the claims resting only on it; ref 2 figures (25–50% unreacted; viscosity values) not in the abstract.
 - Proof stage: refs 13 and 15 still without article numbers.
+- GPDM table row "weaker, less ordered than MDP": true for the chemical bond (Ch 4 ref 9) but Ch 4 ref 14 (meta-analysis of in-vitro studies) found GPDM adhesives bonded *more* strongly than 10-MDP (p = 0.03); "less ordered" unsupported — qualify (see Ch 4 review).
 - Loop ended after 3 rounds (limit); 3 safe fixes applied.
