@@ -75,3 +75,32 @@ All re-checked by the orchestrator against the PubMed abstracts.
 | S6 | "...zirconia to composite resin and enamel compared with no treatment" | "...zirconia compared with no treatment, especially to enamel or composite resin (microshear tests on dentin showed no significant difference)" | 41076438 |
 | S7 | "HF and silane do nothing" (takeaway 3) | "HF does not etch them and silane does not bond effectively to them" | 22425571 |
 | S8 | "a controlled, light abrasion" | "a controlled, moderate-pressure abrasion" | 25059831 |
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three new independent checkers; all round 1–2 fixes confirmed (two left awkward grammar, logged). All 14 references re-fetched from PubMed: details match, none retracted, no errata. Raw 16 → merged 12. Filter done by the orchestrator. **12 confirmed: 0 critical, 1 major (Author), 11 minor.** 3 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 30 | "Air abrasion also serves a second purpose on any substrate" (removing saliva/try-in contamination) — uncited; glass-ceramics are HF-etched, not air-abraded; ref 14 lists HF, phosphoric acid and cleaners for lithium disilicate; Ch 17 cleans tried-in glass-ceramics with phosphoric acid (A, B) | PMID 40866239 | Limit to oxide ceramics and metals | major | AUTHOR (LINKED Ch 17) | |
+| R3-2 | Line 74 | "silanes reliably promote adhesion" — abstract says "effective" and "not ideal" (A, B, C) | PMID 22425571: "Silanes are effective in enhancing adhesion between resin composite and silica-based ceramics"; "The current silane coupling agents are not ideal" | See F1 | minor | SAFE | |
+| R3-3 | Line 74 | Ref 12 called "a 2025 network meta-analysis" — it is a systematic review and network meta-analysis (A) | PMID 39814646 | See F2 | minor | SAFE | |
+| R3-4 | Line 30 | "50 micrometers" and "50 µm" in the same paragraph (C) | — | See F3 | minor | SAFE | |
+| R3-5 | Lines 34, 40, 46 | Silane "bonds only to silica" / "nothing to react with" — more absolute than ref 5 ("do not bond effectively") and the corrected takeaway (A) | PMID 22425571 | Align wording | minor | AUTHOR | |
+| R3-6 | Clinical box | No step for removing the silica-fluoride residue after HF (Ch 17 calls it a common cause of failure) (A) | ch17.md | Add a cleaning step or cross-reference | minor | AUTHOR | |
+| R3-7 | Line 76 | Phosphoric acid presented as effective for lithium disilicate without noting ref 9 found it did not preserve the zirconia bond (A) | PMID 26833856 | Add the substrate contrast | minor | AUTHOR | |
+| R3-8 | Learning objective 3 | Phosphate monomers needed for "metals" in general; text, box and takeaway 4 say noble metals need thione primers (C) | PMID 10722903 | Say "base metals" | minor | AUTHOR | |
+| R3-9 | Line 42 (round-1 S9) | Opener "In a systematic review…" followed by a general present-tense claim; "plain air abrasion" reads as without MDP (B) | PMID 37274447 | Reword | minor | AUTHOR | |
+| R3-10 | Line 30 | ~150-word sentence; "cleans and roughens without damaging" has no object (B) | — | Split | minor | AUTHOR | |
+| R3-11 | Line 74 (round-2 S6) | "bond strength of zirconia … especially to enamel" names no substrate before "especially" (B) | PMID 41076438 | Reword | minor | AUTHOR | |
+| R3-12 | Whole chapter | Technique named three ways (air-particle, airborne-particle, air abrasion); hyphenation inconsistent (B, C) | — | Standardize | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "silanes reliably promote adhesion" | "silanes effectively promote adhesion" | 22425571 |
+| F2 | "a 2025 network meta-analysis of 21 in-vitro" | "a 2025 systematic review and network meta-analysis of 21 in-vitro" | 39814646 |
+| F3 | "usually around 50 micrometers —" | "usually around 50 µm —" | — (consistency) |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found one new major (Author) item and no critical items. Fixes: 20 in total (round 1: 9, round 2: 8, round 3: 3) — wording, number and study-type corrections to match the cited abstracts; no reference details needed correction. Citations 1..14 in order; figure line intact.
