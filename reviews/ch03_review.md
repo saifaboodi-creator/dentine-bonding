@@ -62,3 +62,21 @@ Seven major findings remain (Author decision / UNVERIFIED / linked). Stop condit
 
 ### End of Round 2
 Critical/major findings remain (Author decisions). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 14 journal references confirmed again (details correct, no retractions; refs 13 and 15 still without article numbers); ref 4 (book) UNVERIFIED. Raw findings 42 (A 12, B 15, C 9 + notes). One checker again rates the BPA paragraph critical; all majors repeat Rounds 1–2. The filter step (done directly by the orchestrator) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 23 vs line 95 | "the simplest systems are … the least durable" vs the 6-year RCT [15], in which the one-step adhesive did not differ significantly from the three-step one | PMID of ref 15 (Souza 2026, Clin Oral Investig) | Qualify as laboratory evidence, or note the clinical result | Minor | Author decision | |
+| R3-2 | Clinical box vs Ch 12 | Calcium hydroxide offered as an equal capping option; Ch 12 (and its guideline [4]) prefer hydraulic calcium silicates | Ch 12; PMID 42017497 | Align with Ch 12 | Minor (major per one checker) | Author decision | |
+| R3-3 | Table GPDM row vs Ch 4 | "weaker, less ordered than MDP" — consistent with Ch 4 (lines 43, 46, 77: no stable Ca salt, "GPDM weaker") | Ch 4 | — | — | Discarded | — |
+
+**Confirmed: 0–1 critical (BPA, repeat), 7 major (repeats), 2 NEW minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining critical/major findings are claims the cited abstracts contradict or do not support (BPA; pulp capping vs ref 7; HEMA prevalence vs refs 8/9; ref 14 scope; ref 13 extended to intact dentin; two-step self-etch omitted) or that rest only on the book [4] — all need the author's wording or new sources.
+- **Fixes made over the loop:** 3 (Round 1): 2 numbers/subjects corrected to the abstracts (ref 13 "30–36-month"; ref 11 "dental patients"); 1 cross-reference format ("Chapter 4", "Chapter 8"). Reference-detail fixes: 0. Epub completions: 0 (refs 13, 15 still without article numbers).
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 03`.
