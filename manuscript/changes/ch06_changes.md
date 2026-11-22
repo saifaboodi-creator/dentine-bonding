@@ -47,3 +47,16 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - Brand names retained in the table "Benchmark" column, the benchmark sentence, the two-step self-etch paragraph, and takeaway 3 (OptiBond FL, Clearfil SE Bond, Scotchbond Universal) because the chapter defines them as the named reference standards and Chapter 27 refers back to them. Author to decide whether to replace with chemistry descriptions per the style rule.
 - Ref 14 (Aydemir 2026): PubMed lists volume 30(10) but no article number; add at proof stage.
 - Ref 15: PubMed epub date is Nov 2025; issue is 2026;42(4) — cited as 2026.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 15 references re-verified in PubMed; ref 14 article number still absent (Europe PMC: 30(10):479 — confirm at proof).
+(c) New references: none.
+(d) Text changes (Round 1, study-type labels): ref 6 "(in vitro)"; ref 8 "a systematic review and meta-analysis of in-vitro studies found that"; ref 9 "in-vitro study"; ref 10 "in vitro" (PMIDs 12554121, 36611983, 12675016, 24847489).
+(e) For the author:
+- UNVERIFIED: "little postoperative sensitivity [4,5]" (no sensitivity result in either abstract); "explicitly discouraged [1]" / "not a new generation [1]" (ref 1 itself uses "newest generation"); pH thresholds attributed to ref 2 (not in its abstract).
+- Correction to an earlier entry in this log: Chapter 27 does not refer back to the benchmark adhesives (see review finding #7).
+- Critical/major Author-decision findings in `reviews/ch06_review.md`.
