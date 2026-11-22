@@ -49,3 +49,17 @@ Post-fix check: citations 1–18 in order and matching the list; figure line int
 
 ### End of Round 1
 One critical and five major findings remain (Author decision). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 18 references re-confirmed (details correct, no retractions or errata; ref 15 still without article number; ref 18 still Epub ahead of print). Raw findings 40 (A 13, B 15, C 15). Every major finding repeats Round 1 (nano-layering as "the structural reason" — rated critical-borderline again; "hydrolytically stable"; zirconia/base-metal/Zr–O–P claim; "Prefer 10-MDP" vs refs 14–16; GPDM ranking; false Ch 7/8 cross-reference). The filter step (done directly by the orchestrator) verified the new item:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 35 | "uniquely among the common functional monomers — it self-assembles into ordered nano-layers" | PMID 23768795 (Yoshihara 2013, in vitro): "on HAp only 10-MDP produced monomer-calcium salts in the form of 'nano-layering', while on dentin all monomers produced 'nano-layering', but with a varying intensity in the order of 10-MDP>6-MHP>2-MEP" | "most intensely among…" and cite PMID 23768795 | Major | Author decision | |
+| R2-2 | Ref 16 (practice-based laboratory dataset) | Study type not named where its result is reported | Ref 16 title: "practice-based standardized dental adhesive testing of immediate dentin shear bond strength" | Name as a laboratory shear-bond dataset | Minor | Author decision (sentence also under R1 #4) | |
+
+**Confirmed: 0–1 critical (repeat), 6 major (5 repeats + 1 NEW), minors as before. Fixes: 0.**
+
+### End of Round 2
+Major findings remain (Author decisions). Stop condition not met → Round 3.
