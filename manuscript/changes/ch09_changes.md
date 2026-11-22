@@ -71,3 +71,45 @@ For the author: the "rinse ~15 s" saliva protocol in the table is not stated in 
 - Critical/major Author-decision findings in `reviews/ch09_review.md` (primary-molar and NCCL trials generalized to "small, supragingival" restorations; blood "the most damaging" uncited; re-preparation "sometimes" vs "often").
 - Round 2 (same day): 4 fixes — Cochrane result "may improve" (PMID 33998662); ref 7 study design named (randomized split-mouth, 96 restorations, 24 patients; PMID 41460847); ref 1 "may recover bond strength" (PMID 38574846); ref 10 crevicular fluid simulated in vitro with human serum (PMID 42850099). New major Author items: "faster and cheaper [5,6]" — ref 5 reports no cost or time data; blood "cannot reliably fix" vs the 2023 systematic review cited in Ch 14 (PMID 37395344), which found water spray plus adhesive reapplication could reverse the loss.
 - Round 3 (same day): 2 fixes — study types named for refs 1 (scoping review of laboratory studies) and 4 (review) (PMIDs 38574846, 40409703); ref 7 "split-mouth" → "within-patient" (PMID 41460847). Loop ended at the 3-round limit. New Author item: figure p072_51.png repeats the open blood-contamination claims and needs redrawing once they are decided.
+
+---
+
+## Review 2026-11-22 (author-approved critical/major findings)
+
+Approved findings applied from `reviews/ch09_review.md`: round 1 #4, #7, #9, #12; round 2 #1, #14. Not applied: round 3 R3-1 (figure). Sources re-read in PubMed on 2026-11-22: PMIDs 33998662, 36217147, 42304356, 38574846, 37395344.
+
+### (a) Formatting
+None.
+
+### (b) Reference corrections
+None. Refs 1–10 unchanged; no renumbering needed (the new reference first appears after ref 10).
+
+### (c) New references
+
+| New # | Reference | PMID / DOI | Sentence supported |
+|---|---|---|---|
+| 11 | Bourgi R, Cuevas-Suarez CE, Devoto W, Monjarás-Ávila AJ, Monteiro P, Kharma K, et al. Effect of contamination and decontamination methods on the bond strength of adhesive systems to dentin: a systematic review. J Esthet Restor Dent. 2023;35(8):1218–1238 (systematic review, 62 bond-strength studies; same entry as Ch 14 ref 2) | 37395344 / 10.1111/jerd.13078 | "A 2023 review of 62 studies of blood or saliva contamination of dentin concluded that any contamination impaired bond strength, but that decontamination with water spray and reapplication of the bonding system could revert the impairment [11]." |
+
+### (d) Text changes
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Table, Blood row: "the most damaging contaminant" | "among the most damaging contaminants" | R1 #7 | No cited source ranks blood against saliva or GCF. |
+| l.37: "Blood is the worst and the least salvageable: … and no decontamination method reliably returns the bond to uncontaminated levels [3,4], so it is prevented rather than corrected." | "Blood is among the most damaging contaminants and the hardest to salvage: … and a 2026 systematic review of in-vitro studies found that no decontamination method reliably returned the bond to uncontaminated levels [3,4] (an earlier systematic review was more optimistic; see Evidence), so it is best prevented rather than corrected." | R1 #7, R2 #14 | Unsourced ranking softened; the no-recovery finding attributed to its source (PMID 42304356) and the disagreeing SR (PMID 37395344) signposted. |
+| l.41: "It is faster and cheaper, and for a small, supragingival, easily accessed restoration it can be adequate [5,6]." | "Trial evidence on where it is adequate is narrow: the dam showed a low-certainty six-month survival advantage for composite restorations of non-carious cervical lesions [5], and cotton-roll isolation was non-inferior, as well as cheaper and quicker, for composite restorations in primary molars [6]; other teeth and restorations have not been tested." | R1 #4, R2 #1 | Refs 5 and 6 studied NCCLs and primary molars only (PMIDs 33998662, 36217147); cost and time now cited to ref 6 only (ref 5: "None of the included studies … reported the direct cost"). |
+| l.49: "rinse thoroughly, dry, and simply re-etch [1]; etched enamel tolerates this well." | "rinse thoroughly and dry [1], then re-etch; etched enamel tolerates this well." | R1 #12 | Ref 1 supports water-spray rinse and air-dry only (PMID 38574846); re-etch and enamel tolerance kept uncited — see (e). |
+| l.51: "**Blood** is the exception that resists salvage:" | "**Blood** is the hardest contaminant to salvage:" | R2 #14 | The two SRs disagree on whether salvage works. |
+| l.51: "…does the most damage [3]. A blood-contaminated bonding surface therefore usually needs re-etching and, often, re-preparation." | "…does the most damage [3]; an earlier systematic review was more optimistic (see Evidence). A blood-contaminated bonding surface therefore usually needs re-etching and reapplication of the adhesive [3], and sometimes re-preparation." | R1 #9, R2 #14 | Text now agrees with the table ("sometimes"); no source settles the frequency of re-preparation. Re-etch and adhesive reapplication from ref 3 (PMID 42304356). |
+| Clinical box: "relative isolation only where a small supragingival margin can be reliably kept dry." | "relative isolation only where the margin can be reliably kept dry (the one trial showing it non-inferior was in primary molars)." | R1 #4 | Limited to what ref 6 studied. |
+| Clinical box: "it is the one you cannot reliably fix." | "it is the hardest to fix." | R2 #14 | Suggested fix; the two SRs disagree. |
+| l.72: "careful relative isolation may perform comparably for many restorations." | "at least in primary molars, careful relative isolation may perform comparably." | R1 #4 | Limited to ref 6's population. |
+| Evidence (new paragraph after "Moisture-tolerant adhesives…") | "**Can blood contamination be reversed?** Two systematic reviews of laboratory bond-strength studies differ. A 2023 review of 62 studies … could revert the impairment [11]. The 2026 review of 15 blood-contamination studies found that decontamination methods improved bonding only partially and that full recovery to uncontaminated levels was not reliably achieved [3]. Neither review includes clinical data, so blood is still best prevented rather than corrected." | R2 #14 | Acknowledges the disagreement between PMID 37395344 and PMID 42304356, stated as the abstracts give them. |
+| Takeaway 2: "blood is the most damaging and the least salvageable." | "blood is among the most damaging and the hardest to salvage." | R1 #7, R2 #14 | As above. |
+| Takeaway 3: "relative isolation can suffice for small supragingival margins but is more easily defeated." | "relative isolation can suffice where the margin can be kept dry (trial evidence so far: primary molars) but is more easily defeated." | R1 #4 | Limited to ref 6's population. |
+| Review Q2: "Rank saliva, blood, and crevicular fluid…" | "Compare saliva, blood, and crevicular fluid…" | R1 #7 | No source gives a ranking. |
+| Review Q3: "When is relative isolation acceptable, and when is a rubber dam clearly preferable?" | "What does the trial evidence show about relative isolation, and in which teeth and restorations was it tested? When is a rubber dam clearly preferable?" | R1 #4 | Question no longer implies a generalization the trials do not support. |
+
+### (e) UNVERIFIED and items not applied
+- **UNVERIFIED:** "then re-etch; etched enamel tolerates this well" (l.49) — not in the ref 1 abstract and no source found in the book; kept as clinical judgment, uncited. Please confirm or supply a source.
+- **Not applied — R3-1, figure p072_51.png:** the image text ("proteins are not removed by rinsing", "Rinsing alone does not restore the surface", "Re-etch, and often re-prepare") cannot be edited and now disagrees with the revised text ("sometimes re-prepare"; two SRs differ on rinsing). Figure line kept in place; the figure needs redrawing to match the revised text.
+- Still open from earlier logs (minor, not approved): affinity / "cannot push aside" mechanism cited to [1]; handpiece-oil row unsourced; ref 3 article number and ref 10 Epub status at proof stage.
