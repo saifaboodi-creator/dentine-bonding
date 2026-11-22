@@ -45,3 +45,29 @@
 | S10 | "with very high heterogeneity [15]" | "with substantial heterogeneity (I² = 95%) [15]" | 40911436 |
 
 All re-checked by the orchestrator against the PubMed abstracts. Not applied: filter S3 (Blatz clause rewrite) — the abstract's "especially" refers to implant-supported restorations and it reports no long-term data on bonded partial-coverage or monolithic zirconia restorations; rewording the clause is left to the author.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three new independent checkers; all 16 references still match PubMed; all round-1 fixes confirmed. Raw 17 → merged 12. Filter done by the orchestrator (abstracts re-read: PMIDs 27083253, 37274447, 42575241, 39188017, 40911436, 28358121, 26189930, 28597007). **12 confirmed: 0 critical, 4 major (Author), 8 minor.** 3 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Lines 54, 82 | Air abrasion linked to later low-temperature degradation — ref 9 found abraded Y-TZP had less monoclinic content than controls after ≥12 h aging; ref 7 has no abrasion data (A, B, C) | PMID 27083253: "after aging for 12h or more, the abraded Y-TZP showed less monoclinic content than the control" | Add the phase result; remove or reword the link; decide with round-1 #1 | major | AUTHOR (LINKED R1 #1) | |
+| R2-2 | Takeaway 3, line 50 | "far more aging-resistant than roughening alone" — ref 6 found roughening also improved durability with non-MDP materials (C) | PMID 37274447: "the application of SA and TSC improved bond durability when a non-MDP cement and a non-MDP primer were used" | Soften; decide with round-1 #3 | major | AUTHOR (LINKED R1 #3) | |
+| R2-3 | Line 38, refs 3, 4 | "stable chemical bonds directly to the zirconium oxide" — Nagaoka also found ionic and hydrogen bonding; Xie is a computational model with a short-term bond test (B) | PMIDs 28358121, 26189930 | Qualify the bond type and the study types | major | AUTHOR | |
+| R2-4 | Box line 70, line 38 | Any MDP universal primer treated as equivalent — Ch 17 ref 7 (Elsayed) found only one of five universal primers/adhesives bonded durably to zirconia (B) | PMID 28597007: "Only one of five so-called universal primers and adhesives provided durable bonding to lithium disilicate and zirconia ceramic" | Add the caveat or a cross-reference to Ch 17 | major | AUTHOR (LINKED Ch 17) | |
+| R2-5 | Line 80, ref 13 | "favorable short-term" results read as if for resin-bonded bridges; abstract gives them for single crowns and inlay-retained FDPs (A, B) | PMID 42575241: "pooled survival and success rates of 98.6% and 97.7% for SCs, and 98.1% and 70.1% for IRFPDs" | See F2 | minor | SAFE | |
+| R2-6 | Line 86, ref 16 | "re-applying the MDP primer both before and after contamination" — the first application is not a re-application (A, B) | PMID 39188017: "MDP primer applied before and after contamination (GMP2)" | See F1 | minor | SAFE | |
+| R2-7 | Line 84, ref 15 | "an experimental alternative" — abstract: "has been proposed as a simplified room-temperature alternative" (C) | PMID 40911436 | See F3 | minor | SAFE | |
+| R2-8 | Line 86, ref 16 | Omits that re-abrasion and sodium hypochlorite matched the control at 24 h before falling after thermocycling (C) | PMID 39188017: "After 24 h of water storage, the highest bond strength was observed in the CON, NaOCl, APA, and GMP2 groups" | Add; decide with round-1 #9 | minor | AUTHOR | |
+| R2-9 | Line 78 | "the evidence tells a consistent story" — conflicts with line 86 (cleaning evidence mixed) (A) | — | Reword | minor | AUTHOR | |
+| R2-10 | Lines 7, 32, 36 | Uncited: bonding "out of reach for years", origin of the "unbondable" reputation, "raising its area and surface energy" (A) | — | Soften or log UNVERIFIED | minor | UNVERIFIED | |
+| R2-11 | Line 86 | Sentence over 40 words before the main clause (A) | — | Split | minor | AUTHOR | |
+| R2-12 | Lines 54, 80, 84, 72 | "air abrasion" / "air-abrasion" inconsistent; "e.g." without comma; "popular" filler (C) | — | Standardize | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "that re-applying the MDP primer both before and after contamination preserved" | "that applying the MDP primer before contamination and again after preserved" | 39188017 |
+| F2 | "with favorable short-term survival and success for restorations bonded after air-abrasion plus MDP" | "with favorable short-term survival and success for single crowns and inlay-retained prostheses bonded after air-abrasion plus MDP" | 42575241 |
+| F3 | "zirconia-specific etchants are an experimental alternative" | "zirconia-specific etchants are a proposed alternative" | 40911436 |
