@@ -68,3 +68,19 @@ Post-fix check: citations 1–15 in order and matching the list; figure line int
 
 ### End of Round 2
 Seven major findings remain (six repeats + new #9), all Author decisions. Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 15 references confirmed again in PubMed (details, numbers, no retractions, no epubs); all cross-references to Chapters 3, 4, 5, 6, 7 and 9 confirmed to cover their topics. Raw findings 39 (A 14, B 12, C 13). Every substantive finding repeats a confirmed Round 1/2 item; the filter step re-checked the only candidate new items directly against the book text:
+- "in-vitro" hyphenated on line 84 — discarded: the book uses "in-vitro" as a compound adjective throughout (e.g. Ch 8, 11, 16, 18, 22) and "in vitro" adverbially; consistent with house style.
+- "Isolate & clean" (table) — discarded: no style rule breached.
+- Refs 4 and 5 reporting results without study type — already covered by Round 2 #2 and #4 (Author decision, because the fix rewrites the claims).
+
+**Confirmed: 0 critical, 6 major, minors as before — 0 NEW. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition (no critical/major findings) was not met.
+- **Why it could not be met:** every remaining major finding is an Author decision (overstatement, sources that do not support the sentence, a confounded trial framed causally). None can be fixed mechanically without judgement about content.
+- **Fixes made over the loop:** 2, both study-type labels (Round 1 #17: ref 9 in vitro; Round 2 #19: ref 7 narrative review). Reference-detail fixes: 0. Epub completions: 0. Number corrections: 0. Consistency fixes: 0.
+- **Majors awaiting the author:** R1 #1–6 (= R2 #1, #3–7) and R2 #9.
+- **Next step:** mark **Approve (Y/N)** in the Round 1 and Round 2 tables, then run `/apply-review 10`, then `/review-loop 10` again.
