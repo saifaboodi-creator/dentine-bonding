@@ -48,3 +48,15 @@ No existing statement was contradicted by the new evidence; the clinical rules (
 - No reference is unverified.
 - Ref 18 (Aydemir 2026): PubMed lists volume 30(10) but no article number; add at proof stage.
 - Clinical box says "≤ 15 s" for dentin etching; ref 16 associates ≥ 15 s with poorly infiltrated hybrid layers. Author may wish to tighten the recommendation (e.g., "well under 15 s") — left unchanged pending author decision, as the evidence is in vitro only.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 18 references re-verified in PubMed; ref 18 article number still absent in PubMed (Europe PMC: 30(10):479 — confirm at proof).
+(c) New references: none.
+(d) Text changes: none (Round 1).
+(e) For the author:
+- UNVERIFIED: "roughly doubling the surface area and energy" [5] (no abstract; the Summitt chapter supports doubling of surface energy only); "microtags contribute most of the retention" (uncited).
+- Author-decision findings in `reviews/ch05_review.md`, incl. the proposed citation fix for "named the hybrid layer" (cite the 1991 paper; swap refs 5 and 6).
