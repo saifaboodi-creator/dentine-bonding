@@ -60,3 +60,16 @@ Joined the heading split over three lines ("Preserving the Resin–Dentin" / "# 
 - **New ref 15 (Souza 2026, Clin Oral Investig 30(6))** — PubMed gives no article number yet. Please add it when it appears (Springer article number).
 - Refs 12, 24 and 25 are still "Epub ahead of print" in PubMed (no volume/pages as of 2026-11-17).
 - Nothing unverifiable or fabricated was found among the existing references.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections (Round 1): ref 7 year 2023 → 2022 (PubMed publication year 2022, vol 10; 2023-01-24 is the e-publication date; PMID 36760752). Correction to the 2026-11-17 entry above, which recorded 2023 as verified.
+(c) New references: none.
+(d) Text changes (Round 1): ref 11 evidence grade "low" → "low to very low" in two places (PMID 42642292); "in-vitro" labels for refs 23, 24, 25 (PMIDs 42425296, 42637608, 42957546); ref 23 effect "at 10 wt%"; ref 25 "suppressed ... preserved higher ... over" → "reduced ... gave higher ... after" (aging lowered bond strength in all groups); ref 5 "artificially induced" caries-affected dentin (PMID 42668588).
+(e) For the author:
+- UNVERIFIED: uncited mechanism claims (chlorhexidine chelation/electrostatic binding; mild self-etch/10-MDP durability advice; carbodiimide "uniquely" preserved) — see `reviews/ch08_review.md` #20.
+- Refs 12, 24, 25 still Epub ahead of print; ref 15 has no article number in PubMed — complete at proof stage.
+- Major Author-decision findings in `reviews/ch08_review.md` (refs 20–22 cited for MMP inhibition/protein-repellent claims not in their abstracts; "reduce recurrent caries" from in-vitro data; ref 7 chairside time; line 68 vs clinical box on what is available today; carbodiimide "strongest approach"; DMSO mechanisms on ref 16; "Proven" mild self-etch/10-MDP and the bond-strength correlation sentence, both LINKED to the Ch 7 review).
