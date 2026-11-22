@@ -60,3 +60,4 @@ No bibliographic errors found.
 - UNVERIFIED: "on sound dentin" for ref 14 — the abstract says "human or bovine dentin".
 - Author-decision findings listed in `reviews/ch11_review.md`.
 - Round 2 (same day): 0 fixes. New Author-decision items: "the modest bonding penalty" (line 82) understates ref 6 ("considerably lower"); the 10-MDP clause on line 37 is uncited (its support is ref 9). New evidence for the author: Vidal 2014 (PMID 24356440, ex vivo) supports "more abundant" MMPs/cathepsins in caries-affected dentin but not "more readily activated".
+- Round 3 (same day): 0 fixes; 1 new minor Author-decision item ("often occluded" in text vs "some occluded" in table, uncited). Loop ended at the 3-round limit with 6 major Author-decision items open (see `reviews/ch11_review.md`).

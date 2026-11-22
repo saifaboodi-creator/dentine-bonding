@@ -83,3 +83,22 @@ Six major findings remain, all Author decisions. Stop condition not met → Roun
 
 ### End of Round 2
 All six majors are repeats of Round 1 and Author decisions; no SAFE edits. Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 15 references confirmed again in PubMed (details correct, no retractions; ref 8 still Epub ahead of print); every number checked matches its abstract (26 studies, 34 µm, 53%, 5-year RCT, 63 studies, 11 trials, Cochrane result, guideline wording). Raw findings 33 (A 11, B 9, C 10 + notes). Every major finding repeats Round 1 #1–6. The filter step re-checked the only candidate new items directly against the chapter:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | CAD para 1 (line 29) vs table "Tubules" row (line 45) | Text: "its tubules are often occluded by acid-resistant mineral"; table: "Variably patent; some occluded". Wording differs, and the line-29 statement is uncited (refs 3–5 concern enzymes) | internal; refs 3–5 abstracts silent on tubule occlusion | Align "often"/"some" and cite or soften (links to R1 #7) | Minor | Author decision | |
+
+Discarded: ref 8 effect "per OCT" classification (B9) — optional precision; the text's statement matches the abstract's result. Repeats (no change): Round 1 #1–15 as listed above.
+
+**Confirmed: 0 critical, 6 major (all repeats), 1 NEW minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition (no critical/major findings) was not met.
+- **Why:** all six major findings are Author decisions — clinical advice (excavation endpoint, adhesive choice, 10-MDP, air abrasion versus bur, longer etching) that its own sources or Chapter 2 contradict or do not support. None can be fixed mechanically.
+- **Fixes made over the loop:** 2, both study-type labels (Round 1: refs 6 and 8). Reference-detail fixes: 0. Epub completions: 0 (ref 8 still unpaginated). Number corrections: 0. Consistency fixes: 0.
+- **Cross-chapter conflict to resolve with Chapter 2:** Ch 11 says prolonged etching of sclerotic dentin is "far less reliable"; Ch 2 (line 90) cites Hamdi 2025 (SR of in-vitro studies, PMID 40987393), which found prolonged phosphoric-acid etching may raise the bond (low-quality evidence), and says Ch 11 agrees.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 11`, then `/review-loop 11` again.
