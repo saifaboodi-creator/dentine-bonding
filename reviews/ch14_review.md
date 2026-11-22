@@ -68,3 +68,20 @@ Post-fix check: citations 1–13 in order and matching the list; figure line int
 
 ### End of Round 2
 One critical (upgraded) and four major findings remain, all Author decisions. Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 13 references confirmed again (details correct, none retracted; ref 7 still Epub ahead of print; ref 13 year still an Author decision). Raw findings 41 (A 13, B 15, C 13). Two of three checkers again rate R1 #1 critical; every substantive finding repeats Rounds 1–2. The filter step re-checked the only candidate new item directly:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Evidence, repair paragraph (refs 12, 13) | The summary "low- to moderate-certainty" is accurate for the overall evidence, but ref 12 rates the evidence for repair specifically as high | PMID 30189230: "high quality evidence for repair and refurbishment and moderate for the sealing technique"; conclusion: "overall moderate quality of evidence" | Optionally state that the repair-specific evidence was rated high in ref 12 and low in the umbrella review [13] | Minor | Author decision (two readings) | |
+| R3-2 | Line 60 vs line 80 | "the operator, not the bottle" vs ref 10's "adhesive protocol emerged as a key prognostic factor" (links R1 minor) | PMID 41159592 | Reword | Minor | Author decision | |
+
+**Confirmed: 1 critical (repeat), 6 major (repeats); 0 NEW substantive. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining critical and major findings are conclusions and emphases that the chapter's own sources contradict or do not support (failure as "a margin problem"; material class; "extends serviceable life"; "isolation matters most"; ref 2 scope; "nearly all … moisture control") — all need the author's wording.
+- **Fixes made over the loop:** 2 — Round 1: Perdigão [5] "depends" → "may depend" (abstract wording); Round 2: ref 9 labeled "retrospective, practice-based". Reference-detail fixes: 0. Epub completions: 0.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 14`.
