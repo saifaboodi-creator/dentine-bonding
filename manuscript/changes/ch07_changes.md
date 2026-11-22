@@ -47,3 +47,16 @@ Joined the split chapter heading ("Hybrid-# Layer Aging" → "Hybrid-Layer Aging
 - **Ref 9 (ISO/TS 11405:2015)** — not indexed in PubMed, so not verifiable with the PubMed tools. Please confirm the edition and title against the ISO catalogue.
 - **Claim attributed to ref 10 (ADM guidance)**: "thermocycling of at least 10,000 cycles (the 500 cycles of the older ISO protocol are considered inadequate)". The PubMed abstract only says that µTBS "after subjecting the specimens to a durability challenge" is the best surrogate. It does not give cycle numbers. Please check the full text to confirm the ≥10,000-cycle figure is stated there (the figure may come from other sources, e.g. Gale & Darvell 1999).
 - No reference looked fabricated, and none was removed.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — refs 1–8 and 10–18 re-verified in PubMed.
+(c) New references: none (verified candidate Malacarne 2006, PMID 16405987, offered to the author for the water-sorption sentence).
+(d) Text changes (Round 1): ref 18 result restated as in the abstract's conclusion (PMID 42042267); ref 14 study type and result named (SR/MA of 11 clinical trials, no difference in retention; PMID 41878562); ref 15 "most" → "many" as in the abstract (PMID 39632207).
+(e) For the author:
+- UNVERIFIED: "thermocycling of at least 10,000 cycles ... 500 cycles of the older ISO protocol" (not in the ref 10 abstract); ISO/TS 11405:2015 content and edition (ref 9, not in PubMed); "chiefly MMP-2, -8, and -9" (not in the abstracts of refs 7, 8).
+- Critical: "Bond-strength values — aged or not — correlate only weakly with clinical outcomes [11]". The full text of ref 11 (read from a third-party copy) reports a significant correlation between aged bond strength and 5-year retention (r = 0.58, p = 0.048). Check against the Dent Mater PDF; same paper is Ch 1 ref 10.
+- Major Author-decision findings in `reviews/ch07_review.md` (mild self-etch "outlasts" etch-and-rinse vs refs 17–18; "perfect seal does not stop it" vs ref 3; refs 3, 4, 12 used beyond what they show; uncited "nearly independent", nanoleakage "tracks bond loss", caries-affected dentin "enzymatically hyperactive").
