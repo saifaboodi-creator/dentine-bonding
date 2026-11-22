@@ -41,6 +41,7 @@ Read this first in every session. It is short on purpose; details live in the fi
 ## Lessons from the author
 <!-- One line per correction, newest last. Format: YYYY-MM-DD — rule. -->
 - 2026-11-17 — Write reports and summaries for the author in English.
+- 2026-11-22 — When work is finished, merge the working branch into `main` without asking (not quarterly-update branches).
 
 ## Commit
-Commit in logical steps on `claude/fervent-cori-cjbmsv` (quarterly updates use their own branch, see `QUARTERLY_UPDATE.md`).
+Commit in logical steps on `claude/fervent-cori-cjbmsv`, then, when a piece of work is finished, fast-forward merge it into `main` and push (no need to ask). Quarterly updates are the exception: they stay on their own `quarterly-update-<YYYY-MM>` branch until the author reviews and merges them (see `QUARTERLY_UPDATE.md`).
