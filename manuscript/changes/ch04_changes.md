@@ -64,3 +64,4 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - UNVERIFIED: "~4-nm periodicity" (cited abstracts give ~3.7 nm in ref 12); spacer-chain hydrolysis claim (uncited).
 - Critical/major Author-decision findings listed in `reviews/ch04_review.md` (nano-layering stated as "the structural reason" for durability, contradicted by refs 7 and 12).
 - Round 2 (same day): 0 fixes. New Author item: "uniquely" nano-layering — on dentin 6-MHP and 2-MEP also nano-layer, less intensely (PMID 23768795, verified).
+- Round 3 (same day): 0 fixes. Loop ended at the 3-round limit.

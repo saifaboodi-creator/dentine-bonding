@@ -63,3 +63,21 @@ One critical and five major findings remain (Author decision). Stop condition no
 
 ### End of Round 2
 Major findings remain (Author decisions). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 18 references confirmed again (details correct, no retractions or errata; ref 15 still without article number; ref 18 still Epub ahead of print). Every cited number checked matches its abstract (ref 11: 8 SRs, 389 studies; ref 14: GPDM p = 0.03; ref 15: 82 studies, 22 adhesives; ref 16: 31,201 tests; ref 17: 98.6%/97.7%). Raw findings 46 (A 15, B 18, C 14). All majors repeat Rounds 1–2. The filter step (done directly by the orchestrator) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 72 (ref 18) | "improves conversion" and the durability gain credited to the photoinitiator switch; per the abstract the gain came from the catechol monomer (adds to R1 #11) | ref 18 abstract | Reword to the abstract's attribution | Minor | Author decision | |
+| R3-2 | "Most universal adhesives are built around 10-MDP" | Uncited | — | Cite or soften | Minor | Author decision | |
+| R3-3 | Ref 14 described as "immediate" bond strength | The chapter does not say "immediate" for ref 14 (the word appears only in ref 16's title) | ch04 line 68; PMID 34456050 | — | — | Discarded | — |
+
+**Confirmed: 0–1 critical (repeat), 5–6 major (repeats), 2 NEW minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining critical/major findings concern how strongly the chapter states nano-layering as a durability mechanism (contradicted by refs 7, 8, 12 and the chapter's own Evidence section), "uniquely" (PMID 23768795), the zirconia/base-metal/Zr–O–P sentence, the firm "Prefer 10-MDP" rule vs refs 14–16, and the unsourced GPDM ranking — all need the author's wording.
+- **Fixes made over the loop:** 1 (Round 1): study-type label for ref 9. Reference-detail fixes: 0. Epub completions: 0 (ref 15 article number, ref 18 still pending in PubMed).
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 04`.

@@ -81,3 +81,11 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Proof stage: refs 13 and 15 still without article numbers.
 - GPDM table row "weaker, less ordered than MDP": true for the chemical bond (Ch 4 ref 9) but Ch 4 ref 14 (meta-analysis of in-vitro studies) found GPDM adhesives bonded *more* strongly than 10-MDP (p = 0.03); "less ordered" unsupported — qualify (see Ch 4 review).
 - Loop ended after 3 rounds (limit); 3 safe fixes applied.
+
+## Chapter 4 — review loop 2026-11-22 (details and Approve column in `reviews/ch04_review.md`)
+- **Critical/major:** nano-layering stated as "the structural reason" MDP interfaces resist breakdown (line 50, takeaway 4; also line 35 "hydrolytically stable … leading explanation") — ref 7 says this "has not been proven yet", ref 8 found the layers "partially degraded by acid attack", ref 12 says sparse nano-layering in commercial adhesives "challenges its clinical effectiveness", and the chapter's own Evidence section (line 66) calls it less settled.
+- Major: (1) "uniquely among the common functional monomers" — on dentin 6-MHP and 2-MEP also nano-layer, less intensely (PMID 23768795, in vitro; verified); (2) base metals, Zr–O–P bonds and "universal adhesives as the standard" [10,11] — sources cover zirconia only; (3) clinical box "Prefer 10-MDP" without qualifier — refs 15 and 16 find the monomer label does not predict bond strength; (4) GPDM row/takeaway 2 ("less durable", ranked below 4-MET) — unsourced; ref 14 found GPDM adhesives bonded more strongly than 10-MDP (p = 0.03); also affects Ch 3's table; (5) "Pure 10-MDP is difficult to synthesize" — not in ref 13; study type not named; (6) false cross-reference: Ch 7 and 8 do not mention nano-layering.
+- Minor: "~4-nm periodicity" not in the cited abstracts (ref 12 gives ~3.7 nm); ref 2 does not report nano-layering; ref 18 "improves conversion" overstated; "Most universal adhesives are built around 10-MDP" uncited; Ch 4 vs Ch 18 on the strength of zirconia clinical evidence; "the brand's chemistry"; repeated "at a stroke".
+- UNVERIFIED: ~4-nm figure; spacer-chain hydrolysis claim.
+- Proof stage: ref 15 article number (publisher: 26(1):1632); ref 18 still Epub ahead of print.
+- Loop ended after 3 rounds (limit); 1 safe fix applied.
