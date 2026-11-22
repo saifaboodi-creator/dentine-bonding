@@ -61,3 +61,4 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - Correction to an earlier entry in this log: Chapter 27 does not refer back to the benchmark adhesives (see review finding #7).
 - Critical/major Author-decision findings in `reviews/ch06_review.md`.
 - Round 2 (same day): 0 fixes. New minor Author items: ref 14 "likewise" partly contradicts ref 13; universal adhesives described only as "mild"; study types for refs 3, 4 (tied to the open overstatement).
+- Round 3 (same day): 0 fixes. Loop ended at the 3-round limit. New minor Author items: clinical box "avoid one-step self-etch" vs universal default; ref 11 cited for a rationale it does not cover.

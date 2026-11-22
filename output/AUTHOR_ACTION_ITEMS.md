@@ -96,3 +96,11 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: enamel etch "30–40%, 15–30 s" and "roughly doubling the surface area and energy" [5] (no abstract; ref 10 gives 32–37%; the Summitt chapter supports doubling of surface energy only).
 - Proof stage: ref 18 article number (Europe PMC: 30(10):479).
 - Loop ended after 3 rounds (limit); 0 fixes applied.
+
+## Chapter 6 — review loop 2026-11-22 (details and Approve column in `reviews/ch06_review.md`)
+- **Critical:** categories table calls three-step etch-and-rinse "most technique-forgiving" — contradicted by line 49 ("technique sensitivity") and ref 3 (PMID 12760693).
+- Major: (1) table "least durable" for one-step self-etch as a class — ref 4 (PMID 25091726) failure rates contradict; (2) "semipermeable membrane" for two-step etch-and-rinse cited to [4] — the idea comes from ref 6 (single-step adhesives); (3) selective etching with mild two-step self-etch "better marginal integrity" [4,5] — ref 5 found only less enamel-margin staining; proposed rewrite in the review file; (4) "little postoperative sensitivity" / "best-documented" [4,5] — not in the abstracts; (5) "best long-term clinical record [3,4]" — ref 4 found glass-ionomers had the lowest failure rate; (6) benchmarks: text says two, table lists three (incl. a universal adhesive; ref 13 says no universal brand is a gold standard) — linked to the brand decision; (7) "Chapter 27 revisits" — Ch 27 does not; (8) the generation crosswalk promised by Ch 1 is missing (linked to Ch 1).
+- Minor: "likewise" joining refs 13 and 14 (ref 14 found no selective-etch retention gain over self-etch); universal adhesives described only as "mild"; network meta-analysis [12] wording slightly broad; "mainstream recommendation / default" stronger than ref 11's "might consider"; uncited dual-cure warning (cross-refer to Ch 15); clinical box "avoid one-step self-etch" vs universal default; ref 11 cited for a rationale it does not cover; brand names (open decision).
+- UNVERIFIED: "little postoperative sensitivity [4,5]"; "explicitly discouraged [1]" / "not a new generation [1]" (ref 1 uses "newest generation"); pH thresholds attributed to ref 2.
+- Proof stage: ref 14 article number (Europe PMC: 30(10):479).
+- Loop ended after 3 rounds (limit); 4 safe fixes applied (study-type labels).

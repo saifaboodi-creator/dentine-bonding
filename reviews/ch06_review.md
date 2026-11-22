@@ -93,3 +93,21 @@ One critical and eight major findings remain (Author decision / UNVERIFIED / lin
 
 ### End of Round 2
 Critical and major findings remain (Author decisions). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 15 references confirmed again (details correct, no retractions; ref 14 still without article number). Raw findings 39 (A 14, B 11, C 13 + notes). All three checkers again rate "most technique-forgiving" critical; every major repeats Rounds 1–2. The filter step (done directly by the orchestrator) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Clinical box | "avoid one-step self-etch" (uncited) sits uneasily with universal adhesives — themselves one-step — being the recommended default | internal | Reconcile the two lines | Minor (major per one checker) | Author decision | |
+| R3-2 | Selective-etch rationale cited to [11] | Ref 11 (meta-analysis of RCTs) reports retention outcomes, not the rationale it is cited for | PMID 35151466 | Re-cite or reword | Minor | Author decision | |
+| R3-3 | "network meta-analysis of 74 RCTs" [12] | Not an error: 74 trials were eligible (retention network 61, marginal adaptation 57) | PMID 42042267 | — | — | Discarded | — |
+
+**Confirmed: 1 critical (repeat), 5–6 major (repeats), 2 NEW minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining critical/major findings are characterizations in the categories table ("most technique-forgiving", "least durable"), claims cited to sources that do not make them (semipermeable membrane [4]; marginal integrity [5]; postoperative sensitivity [4,5]; "generations discouraged" [1]), the benchmark list (brands; ref 13), and the missing Ch 27 content and Ch 1 crosswalk — all need the author's wording or content decisions.
+- **Fixes made over the loop:** 4 (Round 1), all study-type labels (refs 6, 8, 9, 10). One filter-proposed rewrite of the selective-etching sentence [4,5] reclassified as an Author decision (proposed wording in Round 1).
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 06`.
