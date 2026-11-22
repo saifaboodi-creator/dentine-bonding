@@ -59,3 +59,4 @@ No bibliographic errors found.
 - UNVERIFIED: "MMPs and cysteine cathepsins are more abundant and more readily activated than in sound dentin" [3–5] — not in the three abstracts (the same sentence appears in Ch 2).
 - UNVERIFIED: "on sound dentin" for ref 14 — the abstract says "human or bovine dentin".
 - Author-decision findings listed in `reviews/ch11_review.md`.
+- Round 2 (same day): 0 fixes. New Author-decision items: "the modest bonding penalty" (line 82) understates ref 6 ("considerably lower"); the 10-MDP clause on line 37 is uncited (its support is ref 9). New evidence for the author: Vidal 2014 (PMID 24356440, ex vivo) supports "more abundant" MMPs/cathepsins in caries-affected dentin but not "more readily activated".
