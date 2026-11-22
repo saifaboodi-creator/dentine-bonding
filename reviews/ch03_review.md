@@ -45,3 +45,20 @@ Post-fix check: citations 1–15 in order and matching the list; figure line int
 
 ### End of Round 1
 Seven major findings remain (Author decision / UNVERIFIED / linked). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 14 journal references re-confirmed (details correct, none retracted; refs 13 and 15 still without article numbers); ref 4 (book) UNVERIFIED. Numbers in refs 11, 13 and 15 (incl. the Round 1 corrections) match their abstracts. Raw findings 34 (A 11, B 8, C 12 + notes). One checker rates the BPA paragraph **critical** (it contradicts ref 10: systemic exposure "not clear", bis-DMA a product ingredient, release by salivary hydrolysis); the other majors repeat Round 1. The filter step (done directly by the orchestrator) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 87 (BPA; links R1 major) | Upgraded by one checker to critical — the paragraph contradicts its own source | PMID 20819896 | Reword to what ref 10 says (sealants/composites; salivary hydrolysis; absorption unclear) | Critical (per one checker) / Major | Author decision | |
+| R2-2 | Line 93, end of the liners paragraph | "a well-cured adhesive seal over intact dentin needs no routine liner" extends ref 13 (selective caries removal to soft dentin) to intact dentin | PMID 42983131: "after SCR-SD … routine liner placement … may not be necessary" | Limit to dentin left after selective caries removal, or cite the guideline [Ch 12 ref 4] for the general rule | Major | Author decision | |
+| R2-3 | Line 63 (ref 7) | Study type (small 6-week RCT) not named — tied to the open overstatement item | PMID 27803922 | Name it when the sentence is reworded | Minor | Author decision (part of R1 pulp-capping item) | |
+| R2-4 | Table vs line 33 | UDMA labeled "cross-linker" in both — no mismatch | — | — | — | Discarded | — |
+| R2-5 | "MTA-type" | MTA (mineral trioxide aggregate) is a generic material name, not a brand | — | — | — | Discarded | — |
+
+**Confirmed: 0–1 critical (BPA, repeat), 6 major (5 repeats + 1 NEW), minors as before. Fixes: 0.**
+
+### End of Round 2
+Critical/major findings remain (Author decisions). Stop condition not met → Round 3.

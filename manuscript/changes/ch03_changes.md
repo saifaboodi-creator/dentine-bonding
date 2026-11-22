@@ -49,3 +49,4 @@ Note: refs 13 and 15 (Clin Oral Investig) have volume/issue in PubMed but no art
 (e) For the author:
 - UNVERIFIED: ref 4 (book, already open) and the claims resting only on it (gloves "within minutes", 1 mm dentin threshold, elution "first hours to days"); ref 2 figures (25–50% unreacted, viscosity values) not in the abstract.
 - Author-decision findings listed in `reviews/ch03_review.md`.
+- Round 2 (same day): 0 fixes. BPA paragraph upgraded to critical by one checker (contradicts ref 10). New Author item: "over intact dentin needs no routine liner" extends ref 13 (soft dentin after selective removal) to intact dentin.
