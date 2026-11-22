@@ -33,8 +33,8 @@ Discarded by the filter: [8] summary omits optional detail (not an error); title
 
 Post-fix check: citations 1–15 in order of first appearance and matching the list; figure line intact.
 
-### Why the loop stopped after Round 1
-All six remaining major findings are Author decisions (wording, scope, references to add or move), which this loop may not fix. A fresh round would re-find the same majors unchanged, so the stop condition (no critical/major findings) cannot be reached by safe fixes alone; further rounds would only repeat this list. Rounds 2–3 were therefore not run. Re-run `/review-loop 10` after `/apply-review 10`.
+### End of Round 1
+All six remaining major findings are Author decisions; the stop condition was not met. (The loop was first paused here; it was resumed on the author's re-run of `/review-loop 10` with Round 2 below.)
 
 ### Top items for the author
 1. #4 — the 36-month RCT is a product comparison, not proof that short application costs retention.
@@ -42,3 +42,29 @@ All six remaining major findings are Author decisions (wording, scope, reference
 3. #5–6 — "default" for selective etching and "best record" for three-step etch-and-rinse overstate low-certainty or contrary evidence.
 4. #7 — decide whether the hydrophobic coat applies to universal adhesives.
 Overlap with `AUTHOR_ACTION_ITEMS.md`: none for Chapter 10 before this review (the earlier "de Almeida year" item concerns ref 10, which PubMed now lists as J Dent 2026;164:106222 — resolved).
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers (not shown Round 1). All 15 references re-confirmed in PubMed (details correct, none retracted, no epubs). Raw findings 43 → merged 22 → filter discarded 3 → **19 confirmed: 0 critical, 7 major, 12 minor; 15 repeat Round-1 items, 4 NEW.** Classification: 1 SAFE (fixed), 15 Author decision, 3 UNVERIFIED.
+
+Discarded: [8] "two-step etch-and-rinse" / longevity nuance (text matches the abstract's Results; optional); [9] diode-laser focus (optional nuance); ref 11 title punctuation (Vancouver-acceptable).
+
+Repeats of Round 1 (no change in status; see Round 1 table): R1 #1 → R2 #1; #10 → #2; #2 → #3; #3 → #4; #4 → #5 (adds: CIs overlap, no significance test for retention in the abstract); #5 → #6 (adds: [14] study type not named in text; evidence limited to NCCLs); #6 → #7; #9 (part) → #8 (two-step SE "extra durability": [13] partial, in vitro, material-dependent); #7 → #10; #12 → #11 (extended: the intro list at line 23 is a third, different list); #8 → #13; #9 → #14 (acetone and residual-solvent claims are covered in Ch 3 line 51 — a "(Chapter 3)" cross-reference would do); #14–16 → #16–18 (UNVERIFIED; Ch 5 lines 55 and 73 support the dentin etch limit; ref 1 says "water alone can re-expand dried dentin", so "cannot be infiltrated" is too absolute).
+
+### New findings in Round 2
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| 9 | Techniques "Isolation and moisture" (line 57); techniques intro (line 55); Key takeaway 5 | "Getting the substrate's water content wrong defeats an otherwise perfect technique"; "most clinical bond failures trace to one of them … usually desiccation or over-wetting…" — uncited absolute clinical claims that conflict with the chapter's own SR/MA | PMID 39613137: "retention rates and other secondary outcomes were not affected by dentin moisture with a moderate certainty of evidence" | Lab-based wording ("in laboratory studies…"); soften or source the "most clinical failures" claims; align takeaway 5 with line 86 | Major | Author decision | |
+| 12 | Learning objective 5; review question 5 | Objective "Diagnose which step a failed bond most likely came from" and RQ5 "what each failure would look like" — the chapter never describes the signs of each failure | internal | Add a short failure-signs passage (or cross-refer to Ch 14), or reword objective and question | Minor | Author decision | |
+| 15 | Evidence, wet versus dry (line 86) | "mild self-etch and universal systems, which never rinse and re-wet dentin" — inaccurate for universal adhesives in etch-and-rinse mode, which the chapter itself discusses | internal | "…and universal adhesives in self-etch or selective-etch mode, which do not etch and rinse dentin…" | Minor | Author decision | |
+| 19 | Techniques "Protect the enamel margin" (line 67) | [7] cited without study type (book rule 2) | PMID 39476015: "This narrative review…" | Add "according to a narrative review" | Minor | SAFE — fixed | — |
+
+### Fixes applied in Round 2
+| Finding | Old text | New text | PMID |
+|---|---|---|---|
+| 19 | "(beveling has no proven advantage over a butt joint in posterior teeth [7])" | "(beveling has no proven advantage over a butt joint in posterior teeth, according to a narrative review [7])" | 39476015 |
+
+Post-fix check: citations 1–15 in order and matching the list; figure line intact.
+
+### End of Round 2
+Seven major findings remain (six repeats + new #9), all Author decisions. Stop condition not met → Round 3.

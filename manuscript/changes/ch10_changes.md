@@ -58,3 +58,5 @@ No bibliographic errors found. Renumbering follows first appearance after the ne
 - UNVERIFIED: collagen-collapse mechanism attributed to ref 2 (PMID 1517516) — not in abstract.
 - UNVERIFIED: "Check the curing light's output, not just its timer" attributed to ref 6 (PMID 28902241) — not in abstract.
 - 13 Author-decision findings listed in `reviews/ch10_review.md` (Round 1, #1–13).
+- Round 2 (same day): Techniques, "Protect the enamel margin": "(beveling has no proven advantage over a butt joint in posterior teeth [7])" → "(… posterior teeth, according to a narrative review [7])" (study type added; PMID 39476015).
+- Round 2 new Author-decision items: #9 (moisture/"most clinical failures" claims vs ref 11), #12 (objective 5 / review question 5 not covered), #15 ("never rinse" inaccurate for universal adhesives in etch-and-rinse mode). UNVERIFIED items unchanged.
