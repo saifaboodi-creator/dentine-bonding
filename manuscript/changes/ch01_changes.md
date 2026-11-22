@@ -47,3 +47,4 @@ None.
 - UNVERIFIED: the Summitt book chapter named in the Acknowledgement (not in PubMed).
 - Critical/major Author-decision findings listed in `reviews/ch01_review.md`.
 - Round 2 (same day): 0 fixes. New minor Author items: Pfister [11] universal-adhesive arms not significantly different (p = 0.141) not stated; ref 10 study type (tied to the UNVERIFIED claim); interfacial tension not mentioned (optional).
+- Round 3 (same day): 0 fixes. Verified candidate reference for the "correlates only weakly" claim: Heintze 2015 meta-analysis (PMID 25711699). New minor items: resin-tag attribution (Buonocore vs Gwinnett & Matsui in Ch 5); incremental placement vs Ch 13; ref 11 dropout (16 of 48). Loop ended at the 3-round limit.

@@ -58,3 +58,11 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Minor: "unusually well supported" vs the section's own low-certainty conclusion; ref 12 rates repair evidence high (overall moderate); "the operator, not the bottle" vs ref 10; "total-etch" and "commonest"; uncited time course of sensitivity and "often without anesthesia"; takeaways omit debond and incomplete cure; no pointers to Ch 9 and Ch 25; UK spelling "desensitise" inside figure p110_474 (redraw).
 - Ref 13 year: text 2025 (Oper Dent vol 50 = 2025); PubMed date 2026 Feb — confirm with the journal (also used in Ch 25).
 - Loop ended after 3 rounds (limit); 2 safe fixes applied.
+
+## Chapter 1 — review loop 2026-11-22 (details and Approve column in `reviews/ch01_review.md`)
+- **Critical:** line 24 calls the resin bond to etched enamel "largely secondary" and lists wood glue as a bond "in operative dentistry" — contradicts line 26, line 48, review question 2, Ch 5 and ref 1 ("primarily relies on micro-mechanical interaction").
+- **Critical/major:** shrinkage "reasonably well controlled … yields to good technique" (lines 46, 58, takeaways) — ref 5 says contraction stress "remains as a significant clinical concern".
+- Major: (1) "bond strength correlates only weakly with clinical outcomes" [10] — not in ref 10's abstract; verified alternative: Heintze 2015 meta-analysis (PMID 25711699); (2) "generation" system "discouraged … commercial chronology" [8] — not in the abstract (ref 8, an opinion paper, uses "newest generation"); (3) solvents "largely to tune" viscosity [4] — not in the abstract; (4) the "crosswalk in Chapter 6" does not exist; (5) "genuine, hydrolytically stable ionic bonds" overstates in-vitro ref 7; (6) etching "works the same way" as cleaning (wetting paragraph).
+- Minor: "Strategy, not product" overstates ref 12 (NCCL-only); ref 11 universal-adhesive arms not significantly different (p = 0.141), only 16 of 48 patients examined; resin-tag attribution (Buonocore vs Gwinnett & Matsui in Ch 5); incremental placement vs Ch 13; C-factor undefined; repeated phrases; "Acknowledgement" spelling (no settled book form; the brief itself uses it).
+- UNVERIFIED: Summitt book chapter in the Acknowledgement.
+- Loop ended after 3 rounds (limit); 2 safe fixes applied.

@@ -65,3 +65,22 @@ Two critical and five major findings remain (Author decision / UNVERIFIED). Stop
 
 ### End of Round 2
 Major findings remain (repeats; Author decision / UNVERIFIED). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 12 references confirmed again (details correct, no retractions; ref 11 complete as 2026;42(4):628–635). Ref 2 has no abstract in PubMed, so "resin tags" cannot be checked against it. Raw findings 37 (A 12, B 14, C 12). One checker again rates R1 #1 ("largely secondary") critical; R1 #2 (shrinkage vs ref 5) re-raised as major. Every major repeats Round 1. The filter step (done directly by the orchestrator) re-checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 80, ref 10 (links R1 #4) | Verified source for the "correlates only weakly" claim found | PMID 25711699 (Heintze 2015, meta-analysis, Dent Mater 31(4):423–434): "The weak correlation of bond-strength test results with clinical parameters…" — note the first author's industry affiliation. A checker reported, from a secondary source not verified here, that ref 10 itself found a "quite reasonable correlation" with aged bond-strength data | Cite Heintze 2015 (add/replace) and confirm what ref 10 actually concludes from its full text | Major | Author decision | |
+| R3-2 | Line 26 vs Ch 5 | Resin tags credited to Buonocore 1955 [2]; Ch 5 credits Gwinnett & Matsui; ref 2 has no abstract | Ch 5 text | Align attribution across chapters | Minor | Author decision | |
+| R3-3 | Clinical box / line 58 vs Ch 13 | Incremental placement offered to reduce shrinkage stress, which Ch 13 disputes (bulk-fill and incremental perform alike in trials) | Ch 13 Evidence section | Align with Ch 13 | Minor | Author decision | |
+| R3-4 | Line 80, ref 11 | Only 16 of 48 patients were examined clinically at 12 years (adds to R2-1) | PMID 41402152 | Add dropout context | Minor | Author decision | |
+
+**Confirmed: 0–1 critical (repeat), 5 major (repeats), 4 NEW (1 major lead, 3 minor). Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining critical/major findings are a self-contradiction about the enamel bond (line 24), an emphasis the chapter's own source contradicts (shrinkage), and three claims the cited abstracts do not support — all need the author's wording or new references.
+- **Fixes made over the loop:** 2 (Round 1): citation placement; "which is" → "which are". Reference-detail fixes: 0. Epub completions: 0 (none open).
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 1`.
