@@ -71,3 +71,28 @@ All re-checked by the orchestrator against the PubMed abstracts. Not applied: fi
 | F1 | "that re-applying the MDP primer both before and after contamination preserved" | "that applying the MDP primer before contamination and again after preserved" | 39188017 |
 | F2 | "with favorable short-term survival and success for restorations bonded after air-abrasion plus MDP" | "with favorable short-term survival and success for single crowns and inlay-retained prostheses bonded after air-abrasion plus MDP" | 42575241 |
 | F3 | "zirconia-specific etchants are an experimental alternative" | "zirconia-specific etchants are a proposed alternative" | 40911436 |
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three new independent checkers; all 16 references re-fetched from PubMed (match; none retracted, corrected or under an expression of concern); all round 1–2 fixes confirmed. Raw 11 → merged 9. Filter done by the orchestrator (abstracts re-read: PMIDs 42575241, 40911436, 26548872, 37274447, 23455160). **9 confirmed: 0 critical, 1 major (Author, LINKED to round-1 #4), 8 minor.** 2 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Takeaway 2, learning objective 2, box, line 28 | HF and silane "do essentially nothing … skip them" — rules out silica coating plus silane, which refs 5 and 6 support; line 84 reports a nitric–hydrofluoric etchant (A, C) | PMID 26548872 (TSC a "reference pretreatment method"); PMID 37274447; PMID 40911436 | "on uncoated zirconia" / "conventional HF and silane alone"; decide with round-1 #4 | major | AUTHOR (LINKED R1 #4) | |
+| R3-2 | Line 80, ref 13 (round-2 F2) | "favorable" success hides 70.1% for inlay-retained prostheses (B) | PMID 42575241: "98.6% and 97.7% for SCs, and 98.1% and 70.1% for IRFPDs" | See F2 | minor | SAFE | |
+| R3-3 | Line 7 | "counter-intuitive" — US spelling "counterintuitive" (C) | — | See F1 | minor | SAFE | |
+| R3-4 | Line 80, ref 13 | ~80-word sentence; "with" ties the 97.4% resin-bonded FDP figure to the air-abrasion + MDP subgroup (A) | PMID 42575241 | Split | minor | AUTHOR | |
+| R3-5 | Line 54 | ~60-word sentence joins the uncited microcrack claim and ref 8 with ", and" so ref 8 reads as support for strength loss (A) | PMID 23455160 | Split; decide with round-1 #1 | minor | AUTHOR (LINKED R1 #1) | |
+| R3-6 | Line 40, figure | "The diagram sets the two routes side by side" — the figure shows a crossed-out HF + silane box above A→P→C; its C box says "MDP cement" vs caption "composite resin" and line 38 "primer or MDP cement" (A) | — | Align text and caption (figure redraw optional) | minor | AUTHOR | |
+| R3-7 | Title | "and High-Strength Ceramics" — alumina never discussed although refs 2 and 11 cover it (A, C) | PMIDs 25059831, 28876966 | Add a sentence on alumina or retitle | minor | AUTHOR | |
+| R3-8 | Line 24, ref 1 | 4Y/5Y mole-percent and strength details not in the abstract; the abstract's second translucency route (less alumina sintering aid) omitted (B) | PMID 29035694 | Check full text | minor | UNVERIFIED | |
+| R3-9 | Line 80, ref 14 | Trial scope (incisor replacements, 57 patients) not stated (B) | PMID 41761438 | State the scope | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "counter-intuitive" | "counterintuitive" | — (US spelling) |
+| F2 | "…for single crowns and inlay-retained prostheses bonded after air-abrasion plus MDP" | "…(pooled survival and success 98.6% and 97.7% for single crowns, 98.1% and 70.1% for inlay-retained prostheses)" added | 42575241 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and one major Author item linked to an open round-1 finding. Fixes: 15 in total (round 1: 10, round 2: 3, round 3: 2) — wording, number and study-type corrections to match the cited abstracts; no reference details needed correction. Citations 1..16 in order; figure line intact.
