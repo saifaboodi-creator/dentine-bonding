@@ -53,3 +53,17 @@ Note for the applier: #8 (UNVERIFIED, the "doubling" figure) concerns the same s
 
 ### End of Round 1
 Six major findings remain (Author decision / UNVERIFIED / linked). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 18 references re-confirmed (details correct, none retracted; ref 18 still without article number; ref 5 has no abstract). Raw findings 43 (A 12, B 13, C 16 + notes). Every major finding repeats Round 1 (≤ 15 s etch vs ref 16; 1–5 µm vs ref 11; nanoleakage claims vs refs 9/13/14; ref 15 endodontics-only; ref 8 phase separation; "evaporate the solvent fully" vs ref 10 — raised to major by one checker). The filter step (done directly by the orchestrator, as all majors were repeats) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Functional-monomer durability sentence (ref 11) | Generalizes to functional monomers a durability result that, in ref 11 (in vitro), held for 10-MDP; the phenyl-P bond was not hydrolytically stable | PMID 15153451 | Restrict to 10-MDP; name the study type | Major | Author decision | |
+| R2-2 | Enamel etch "30–40%, 15–30 s" [5] | Ref 5 has no abstract; ref 10 gives 32–37% — not a SAFE fix because the figure is cited to ref 5, not ref 10 | PMID 21112620 (ref 10): "32-37% phosphoric acid" | Align with ref 10 or cite it | Minor | Author decision / UNVERIFIED | |
+
+**Confirmed: 0 critical, 6–7 major (6 repeats + 1 NEW), minors as before. Fixes: 0.**
+
+### End of Round 2
+Major findings remain (Author decisions). Stop condition not met → Round 3.

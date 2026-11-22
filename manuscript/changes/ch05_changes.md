@@ -60,3 +60,4 @@ No existing statement was contradicted by the new evidence; the clinical rules (
 (e) For the author:
 - UNVERIFIED: "roughly doubling the surface area and energy" [5] (no abstract; the Summitt chapter supports doubling of surface energy only); "microtags contribute most of the retention" (uncited).
 - Author-decision findings in `reviews/ch05_review.md`, incl. the proposed citation fix for "named the hybrid layer" (cite the 1991 paper; swap refs 5 and 6).
+- Round 2 (same day): 0 fixes. New Author item: functional-monomer durability generalized beyond ref 11 (10-MDP only; phenyl-P not stable). Enamel etch "30–40%" cited to ref 5 (no abstract); ref 10 gives 32–37%.
