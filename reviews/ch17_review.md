@@ -66,3 +66,31 @@ All re-checked by the orchestrator against the PubMed abstracts. After S2a/S2b, 
 | F2 | "indeed only one of five all-in-one products gave durable bonding" | "indeed only one of the five products tested, the separate silane-plus-phosphate primer, gave durable bonding" | 28597007 |
 | F3 | "(around 20 s for lithium disilicate), never longer" | "(around 20 s for lithium disilicate and leucite-reinforced CAD ceramic), never longer" | 31508723 |
 | F4 | "A recent systematic review and network meta-analysis of contaminated lithium disilicate" | "A recent systematic review and network meta-analysis of in-vitro studies on contaminated lithium disilicate" | 40866239 |
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three new independent checkers; all 13 references re-checked in PubMed (match, none retracted; refs 9 and 12 still Epub). Round 1–2 fixes confirmed; F1 left a grammar fault (fixed below). Raw 14 → merged 11; 1 discarded ("in-vitro" at line 82 is the book's adjectival house style). Filter done by the orchestrator (abstracts re-read: PMIDs 35227047, 28597007, 31508723, 24612840, 40866239). **11 confirmed: 0 critical, 3 major (Author; one refines round-1 #2), 8 minor.** 3 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Lines 36, 60 (box), 88 (takeaway) | "around 20 s for lithium disilicate" — ref 1 recommends 5% HF 20 s for the CAD/CAM forms only; pressed lithium disilicate bonded best with 10% HF for 60 s; ref 2 (pressed only) found no time effect (C) | PMID 31508723: "for pressed lithium disilicate ceramic, 10% HF for 60 s showed significantly higher bond strength"; PMID 28708007 | Write "CAD lithium disilicate" and note the pressed exception; decide with round-1 #2 | major | AUTHOR (LINKED R1 #2, R2-3) | |
+| R3-2 | Lines 50, 52, 66, 80, 90 | Self-etching ceramic primers discussed as a class, but refs 7, 9, 10, 12 tested a single formulation (B) | PMIDs 35282935, 42968282, 35227047, 41277834 | Say the evidence comes essentially from one product; LINKED to brand-name decision | major | AUTHOR | |
+| R3-3 | Line 76, ref 11 | "the empirical basis for calling it the gold standard" — Tian 2014 says HF + silane "has become the most widely accepted surface treatment" (qualitative review of 83 lab studies; no pooled comparison); its caveat on lab methods omitted (B, C) | PMID 24612840 | Soften to "most widely accepted" | major | AUTHOR | |
+| R3-4 | Line 52 (round-2 F1) | "it gave higher bond strengths" — "it" reads as "the bond" (A) | — | See F1 | minor | SAFE | |
+| R3-5 | Line 78, ref 6 | "significantly more durable bonding" — abstract reports significance for bond strength, but "more durable bonding" without a test (A, C) | PMID 28597007: "Using a separate primer containg silane and phosphate monomer provides more durable bonding" | See F2 | minor | SAFE | |
+| R3-6 | Line 80, ref 10 | "fell … for every method" — the untreated control had no adhesion at all (A) | PMID 35227047: "For all MEPs and GBLs, TC reduced the mean TBS"; "The NoPT groups showed no adhesion" | See F3 | minor | SAFE | |
+| R3-7 | Line 78 | Same primer described three times in two sentences after S5/F2 (A) | — | Shorten | minor | AUTHOR | |
+| R3-8 | Line 80 | "The same group's meta-analysis" — no clear antecedent (refs 8, 9 from different groups) (A) | — | Name the authors | minor | AUTHOR | |
+| R3-9 | Line 82, ref 13 | Omits that HF re-etching also worked after short-term aging; "lost performance" firmer than "deteriorates over time, potentially compromising" (C) | PMID 40866239 | Add HF; use the abstract's wording | minor | AUTHOR | |
+| R3-10 | Objective, caption, box, takeaway | Zirconia-reinforced lithium silicate introduced at line 24, then dropped ("All four"; "advanced lithium silicate") (B) | — | Align terms | minor | AUTHOR | |
+| R3-11 | Objective 4 / Review Q4 | Ask whether a separate silane "adds to" a universal adhesive; refs 6 and 7 compared a separate primer instead of the adhesive (B) | PMIDs 28597007, 35282935 | Reword | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "and in an in vitro repair study it gave" | "and in an in vitro repair study the self-etching primer gave" | 35227047 |
+| F2 | "provided significantly more durable bonding" | "provided more durable bonding" | 28597007 |
+| F3 | "fell under oral conditions for every method" | "fell under oral conditions for both pretreatment methods" | 35227047 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and three major Author items (one refines round-1 #2). Fixes: 15 in total (round 1: 8, round 2: 4, round 3: 3; two of them corrected earlier loop edits) — wording, number and study-type corrections to match the cited abstracts; no reference details needed correction. Citations 1..13 in order; figure line intact.
