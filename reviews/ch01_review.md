@@ -49,3 +49,19 @@ Post-fix check: citations 1–12 in order and matching the list; figure line int
 
 ### End of Round 1
 Two critical and five major findings remain (Author decision / UNVERIFIED). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 12 references re-confirmed in PubMed (details correct, none retracted, no epubs); Summitt book chapter UNVERIFIED. Raw findings 38 (A 14, B 11, C 13). Every major finding repeats Round 1 (#1 "largely secondary" enamel bond — rated major this round; #3 ref 8 "generations discouraged"; #4 ref 10 "correlate only weakly"; #5 ref 4 solvent viscosity; #9 missing Chapter 6 crosswalk). R1 #2 (shrinkage "reasonably well controlled" vs ref 5) was not re-raised but remains open. The filter step (done directly by the orchestrator, as all majors were repeats) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 80 (Pfister trial, ref 11) | The two universal-adhesive protocols did not differ significantly (p = 0.141); the sentence presents three survival figures without saying so | PMID 41402152 | Add the non-significant comparison | Minor | Author decision | |
+| R2-2 | Line 80 (ref 10) | Study type not named — tied to R1 #4 (UNVERIFIED claim) | PMID 20006379 (review) | Name as a review when the claim is reworded | Minor | Author decision (part of R1 #4) | |
+| R2-3 | Wetting section | Interfacial tension (Young's equation) not mentioned; the surface-energy and contact-angle text is otherwise correct | textbook physics | Optional | Minor | Author decision | |
+| R2-4 | Line 3 | Draft date stamp "Nov 3, 2026" | — | Book-wide (stripped at build) | Minor | Discarded (book-wide convention, removed at build) | — |
+
+**Confirmed: 0 critical this round, 5 major (all repeats), 3 NEW minor. Fixes: 0.**
+
+### End of Round 2
+Major findings remain (repeats; Author decision / UNVERIFIED). Stop condition not met → Round 3.

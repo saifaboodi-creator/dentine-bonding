@@ -46,3 +46,4 @@ None.
 - UNVERIFIED: generation system "discouraged … commercial chronology" [8] (PMID 32030373); bond strength "correlates only weakly" with clinical outcomes [10] (PMID 20006379, abstract gives aim only); solvents "largely to tune" viscosity [4] (PMID 21112620); plus two minor items in `reviews/ch01_review.md`.
 - UNVERIFIED: the Summitt book chapter named in the Acknowledgement (not in PubMed).
 - Critical/major Author-decision findings listed in `reviews/ch01_review.md`.
+- Round 2 (same day): 0 fixes. New minor Author items: Pfister [11] universal-adhesive arms not significantly different (p = 0.141) not stated; ref 10 study type (tied to the UNVERIFIED claim); interfacial tension not mentioned (optional).
