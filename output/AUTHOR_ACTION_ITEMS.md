@@ -89,3 +89,10 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: ~4-nm figure; spacer-chain hydrolysis claim.
 - Proof stage: ref 15 article number (publisher: 26(1):1632); ref 18 still Epub ahead of print.
 - Loop ended after 3 rounds (limit); 1 safe fix applied.
+
+## Chapter 5 — review loop 2026-11-22 (details and Approve column in `reviews/ch05_review.md`)
+- Major: (1) clinical box "≤ 15 s" dentin etch vs ref 16 (≥ 15 s linked to poorly infiltrated hybrid layers) — same rule in Ch 2, 7, 10; (2) hybrid layer "typically 1–5 µm" (text, takeaway) — not in refs 4/6; ref 11 reports a submicron layer for mild self-etch; the text elsewhere says "single micron"; (3) nanoleakage "correlates with degradation … predictor … direct measure" [9,13,14] — not in the abstracts (same claim in Ch 7 line 65); (4) ref 15 covers endodontic nanoleakage only but is generalized; (5) phase separation blamed on "water-rich single-bottle adhesives" — ref 8 blames excess water left on wet-bonded dentin; (6) functional-monomer durability generalized beyond ref 11 (10-MDP stable, phenyl-P not); (7) glass-ionomer "pure chemical bonding without a hybrid layer" — RMGI forms a thin hybrid layer (PMIDs 18800944, 11445212).
+- Minor: "named the hybrid layer [4]" — the term is in ref 6 (proposed fix: cite [4,5] and swap refs 5/6, recorded in the review file); "across sixty years" (≈70 from 1955, 59 from 1967 — wording); "evaporate the solvent fully" vs ref 10 ("nearly impossible"); ref 7 does not state the mild self-etch claim; uncited claims (microtags give most retention; glass-ionomer lower immediate strength; degree of conversion); review question 1 and objective 4.
+- UNVERIFIED: enamel etch "30–40%, 15–30 s" and "roughly doubling the surface area and energy" [5] (no abstract; ref 10 gives 32–37%; the Summitt chapter supports doubling of surface energy only).
+- Proof stage: ref 18 article number (Europe PMC: 30(10):479).
+- Loop ended after 3 rounds (limit); 0 fixes applied.

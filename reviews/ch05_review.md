@@ -67,3 +67,19 @@ Six major findings remain (Author decision / UNVERIFIED / linked). Stop conditio
 
 ### End of Round 2
 Major findings remain (Author decisions). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 18 references confirmed again (details correct, none retracted; ref 18 still without article number). Sentences citing refs 16, 17 and 18 confirmed accurate. Raw findings 41 (A 11, B 12, C 15 + notes). All majors repeat Rounds 1–2. The filter step (done directly by the orchestrator) verified the new item:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Glass-ionomer sentence (ref 12) | "pure chemical bonding without a hybrid layer" — resin-modified glass-ionomers form a (thin) hybrid layer on bur-cut dentin; "lower immediate strength" uncited | PMID 18800944 (in vitro, TEM): RMGI "partially demineralize[d] the dentin surface, resulting in the formation of a hybrid layer"; PMID 11445212 (in vitro): bonding "through hybrid-layer formation" | Qualify: chemical bonding plus a thin hybrid layer (resin-modified types); cite | Major | Author decision | |
+
+**Confirmed: 0 critical, 7 major (6 repeats + 1 NEW), minors as before. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining majors need the author's judgement — the clinical box's "≤ 15 s" dentin etch vs ref 16 (already open since 2026-11-17), the "1–5 µm" hybrid-layer thickness vs ref 11, nanoleakage claims beyond refs 9/13/14/15, phase separation vs ref 8, functional-monomer durability vs ref 11, glass-ionomer "without a hybrid layer", and the enamel-etch figures resting on ref 5 (no abstract).
+- **Fixes made over the loop:** 0. One filter-proposed edit (cite the 1991 paper for "hybrid layer"; swap refs 5 and 6) was reclassified as an Author decision because it adds and renumbers references.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 05`.
