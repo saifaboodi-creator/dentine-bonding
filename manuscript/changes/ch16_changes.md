@@ -37,3 +37,16 @@ No bibliographic errors found. Renumbering: old 1–10 unchanged; old 11 → 13;
 
 ## (e) UNVERIFIED / author attention
 - None unverified. Note: ref 11 (Martins FV) was published online in 2025 but is in the 2026 volume, which is why the text says "recent" and not a year.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 14 references re-verified in PubMed.
+(c) New references: none (verified candidates offered to the author: PMIDs 21519648, 24951390, 33865557, 37233396).
+(d) Text changes (Round 1): leucite-reinforced ceramic etch time 20 s, as ref 1 recommends (text and box; PMID 31508723); "all at 2.8 bar" (PMID 23455160); "low pressure" removed from the box (ref 6: moderate pressure; PMID 25059831); study types for refs 4 and 8 (PMIDs 27083253, 37274447); silane wording as in ref 5 (PMID 22425571); "twelve years later".
+(e) For the author:
+- Critical: "etch time matters [1,2]" and "over-etching degrades lithium disilicate" — refs 1 and 2 found etch time did not affect bond strength at 5–10% HF; "its limitation is durability" for tribochemical coating — ref 8 says it may increase bond durability compared with air abrasion.
+- UNVERIFIED: silane warm-air/heat claim (not in ref 5's abstract); salivary-phosphate mechanism (not in ref 9's abstract).
+- Major Author-decision findings in `reviews/ch16_review.md`.
