@@ -78,3 +78,18 @@ Post-fix check: citations 1–15 in order and matching the list; figure line int
 
 ### End of Round 1
 One critical and eight major findings remain (Author decision / UNVERIFIED / linked). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 15 references re-confirmed (details correct, no retractions or errata; ref 14 still without article number; ref 15 complete as 2026;42(4):567–577 — already so in the list). Raw findings 40 (A 12, B 12, C 17 + notes). Every critical/major finding repeats Round 1 ("most technique-forgiving"; "least durable"; semipermeable membrane [4]; "better marginal integrity" [5]; "little postoperative sensitivity" / "best-documented" [4,5]; Ch 27 cross-reference; two vs three benchmarks). The filter step (done directly by the orchestrator, as all majors were repeats) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 49, "[3,4]" | Study types not named (ref 3 = Buonocore memorial lecture, ref 4 = systematic review) — the sentence is already open as an overstatement ("best long-term clinical record") | refs 3, 4 | Name the study types when the sentence is reworded | Minor | Author decision (part of R1 #10) | |
+| R2-2 | Ref 14 sentence, "likewise" (links R1 #13) | Ref 14 found more retention loss with full etching and no selective-etch retention advantage over self-etch — partly contradicts ref 13 | PMID 42803829 | Replace "likewise"; report ref 14's own result | Minor (major per one checker) | Author decision | |
+| R2-3 | Universal adhesives described only as "mild" | Not all universal adhesives are mild | — | Qualify | Minor | Author decision | |
+
+**Confirmed: 1 critical (repeat), 5 major (repeats), 3 NEW minor. Fixes: 0.**
+
+### End of Round 2
+Critical and major findings remain (Author decisions). Stop condition not met → Round 3.

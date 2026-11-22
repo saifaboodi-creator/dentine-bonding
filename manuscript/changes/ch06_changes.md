@@ -60,3 +60,4 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - UNVERIFIED: "little postoperative sensitivity [4,5]" (no sensitivity result in either abstract); "explicitly discouraged [1]" / "not a new generation [1]" (ref 1 itself uses "newest generation"); pH thresholds attributed to ref 2 (not in its abstract).
 - Correction to an earlier entry in this log: Chapter 27 does not refer back to the benchmark adhesives (see review finding #7).
 - Critical/major Author-decision findings in `reviews/ch06_review.md`.
+- Round 2 (same day): 0 fixes. New minor Author items: ref 14 "likewise" partly contradicts ref 13; universal adhesives described only as "mild"; study types for refs 3, 4 (tied to the open overstatement).
