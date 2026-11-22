@@ -3,7 +3,7 @@
 Read this first in every session. It is short on purpose; details live in the files it points to.
 
 ## What this repository is
-*Bonding in Dentistry* by Saad Saif: a 27-chapter, mixed-level textbook (students, clinicians, postgraduates) on adhesion in restorative dentistry. All chapters were audited and updated on 2026-11-17. The book lives on branch `claude/fervent-cori-cjbmsv` (`main` holds only the README).
+*Bonding in Dentistry* by Saad Saif: a 27-chapter, mixed-level textbook (students, clinicians, postgraduates) on adhesion in restorative dentistry. All chapters were audited and updated on 2026-11-17. The book lives on `main` (merged 2026-11-22) and on the working branch `claude/fervent-cori-cjbmsv`.
 
 ## Layout
 - `manuscript/chNN.md` — chapters (01–27); `manuscript/00_front_matter.md`; figures in `manuscript/figures/`.
