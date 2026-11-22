@@ -62,3 +62,41 @@ Bibliographic corrections: none needed beyond conversion artefacts.
 - Critical/major Author-decision findings in `reviews/ch06_review.md`.
 - Round 2 (same day): 0 fixes. New minor Author items: ref 14 "likewise" partly contradicts ref 13; universal adhesives described only as "mild"; study types for refs 3, 4 (tied to the open overstatement).
 - Round 3 (same day): 0 fixes. Loop ended at the 3-round limit. New minor Author items: clinical box "avoid one-step self-etch" vs universal default; ref 11 cited for a rationale it does not cover.
+
+---
+
+## Review 2026-11-22 (author-approved critical/major findings)
+
+All critical and major findings in `reviews/ch06_review.md` (#1–#9) were approved by the author. Sources re-confirmed in PubMed on 2026-11-22 (PMIDs 12760693, 25091726, 12554121, 20947155, 32030373, 42188379, 41318227, 42042267, 21109301, 35322946).
+
+(a) Formatting: none.
+
+(b) Reference corrections: none.
+
+(c) New references: none. Citation order unchanged (1–15, in order of first appearance, matching the list); no renumbering needed. Figure line `![](figures/p046_400.png)` unchanged.
+
+(d) Text changes
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Table, three-step etch-and-rinse: "Best enamel bond; durable; most technique-forgiving" | "Best enamel bond; most reliable long-term record; time-consuming and technique-sensitive" | #1 (critical) | Ref 3 (PMID 12760693, lecture/review): three-step systems "most reliable in the long-term"; dropping the etch-and-rinse step reduces "technique-sensitivity"; matches line 49 |
+| Table, one-step self-etch: "Simplest and least durable; highly hydrophilic" | "Simplest; most hydrophilic; least predictable as a class (strong versions fail more often)" | #2 | Ref 4 (PMID 25091726, SR): mild one-step AFR 3.6 did not differ from three-step etch-and-rinse; strong one-step 5.4 higher |
+| "combine the primer and resin into one acidic, solvent-rich bottle after etching — simpler, but the blended film behaves as a semipermeable membrane and is less stable over time [4]." | "combine the primer and resin into one solvent-rich, hydrophilic bottle after etching — simpler, but clinically less durable: in a systematic review of cervical-lesion RCTs their annual failure rate was higher than that of three-step systems [4]." | #3 | Membrane concept is from ref 6 (single-step adhesives), not ref 4; ref 4 (SR) gives two-step etch-and-rinse AFR 5.8 vs three-step 3.1; "acidic" uncited and atypical |
+| "has the best-documented durability of any self-etch system and causes little postoperative sensitivity [4,5]." | "has the best-documented durability of any self-etch system: one of the lowest annual failure rates in a systematic review of cervical-lesion RCTs [4] and 97% retention after 8 years in an RCT [5]." | #4 | Neither abstract reports a postoperative-sensitivity result (ref 5 lists it only as an outcome evaluated); clause dropped and logged in (e); study types named; durability now stated as the abstracts give it (ref 4: 2SEa_m AFR 2.5; ref 5: 97%) |
+| "With a mild two-step self-etch adhesive, cervical-lesion trials showed better marginal integrity and less staining but no significant change in retention [4,5]." | "With a mild two-step self-etch adhesive, an 8-year RCT found significantly less superficial marginal discoloration at enamel with selective etching, only a minor, nonsignificant effect on small marginal defects, and the same retention (97%) with and without it [5]; a systematic review of cervical-lesion RCTs found that selective enamel etching did not significantly influence the retention of self-etch adhesives [4]." | #5 | Review edit S1; ref 5 (RCT): only superficial marginal discoloration differed significantly (p = 0.01); ref 4 (SR): selective etching did not significantly influence retention |
+| "the gentler, more durable dentin bond of mild self-etch" | "the gentler dentin bond of mild self-etch, whose interfaces degrade less in laboratory aging (Chapter 7)" | shared wording 2 (with #4/#5) | Mild self-etch durability limited to the laboratory level, as agreed across chapters; the clinical counter-evidence (7.5-year RCT [15], PMID 41318227; SR/NMA [12], PMID 42042267) is already given in this chapter |
+| Table Benchmark column, universal row: "Scotchbond Universal" | "—" | #6 | Ref 13 (PMID 42188379, SR of 21 RCTs): "no UA brand showed consistent superiority to be considered a gold standard"; ref 1 nominates two gold standards (E&R and SE) |
+| Objective: "Name the five working categories and their clinical benchmarks." | "Name the five working categories and the two clinical benchmarks." | #6 | Matches text and takeaway (two benchmarks). Other brand names left (open brand decision, minor #18) |
+| "(Chapter 27 revisits whether they still deserve that status)." | "(Chapter 27 explains why new adhesives are ranked against such reference adhesives)." | #7 | Ch 27 does not discuss the two benchmarks; it does explain ranking against "a known reference adhesive" (ch27 lines 44, 80, 96, 121) |
+| "The scheme is now explicitly discouraged, and for good reason: it is a commercial chronology, not a scientific classification [1]." | "The scheme is a commercial chronology rather than a scientific classification; the internationally accepted classification is by interaction with the tooth [1]." | #9 | Ref 1 abstract (PMID 32030373, opinion paper) supports only "the worldwide accepted classification ... into etch&rinse (E&R) and self-etch (SE) adhesives"; it does not say the generation scheme is discouraged |
+| "Although discouraged in the literature, “generations” survive" | "Although replaced in the literature by the interaction-based classification, “generations” survive" | #9 | Same unsupported "discouraged" claim |
+| "best understood not as a new generation but as a mild self-etch system packaged for flexibility [1]." | "...packaged for flexibility." ([1] removed) | #9 | Ref 1 itself calls universal adhesives "the newest generation"; kept as the book's own interpretation |
+| Objective 1 "is discouraged"; takeaway 1 "and is discouraged"; Review Q1 "is discouraged" | "has been replaced" (all three) | #9 | Consistency with the softened text |
+| — | (no change in Ch 6) | #8 | Crosswalk promise is being removed in Ch 1 by the Ch 1 agent; no crosswalk added here |
+
+(e) UNVERIFIED and items not applied
+- UNVERIFIED (dropped, not deleted silently): "causes little postoperative sensitivity [4,5]" — no sensitivity result in either abstract; ref 5 full text not available in PMC. Author may restore it if the full text of ref 5 (PMID 20947155) reports it.
+- UNVERIFIED (softened): "explicitly discouraged [1]" — not in the ref 1 abstract; full text not checked. Linked to the same open item in Ch 1.
+- Finding #8 not applied in Ch 6: handled in Ch 1 (crosswalk promise removed there).
+- Still open from the review: pH thresholds attributed to ref 2 (#17, minor, UNVERIFIED); brand names in the table, benchmark sentence, two-step self-etch paragraph and takeaway 3 (#18, minor, open brand decision); ref 14 article number (proof stage).
+- Correction to section (e) of the 2026-11-17 entry: "Chapter 27 refers back to them" is false — Chapter 27 does not discuss the benchmark adhesives; the cross-reference now points to its general principle of ranking against reference adhesives (#7).
