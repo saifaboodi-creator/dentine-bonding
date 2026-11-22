@@ -38,3 +38,21 @@ Rebuilt the contaminant table, which had cells broken and interleaved across lin
 - **New ref 3 (Katebi 2026, BMC Oral Health 26(1))** — PubMed gives no article number yet. Please add it (BMC e-location number).
 - Ref 10 (Tu 2026) is still "Epub ahead of print" in PubMed.
 - Nothing unverifiable or fabricated was found among the existing references.
+
+---
+
+## Review pass — 2026-11-22 (accuracy, consistency, style)
+
+All 10 references re-checked against PubMed; bibliographic details correct. Changes:
+
+| Location | Problem | Fix |
+|---|---|---|
+| "Why isolation is a bonding decision" ¶1 | "Contamination does not weaken the bond" contradicted the table ("markedly reduces bond") | Reworded: contamination lowers bond strength *and* replaces the interface |
+| same, ¶2 | Cross-reference "Chapters 3 and 7": Ch 7 does not discuss postoperative sensitivity | Now "Chapter 3 … (Chapter 14 deals with its management)"; removed third repetition of "first step, not preamble" |
+| Table, eugenol row | Mechanism only; ref 2's actual finding not stated | Added: prior ZOE temporization lowered dentin bond, most with self-etch adhesives (in vitro) [2] |
+| Evidence ¶1 (Cochrane, ref 5) | Six-month benefit stated as general; it comes from 2 trials in non-carious cervical lesions | Specified trial count, risk of bias, NCCL source, later time points |
+| Evidence ¶1 (ref 6) | Olegário 2022 cited but its result never given | Added: cotton rolls non-inferior at 2 years in primary molars (54.3% vs 60.4%), dam 53% more expensive |
+| Takeaways | Last takeaway carried two ideas | Split; new takeaway reports the primary-molar non-inferiority result |
+| Style | Stock phrasing ("Two patterns are worth holding onto", "The honest position is", "the drier the technique…") | Plain wording |
+
+For the author: the "rinse ~15 s" saliva protocol in the table is not stated in the abstract of ref 1; confirm against the full text or a primary source.
