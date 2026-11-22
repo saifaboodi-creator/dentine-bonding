@@ -45,3 +45,19 @@ No bibliographic errors found in the PubMed-indexed items.
 - Ref 9 (Srirama 2024) reports pulpal/periodontal outcomes on low-level evidence; it does not itself measure marginal integrity. The sentence citing it for "marginal integrity and periodontal tolerance" could be narrowed.
 - Ref 7 (Celiksoz 2024) used acrylic blocks; ref 8 (Sultana 2018) concluded a delay of at least 2 weeks. The text's "a delay of days" could be "days to weeks".
 - Ricucci 2026 used an extraction-enriched sample; worded as a caution, not as evidence against selective removal.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 14 journal references re-verified in PubMed.
+(c) New references: none.
+(d) Text changes (Round 1):
+- Pinto [11]: "roughly 80–100% for bioactive materials … MTA clearly superior" → "80–100% with MTA or Biodentine … MTA significantly more successful than calcium hydroxide" (PMID 39649532).
+- Ricucci [12]: "31 teeth … 84%" → "32 extracted teeth, 31 of them radiographically classified … 26 of 31 (84%)" (PMID 42600772).
+- Guideline [4]: "does not recommend" → "does not routinely recommend" (PMID 42017497).
+(e) For the author:
+- UNVERIFIED: ref 6 (Schmalz & Arenholt-Bindslev, Springer 2009) — book; the 1990s adhesive-capping claims rest only on it. Candidate primary source confirmed in PubMed: Hebling 1999, J Endod (PMID 10687527, human histology).
+- UNVERIFIED: several uncited material claims (setting time, TheraCal composition, hypochlorite hemostasis, indirect-capping success).
+- Author-decision findings listed in `reviews/ch12_review.md`.
