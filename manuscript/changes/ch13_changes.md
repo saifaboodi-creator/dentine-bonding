@@ -36,3 +36,20 @@ No renumbering of existing citations was needed (new references appear after [9]
 - None unverified.
 - Ref 11 is Epub ahead of print (no volume/pages yet); update at proof stage.
 - Text names "Van Ende, De Munck, and Van Meerbeek's review"; the paper has a fourth author (Lise DP). Consider "Van Ende and colleagues' review".
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: "[1][2]" → "[1,2]".
+(b) Reference corrections: none needed — all 12 references re-verified in PubMed. Ref 11 (PMID 42642288) still Epub ahead of print.
+(c) New references: none.
+(d) Text changes (Round 1):
+- "Van Ende, De Munck, and Van Meerbeek's review" → "Van Ende and colleagues' review" (four authors; PMID 28443833).
+- Silorane: "in clinical trials" → "in a meta-analysis of 11 randomized clinical trials" [7] (PMID 27695714).
+- Soft-start: "The effect on final stress is real but modest [6]" → "In vitro, the effect…" (PMID 12762473).
+- Cuspal deflection: "[4]" now labeled "in an in-vitro model" (PMID 22313278).
+(e) For the author:
+- UNVERIFIED: the Ferracane [1] claim on line 78 (low-shrinkage reductions "have not always translated" into lower stress) — not in the abstract (PMID 21093034).
+- UNVERIFIED: "stress-relieving modulators" and the capping requirement in the sentence cited to [5] — not in the abstract.
+- Author-decision findings listed in `reviews/ch13_review.md` (incl. the Class V C-factor "roughly 1 to 2", which contradicts the chapter's own definition).
