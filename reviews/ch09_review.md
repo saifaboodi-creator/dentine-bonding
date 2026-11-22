@@ -74,3 +74,29 @@ All re-checked by the orchestrator against the PubMed abstracts. #1 wording adds
 | S2 | "in a clinical study of anterior composite restorations" | "in a randomized split-mouth clinical study of 96 anterior composite restorations in 24 patients" | 41460847 |
 | S3 | "Water-spray rinsing recovers much of the bond in some laboratory studies [1]" | "Water-spray rinsing may recover bond strength in some laboratory studies [1]" | 38574846 |
 | S4 | "severe crevicular-fluid contamination still compromised" | "severe crevicular-fluid contamination (simulated in vitro with human serum) still compromised" | 42850099 |
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three new independent checkers; all 12 round 1–2 fixes confirmed correct against their abstracts; all 10 references match PubMed, none retracted. Raw 12 → merged 10. Filter done by the orchestrator (abstracts re-read: PMIDs 38574846, 40409703, 41460847, 42059156). **10 confirmed: 0 critical, 1 major (figure, LINKED carry-forward), 9 minor.** No new independent critical or major claim. Class: 3 SAFE (2 edits, applied), 7 Author decision.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Figure p072_51.png (line 53) | Image text repeats claims already open: blood "proteins are not removed by rinsing" (no source), "Rinsing alone does not restore the surface", "Re-etch, and often re-prepare" — vs table "sometimes re-prepare" and ref 1 ("could be effective in recovering bond strength following saliva and blood contamination") (A3-1) | PMID 38574846 | Redraw once R1 #9, #13, #14 and R2 #14 are decided | major | AUTHOR (LINKED) | |
+| R3-2 | Line 51, refs 1 and 4 | Study type not named for ref 1 (scoping review) or ref 4 (narrative review) (A3-2, B3-2) | PMID 38574846 ("scoping review"); PMID 40409703 ("comprehensive review") | See F1 | minor | SAFE | |
+| R3-3 | Line 51 (round-2 S3) | "may recover … in some laboratory studies" hedges twice (B3-1) | PMID 38574846: "could be effective in recovering bond strength" | See F1 | minor | SAFE | |
+| R3-4 | Line 43 (round-2 S2) | "split-mouth" not in the abstract; techniques were randomized among each patient's four incisors (B3-3) | PMID 41460847: "each incisor was subjected to a different retraction technique under rubber-dam isolation randomly" | See F2 | minor | SAFE | |
+| R3-5 | Takeaway 5, line 51 | Cleaners "help" vs ref 8 "no significant effect" (A3-3, C3-1) | PMID 42059156: "The cleaner had no significant effect on immediate or long-term bond strength" | Qualify (ref 9 positive, ref 8 null); LINKED to R2 #8 | minor | AUTHOR | |
+| R3-6 | Line 49, Review Q5 | "Reliable" salvage on primed dentin (rinse, re-dry, reapply adhesive) uncited; ref 1 supports rinse and dry only (C3-2) | PMID 38574846 | Cite or soften; LINKED to R2 #14 (PMID 37395344) | minor | AUTHOR | |
+| R3-7 | Review Q1 vs line 49 | Q1 says saliva "ruins" the etched-enamel bond; text says re-etching salvages it (C3-3) | — | Align wording | minor | AUTHOR | |
+| R3-8 | Objective 1, Review Q1 | Ask for "surface-energy terms" the chapter never gives (in Ch 1) (A3-4) | ch01.md | Add a pointer to Chapter 1 | minor | AUTHOR | |
+| R3-9 | Line 37 | "crevicular fluid persists despite good technique" uncited; ref 10 supports it (adding needs renumbering) (A3-5) | PMID 42850099: "Residual wetting may persist despite routine moisture control" | Cite [10] after renumbering; LINKED to R1 #16 | minor | AUTHOR | |
+| R3-10 | Line 74 | Ref 10 sentence now ~70 words after inserts (B3-4) | — | Split into two sentences | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "its proteins form a barrier that hinders adhesive penetration [4]. Water-spray rinsing may recover bond strength in some laboratory studies [1]," | "a review describes its proteins as forming a barrier that hinders adhesive penetration [4]. A scoping review of laboratory studies found that water-spray rinsing may recover bond strength [1]," | 40409703, 38574846 |
+| F2 | "randomized split-mouth clinical study" | "randomized within-patient clinical study" | 41460847 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no new independent critical or major claim (its one major is the figure repeating already-open text items). Fixes: 14 in total (round 1: 8, including the critical "better tolerated"; round 2: 4; round 3: 2) — all wording, number or study-type corrections to match the cited abstracts; no reference details needed correction. Citations 1..10 in order; figure line intact.

@@ -120,3 +120,10 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Proof stage: refs 12, 24, 25 still Epub ahead of print; ref 15 article number not in PubMed.
 - Loop ended after 3 rounds; 14 safe fixes applied (incl. ref 7 year 2023 → 2022).
 
+## Chapter 9 — review loop 2026-11-22 (details and Approve column in `reviews/ch09_review.md`)
+- Major: (1) primary-molar and NCCL trials [5,6] generalized to "small, supragingival" restorations (line 41, line 72, clinical box, takeaway 3, Review Q3) — LINKED to Ch 14 item 3 ("isolation matters most"); (2) "faster and cheaper [5,6]" — ref 5 (Cochrane) reports no cost or time data; only ref 6 supports it; (3) blood "cannot reliably" be fixed (lines 37, 51, 67, takeaway) — the 2023 systematic review cited in Ch 14 (Bourgi, PMID 37395344) found water spray plus adhesive reapplication could reverse the loss; the two sources disagree; (4) blood "the most damaging" contaminant — uncited; (5) re-preparation "sometimes" (table) vs "often" (line 51, figure); (6) figure p072_51.png repeats these blood claims — redraw after deciding them.
+- Minor: takeaway 6 "favorable" for the dam (benefit at six months only); grouping of the Cochrane 12/18/24-month results; ref 7 "all increased" bleeding; re-etch and reapplication in ref 3 presented as one protocol; "technology reduces the penalty" and cleaners "help" vs ref 8 (no effect); cleaner clause mentions saliva only though ref 9 also tested blood; "often promoted as forgiving of moisture" uncited; "reliable" saliva salvage on primed dentin uncited (Review Q5); Review Q1 "ruins" vs re-etch salvage; objective 1 / Q1 surface-energy terms only in Ch 1; "crevicular fluid persists" could cite [10]; long ref 10 sentence; "(Ch 12)" format; GCF table row uncited.
+- UNVERIFIED: "re-etch [1]; etched enamel tolerates this well"; affinity / "cannot push aside" mechanism cited to [1]; handpiece-oil table row.
+- Proof stage: ref 3 article number (publisher: 26(1):1540); ref 10 still Epub ahead of print.
+- Loop ended after 3 rounds (limit); 14 safe fixes applied.
+
