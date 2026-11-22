@@ -1,4 +1,4 @@
-# Chapter 7 — Durability and Degradation of Resin–Dentin Bonds: review loop
+# Chapter 7 — Bond Degradation and Hybrid-Layer Aging: review loop
 
 ## Round 1 (2026-11-22)
 

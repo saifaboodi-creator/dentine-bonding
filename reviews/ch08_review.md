@@ -1,4 +1,4 @@
-# Chapter 8 — Strategies to Preserve the Bond: review loop
+# Chapter 8 — Preserving the Resin–Dentin Bond: review loop
 
 ## Round 1 (2026-11-22)
 
