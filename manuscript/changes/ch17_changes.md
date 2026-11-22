@@ -38,3 +38,16 @@ No bibliographic errors found. The original numbering is kept (1–11 already in
 - None unverified.
 - Ref 4 (Magalhães 2017) is a case report. It is the only source for the claim that a 30-second air-water spray is enough to clean HF-etched lithium disilicate. You may want a stronger source or a softer wording.
 - Refs 9 and 12 are still Epub ahead of print; complete them at proof stage.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 13 references re-verified in PubMed; refs 9 and 12 still Epub ahead of print.
+(c) New references: none.
+(d) Text changes (Round 1): May 2022 threshold ">4.9%" and "flexural strength" (PMID 33865557); leucite-reinforced CAD ceramic etched ~20 s, as ref 1 recommends, in text and box (PMID 31508723; matches Ch 16); Höller comparator and rubber-dam advice as in the abstract (PMID 35227047); Elsayed design (PMID 28597007); study types named for refs 4 (case report), 10 and 11 (in vitro).
+(e) For the author:
+- Critical: "Time — the parameter that matters most" (refs 1 and 2 found concentration, not time, mattered); "confident use" of self-etching primers (ref 9 urges cautious interpretation); figure p138_414.png shows leucite at ~60 s and must be redrawn.
+- UNVERIFIED: heat-treatment / warm-air claim cited to ref 5 (not in its abstract; Bourgi 2023, PMID 37233396, is a candidate); "roughly tripling" strength and "LS/ZLS strongest".
+- Major Author-decision findings in `reviews/ch17_review.md`.
