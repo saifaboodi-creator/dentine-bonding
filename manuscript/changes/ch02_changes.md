@@ -52,3 +52,4 @@ Split chapter heading joined into one line; "Enamel and dentin compared" pipe ro
 - UNVERIFIED: refs 5 and 16 (books, already open); "more abundant and more readily activated" enzymes in caries-affected dentin [10–12] (same as Ch 11; Vidal 2014 supports "more abundant" only); further items in the review file.
 - Author-decision findings listed in `reviews/ch02_review.md`.
 - Round 2 (same day): 0 fixes. New minor Author items: table "~20% collagen" vs text "20% organic matrix"; further mixed evidence on self-etch bonding to intact enamel.
+- Round 3 (same day): 0 fixes. Loop ended at the 3-round limit. New minor Author items: review question 4 vs text; 6-month aging for ref 13; erosion missing from the clinical box; incomplete book entries (refs 5, 16).

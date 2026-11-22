@@ -74,3 +74,22 @@ Seven major findings remain (Author decision / UNVERIFIED / linked). Stop condit
 
 ### End of Round 2
 Major findings remain (repeats). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 14 journal references confirmed again (details correct, none retracted, no epubs); refs 5 and 16 (books) UNVERIFIED — ref 5 does exist (CRC 2021) but its entry lacks editors and DOI. Raw findings 41 (A 15, B 10, C 14). Every major finding repeats Rounds 1–2. The filter step (done directly by the orchestrator) recorded the new minor items, all Author decisions:
+
+| # | Location | Problem | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|
+| R3-1 | Review question 4 vs text | Question and text do not match (as reported by one checker) | Align | Minor | Author decision | |
+| R3-2 | Line on ref 13 | 6-month aging not stated for the "most durable" result | Add "after 6 months of aging" | Minor | Author decision | |
+| R3-3 | Clinical box | Erosion-affected dentin discussed in the text but missing from the box | Add a line or leave | Minor | Author decision | |
+| R3-4 | Refs 5 and 16 | Book entries lack editors / chapter authors / DOI (ref 16 is used the same way in Ch 3 and Ch 12) | Complete from the books | Minor | Author decision | |
+
+**Confirmed: 0 critical, 5–7 major (all repeats), 4 NEW minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** the remaining majors need the author's judgement — chiefly the sclerotic-dentin advice (text, box, takeaways and review question 3 vs ref 14, and the open conflict with Ch 11), ref 6 used beyond its scope, and claims resting on abstracts that do not state them or on a histology book.
+- **Fixes made over the loop:** 2 (Round 1), both restoring the abstracts' wording (ref 15 "and nanocomposites … some"; ref 9 "probably"). Reference-detail fixes: 0. Epub completions: 0.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 02`.
