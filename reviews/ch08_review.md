@@ -73,3 +73,28 @@ All re-checked by the orchestrator against the PubMed records before applying.
 | R2-14 | change log (e) UNVERIFIED entry | complete list of 7 claims; 2 resolved from full text; 2 Author findings moved out | — |
 
 E3 wording adjusted by the orchestrator: ref 2 is an SR/MA of in-vitro and ex-vivo studies (PubMed), so "in vitro" alone was replaced by "a meta-analysis of laboratory studies".
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three new independent checkers; all report **0 critical, 0 major**. 11 raw minor findings (A 3, B 6, C 2) → merged 8. Filter done by the orchestrator, re-reading each cited abstract in PubMed (PMIDs 17525352, 24935066, 42642292, 42668588, 41713123). All round 1–2 fixes confirmed except round-2 E3, which over-attributed "hybrid-layer integrity" to ref 2 (bond strength only) — corrected below. Class: 3 SAFE (applied), 5 Author decision.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 33 (round-2 edit E3) | "preserves hybrid-layer integrity … in a meta-analysis of laboratory studies [1,2]" — ref 2 pooled bond strength only; only ref 1 examined the collagen network (A, B, C) | PMID 17525352: "In vivo bond strength remained stable in the CHX-treated specimens … normal structural integrity of the collagen network"; PMID 24935066: "After aging, CHX presented higher bond strength values compared to control groups" | See F1 | minor | SAFE | |
+| R3-2 | Line 41, ref 11 | "chiefly when used as a pretreatment" — abstract says "more consistent effects" (B3-2) | PMID 42642292: "with more consistent effects when used as pretreatment with the etch-and-rinse system" | See F2 | minor | SAFE | |
+| R3-3 | Line 35, ref 5 | "worked best in etch-and-rinse mode" — abstract reports only higher bond strength overall in etch-and-rinse, not a mode × inhibitor interaction (A3-3) | PMID 42668588: "Etch-and-rinse bonding produced significantly greater bond strength than self-etch bonding." | See F3 | minor | SAFE | |
+| R3-4 | Line 41, ref 13 | Umbrella review "reached a similar verdict … chitosan improved bond strength after long-term aging" — ref 11 says chitosan effects "remain unconfirmed"; the disagreement is not stated (A3-2, C3-1) | PMID 42642292: "Evidence for chitosan- and siloxane-based cross-linkers was limited, and their reinforcing effects remain unconfirmed" | State the disagreement. LINKED to round-1 #3 and R2-11 | minor | AUTHOR | |
+| R3-5 | Line 77 (box) and table | Ref 5 measured bond strength without aging but is used for preservation advice (B3-3) | PMID 42668588 (no aging step in methods) | Qualify as immediate bond strength | minor | AUTHOR | |
+| R3-6 | Line 91 (takeaway) | "the one long-term trial" of ethanol-wet bonding — same uniqueness issue as round-1 #17 (B3-4) | Ch 26 ref 9 (PMID 27107550) | Resolve with round-1 #17 | minor | AUTHOR | |
+| R3-7 | Lines 39–45 | Ch 26 cites a 2026 review (PMID 42966425) noting long-term DMSO/cross-linker lab results come mostly from single groups; Ch 8 lacks this caveat (B3-5) | PMID 42966425 (Ch 26) | Optional caveat (adds a reference) | minor | AUTHOR | |
+| R3-8 | Line 53 | Zirconium-oxynitrate sentence accurate but very long (B3-6) | — | Split the sentence | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "and it preserves hybrid-layer integrity in the short-to-medium term, both in vivo (14 months of intraoral function) and in a meta-analysis of laboratory studies [1,2]" | "and it preserved the collagen network and bond strength over 14 months of intraoral function in vivo [1] and raised aged bond strength in a meta-analysis of laboratory studies [2]" | 17525352, 24935066 |
+| F2 | "bond strength chiefly when used as a pretreatment" | "bond strength most consistently when used as a pretreatment" | 42642292 |
+| F3 | "and worked best in etch-and-rinse mode [5]" | "and etch-and-rinse mode gave higher bond strength than self-etch mode overall [5]" | 42668588 |
+
+## Loop result
+Stopped after round 3: no critical or major finding in that round (and the 3-round limit was reached). Fixes: 14 in total (round 1: 8 — 1 reference detail, 7 wording/study-type/number; round 2: 3; round 3: 3, one correcting round-2 E3), plus a corrected UNVERIFIED list in the change log. Open major Author-decision items from rounds 1–2 remain for the author. Citations 1..25 in order; figure line intact.
