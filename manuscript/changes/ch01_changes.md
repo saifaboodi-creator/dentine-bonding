@@ -33,3 +33,16 @@ All 9 original references verified in PubMed. No bibliographic errors found (aut
 
 ## (e) UNVERIFIED items
 None.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: citation moved before the full stop ("…tune this [4]."); learning objective "which is true adhesion" → "which are true adhesion".
+(b) Reference corrections: none needed — all 12 references re-verified in PubMed (refs 9, 11, 12 complete).
+(c) New references: none.
+(d) Text changes: none beyond (a).
+(e) For the author:
+- UNVERIFIED: generation system "discouraged … commercial chronology" [8] (PMID 32030373); bond strength "correlates only weakly" with clinical outcomes [10] (PMID 20006379, abstract gives aim only); solvents "largely to tune" viscosity [4] (PMID 21112620); plus two minor items in `reviews/ch01_review.md`.
+- UNVERIFIED: the Summitt book chapter named in the Acknowledgement (not in PubMed).
+- Critical/major Author-decision findings listed in `reviews/ch01_review.md`.
