@@ -54,3 +54,4 @@ No renumbering of existing citations was needed (new references appear after [9]
 - UNVERIFIED: "stress-relieving modulators" and the capping requirement in the sentence cited to [5] — not in the abstract.
 - Author-decision findings listed in `reviews/ch13_review.md` (incl. the Class V C-factor "roughly 1 to 2", which contradicts the chapter's own definition).
 - Round 2 (same day): 0 fixes. New minor Author-decision items: uncited "Class I … so prone to shrinkage-related failure"; clinical box "peak stress" vs ref 6, which measured stress at 5 min–24 h; ref 7 three-letter initials (valid Vancouver, differ from PubMed's initials field); "post-operative" vs "postoperative" (book-wide, no settled form).
+- Round 3 (same day): 0 fixes. New Author-decision items: Class V C-factor — additional in-vitro source confirms C = 5 for a box Class V (PMID 21187613); paragraph break before "Curing protocol". Loop ended at the 3-round limit.

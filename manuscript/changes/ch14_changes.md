@@ -36,3 +36,15 @@ Renumbering: old [7]→[8], [8]→[9], [9]→[11], [10]→[12]; all in-text brac
 - None unverified.
 - Ref 7 is Epub ahead of print (article number only); update at proof stage.
 - Ref 13: PubMed indexes Oper Dent vol 50(5) under year 2026 (electronic date Feb 2026); year kept as indexed — please confirm against the journal issue.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 13 references re-verified in PubMed. Ref 7 still Epub ahead of print. Ref 13 year (2025; PubMed date 2026, volume 50) to be confirmed with the journal.
+(c) New references: none.
+(d) Text changes (Round 1): Perdigão [5]: "concluded that sensitivity depends on" → "concluded that sensitivity may depend on" (abstract wording; PMID 14719760).
+(e) For the author:
+- UNVERIFIED: nanoleakage "even where the margin looks intact" and cysteine cathepsins attributed to [3] (PMID 17442386) — not in the abstract.
+- Author-decision findings listed in `reviews/ch14_review.md`.

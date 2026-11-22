@@ -107,3 +107,22 @@ Five major findings remain (Author decision / UNVERIFIED). Stop condition not me
 
 ### End of Round 2
 Four major findings remain (repeats; Author decision / UNVERIFIED). Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 12 references confirmed again (details correct, no retractions; ref 11 still Epub ahead of print). Every cited number checked matches its abstract (12 RCTs [9]; Cochrane moderate certainty, failure <5% over 1–10 years [10]; 2.4/2.7/3.0 MPa and annual failure 0.8% vs 1.4% across 38 trials [11]; soft-start stress reduction 3.6–7.1% [6]). Raw findings 30 (A 9, B 15, C 9). Every major finding repeats Round 1 (#1–5). The filter step re-checked the only candidate new items directly:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 32; Review Q2 (links R1 #1) | One checker rates the Class V "roughly 1 to 2" as critical. A further in-vitro source confirms a box Class V at C = 5 | PMID 21187613 (Bhushan 2010, in vitro): "class V (configuration factor 5) … class II box-shaped cavities (configuration factor 2)" | Correct the Class V value (and Q2), citing a verified source such as PMID 21187613 or Alomari 2011 (PMID 21912498) | Major (critical per one checker) | Author decision | |
+| R3-2 | "Controlling shrinkage stress", line 54 | "Curing protocol offers a further lever…" starts mid-paragraph although the section promises three groups (technique, material, curing) | internal | Paragraph break before "Curing protocol" | Minor | Author decision (structure) | |
+
+Repeats (no change): R1 #2 Ferracane UNVERIFIED; #3 "matters most of all"; #4 silorane uncited; #5 sensitivity; minors on "equivalently", ref 12 framing, uncited numbers (1.5–3%, 2 mm), secondary caries "leading reason" vs Ch 14, "post-operative", ref 7 initials.
+
+**Confirmed: 0 critical (filter), 5 major (all repeats), 0 NEW substantive; 2 NEW minor/author. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Why:** all remaining majors are Author decisions or UNVERIFIED — a conceptual value no cited source settles (Class V C-factor), claims beyond their sources (Ferracane; "matters most of all"), and uncited claims (silorane, sensitivity).
+- **Fixes made over the loop:** 5 (Round 1): 1 citation format, 1 author-name form, 3 study-type labels. Reference-detail fixes: 0. Epub completions: 0. Number corrections: 0.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 13`.
