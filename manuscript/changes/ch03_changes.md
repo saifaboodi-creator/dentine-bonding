@@ -37,3 +37,15 @@ Note: refs 13 and 15 (Clin Oral Investig) have volume/issue in PubMed but no art
 
 ## (e) UNVERIFIED items for the author
 - Ref 4 — Schmalz G, Arenholt-Bindslev D, eds. *Biocompatibility of Dental Materials*. Springer, 2009, "Chapter 5, Resin-based composites". Book, not in PubMed. It looks genuine, but chapter number, chapter authors and pages need checking. It is the most-cited source in the chapter (8 citations), so a page range for each claim would help.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: "(Ch 4)" → "(Chapter 4)"; "(Ch 8)" → "(Chapter 8)".
+(b) Reference corrections: none needed — all 14 journal references re-verified in PubMed; refs 13 and 15 still have no article number (entries match PubMed).
+(c) New references: none.
+(d) Text changes (Round 1): ref 13 "36-month RCT" → "30–36-month RCT" (PMID 42983131); ref 11 "918 patients" → "918 dental patients" (PMID 42648905).
+(e) For the author:
+- UNVERIFIED: ref 4 (book, already open) and the claims resting only on it (gloves "within minutes", 1 mm dentin threshold, elution "first hours to days"); ref 2 figures (25–50% unreacted, viscosity values) not in the abstract.
+- Author-decision findings listed in `reviews/ch03_review.md`.
