@@ -43,3 +43,16 @@ No bibliographic errors found. Renumbering: old 1–11 unchanged; old 12 → 16;
 - None unverified.
 - Ref 15 names the product (Zircos-E) only in its title. The text uses the chemistry ("nitric–hydrofluoric acid etchant").
 - The clinical box still names Ivoclean as an example cleaner. Given ref 16 and ref 10, you may want to drop the brand, in line with the book's chemistry-not-brands convention. (The wording was not changed.)
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 16 references re-verified in PubMed; all complete.
+(c) New references: none.
+(d) Text changes (Round 1): "moderate pressure" (Kern; PMID 25059831); Aurélio SR/MA result as in the abstract (PMID 27083253); "such as MDP" (PMID 28876966); "e.g., MDP" (PMID 25059831); Sukcheep contaminant and study type (PMID 39188017); in-vitro labels for refs 8 and 10 (PMIDs 23455160, 26833856); Lughi wording (PMID 20537701); heterogeneity I² = 95% (PMID 40911436).
+(e) For the author:
+- Critical: air abrasion "can introduce microcracks that weaken the ceramic" (aging section, clinical box, takeaway 5) — uncited and contradicted by refs 8 and 9.
+- UNVERIFIED: Angkasith 2016 (ref 10) — its abstract is internally inconsistent (group numbering; results vs conclusions); the water-rinse and cleaner statements need the full text.
+- Major Author-decision findings in `reviews/ch18_review.md` (tribochemical coating omitted; "collapse"; cleaner advice in the box vs the Evidence section; saliva-phosphate mechanism; Sukcheep protocol; Blatz clause).
