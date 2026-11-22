@@ -48,3 +48,4 @@ Renumbering: old [7]→[8], [8]→[9], [9]→[11], [10]→[12]; all in-text brac
 (e) For the author:
 - UNVERIFIED: nanoleakage "even where the margin looks intact" and cysteine cathepsins attributed to [3] (PMID 17442386) — not in the abstract.
 - Author-decision findings listed in `reviews/ch14_review.md`.
+- Round 2 (same day): ref 9 labeled "retrospective, practice-based study" (PMID 35221128). "Failure is usually a margin problem" upgraded to critical (Author decision). New Author item: UK spelling "desensitise" inside figure p110_474 (redraw).

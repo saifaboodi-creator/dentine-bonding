@@ -48,3 +48,23 @@ Post-fix check: citations 1–13 in order and matching the list; figure line int
 
 ### End of Round 1
 Five major findings remain, all Author decisions. Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 13 references re-confirmed by DOI (details correct, none retracted; ref 7 still Epub ahead of print; ref 13 volume 50 = 2025, PubMed date 2026 — still an Author decision). Raw findings 46 (A 16, B 14, C 14 + notes). Substantive findings repeat Round 1; all three checkers now rate R1 #1 ("failure is usually a margin problem rather than a bulk-material one") as **critical** — refs 8 and 9 name fracture, a bulk failure, as a main failure mode, and ref 10 says longevity is "influenced by material class". The filter step (done directly by the orchestrator, as only two candidate new items arose) re-checked the new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 80 (links R1 #1) | Upgraded to critical (see above); the companion clause "longevity is governed more by the patient and the operator than by the choice of composite" and takeaway 7 are partly contradicted by ref 10 | PMIDs 22192253, 35221128 ("Main reasons for failure were fracture and secondary caries"), 41159592 | Reword the conclusion to name fracture and secondary caries; qualify the material point | Critical | Author decision | |
+| R2-2 | Figure `figures/p110_474.png` | UK spelling "desensitise" inside the figure image (cannot be edited in the text; figure lines must stay) | figure text | Redraw the figure with "desensitize" | Minor | Author decision | |
+| R2-3 | Evidence, line 80, ref 9 | Study type not named | PMID 35221128: "This retrospective study evaluated…" | Add "retrospective" | Minor | SAFE — fixed | — |
+
+### Fixes applied in Round 2
+| Finding | Old text | New text | PMID |
+|---|---|---|---|
+| R2-3 | "A later practice-based study from the same group" | "A later retrospective, practice-based study from the same group" | 35221128 |
+
+Post-fix check: citations 1–13 in order and matching the list; figure line intact.
+
+### End of Round 2
+One critical (upgraded) and four major findings remain, all Author decisions. Stop condition not met → Round 3.
