@@ -60,3 +60,17 @@ Post-fix check: citations 1–16 in order and matching the list; figure line int
 
 ### End of Round 1
 Seven major findings remain (Author decision / UNVERIFIED / linked). Stop condition not met → Round 2.
+
+## Round 2 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 14 journal references re-confirmed (details correct, none retracted, no epubs); refs 5 and 16 (books) UNVERIFIED. Raw findings 39 (A 15, B 12, C 12). Every major finding repeats Round 1 (sclerotic-dentin remedy overstated vs ref 14; ref 6 cited for dentinogenesis imperfecta; deproteinization "often advised"/5% NaOCl; enzyme claim [10–12]; self-etch on intact enamel rests on the book [5]; uncited fluorosis/tetracycline etch claims; 70/20/10 not in ref 2's abstract). The filter step (done directly by the orchestrator, as all majors were repeats) checked the candidate new items:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Table "Water & organic" (line 48) vs line 27 | Table "~20% collagen" vs text "20% organic matrix (mostly type I collagen)" — a simplification, not a contradiction; ref 2's abstract gives no figures | internal | "~20% organic (mostly collagen)" | Minor | Author decision | |
+| R2-2 | Self-etch on intact enamel (links R1 major on ref 5) | Further PubMed evidence is mixed (PMIDs 15195732, 18335737, reported by a checker; not re-verified here) | — | Weigh with Reis 2009 (PMID 19363974) when replacing the book citation | Minor | Author decision | |
+
+**Confirmed: 0 critical, 6–7 major (all repeats), 2 NEW minor. Fixes: 0.**
+
+### End of Round 2
+Major findings remain (repeats). Stop condition not met → Round 3.
