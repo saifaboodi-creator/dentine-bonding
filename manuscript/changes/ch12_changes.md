@@ -62,3 +62,4 @@ No bibliographic errors found in the PubMed-indexed items.
 - UNVERIFIED: several uncited material claims (setting time, TheraCal composition, hypochlorite hemostasis, indirect-capping success).
 - Author-decision findings listed in `reviews/ch12_review.md`.
 - Round 2 (same day): 0 fixes. "Composite does not bond to MTA" (line 65 and table) upgraded to critical — contradicted by refs 7 and 8; proposed wording recorded in `reviews/ch12_review.md` for the author. New minor item: "The resulting 2026 … guideline" wording (#15).
+- Round 3 (same day): 0 fixes. New Author-decision items: the glass-ionomer overlay as "the dependable approach" vs ref 7's conclusion favoring direct composite (PMID 38273289); clinical box "same-visit base" vs text "delay of days". Loop ended at the 3-round limit.

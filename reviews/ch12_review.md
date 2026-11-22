@@ -120,3 +120,22 @@ Post-edit checks required: citations 1..15 in order of first appearance and matc
 
 ### End of Round 2
 One critical and nine major findings remain, all Author decisions. Stop condition not met → Round 3.
+
+## Round 3 (2026-11-22)
+
+**Summary.** Three fresh, independent checkers. All 14 journal references confirmed again (details correct, none retracted, no epubs); ref 6 (book) UNVERIFIED. Numbers confirmed against abstracts: Herbst [10] (5 RCTs, 552 teeth, OR 2.68, moderate certainty), Pinto [11] (as fixed in Round 1), guideline [4] (as fixed in Round 1). Raw findings 46 (A 15, B 17, C 15 incl. notes). All three checkers again rate "Composite does not bond to MTA" as critical. Every substantive finding repeats Round 1/2. The filter step re-checked the only candidate new items directly:
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 65 ("The dependable approach is to protect the capping material under a bonded base…") | The glass-ionomer overlay presented as the dependable approach runs against ref 7's own conclusion (links R1 #12, R2 #11) | PMID 38273289: "Regardless of the waiting time, it is recommended to prefer direct composite resin restoration over Biodentine and RetroMTA" (in vitro) | Present the overlay as one option and report ref 7's conclusion | Major | Author decision | |
+| R3-2 | Clinical box (line 75) vs text (line 65) | "Biodentine for a strong, same-visit base" vs "in a two-visit protocol a delay of days gives the most reliable bond" | internal; depends on R1 #7 / R2 "delay of days" | Harmonize after deciding the "delay" wording | Minor | Author decision | |
+
+Discarded: "RDT introduced in Ch 3" (Round 1 judged the Chapter 3 cross-reference correct); brand names (open decision).
+
+**Confirmed: 1 critical, 9 major — all repeats or Author decisions; 2 NEW (1 major, 1 minor). Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met (one critical and nine major findings remain).
+- **Why:** every remaining critical/major finding needs a judgement about clinical advice — chiefly the MTA/Biodentine bonding paragraph and table, which the chapter's own refs 7 and 8 contradict.
+- **Fixes made over the loop:** 3 (Round 1): 2 numbers/results corrected to the abstract (Pinto 80–100%; Ricucci 32/31/26 of 31), 1 wording corrected to the guideline ("not routinely recommend"). In Round 2 the orchestrator declined four filter-proposed edits as outside the safe-fix rules (recorded with proposed wording).
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 12`.
