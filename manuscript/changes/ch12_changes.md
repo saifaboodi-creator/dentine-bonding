@@ -61,3 +61,4 @@ No bibliographic errors found in the PubMed-indexed items.
 - UNVERIFIED: ref 6 (Schmalz & Arenholt-Bindslev, Springer 2009) — book; the 1990s adhesive-capping claims rest only on it. Candidate primary source confirmed in PubMed: Hebling 1999, J Endod (PMID 10687527, human histology).
 - UNVERIFIED: several uncited material claims (setting time, TheraCal composition, hypochlorite hemostasis, indirect-capping success).
 - Author-decision findings listed in `reviews/ch12_review.md`.
+- Round 2 (same day): 0 fixes. "Composite does not bond to MTA" (line 65 and table) upgraded to critical — contradicted by refs 7 and 8; proposed wording recorded in `reviews/ch12_review.md` for the author. New minor item: "The resulting 2026 … guideline" wording (#15).
