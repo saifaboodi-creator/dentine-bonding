@@ -23,3 +23,8 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Ch 26: some sources are narrow (erosion-affected dentin only; orthodontic materials only).
 - Brand names kept where the evidence is product-specific: Ch 6 (benchmark adhesives), Ch 12 (calcium silicate products), Ch 18 clinical box (a cleaning paste). Decide under the "chemistry, not brands" rule.
 - Ch 27: the book Glossary sits at the end of Ch 27 — move to separate back matter?
+
+## Chapter 10 — review loop 2026-11-22 (details and Approve column in `reviews/ch10_review.md`)
+- Major: active-application claim cites a review that doesn't cover it and one in-vitro single-mode study (#1); hydrophobic-coat/degree-of-conversion sentence cites refs 12–13 that don't address it, and "permeability" is unsourced (#2, #3); the 36-month RCT is framed as a "clinical cost" of short application but compares two different adhesives (#4); selective etching called "the default" on low-certainty evidence (#5); "best record" for three-step etch-and-rinse contradicts ref 15 (#6).
+- Minor: hydrophobic coat in box but not in the universal protocol (#7); agitation 20 s vs 20–30 s (#8); several uncited claims (#9); "generally" on one study (#10); "10-MDP" implied in all universal adhesives (#11); six vs five fundamentals (#12); "converge" vs table (#13).
+- UNVERIFIED (full text needed): etch times (ref 1), collagen collapse (ref 2), curing-light check (ref 6).

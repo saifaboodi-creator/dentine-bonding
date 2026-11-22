@@ -43,3 +43,18 @@ No bibliographic errors found. Renumbering follows first appearance after the ne
 - Citation support: ref 12 (Muñoz 2015, MDP vs non-MDP universal adhesives, 6-month µTBS/nanoleakage) and ref 13 (Tsujimoto 2017, fatigue durability) do not directly address the hydrophobic coat or degree of conversion they are cited for ("[5,12,13]"); consider a degree-of-conversion source or rewording.
 - Ref 3 (Van Meerbeek 2011) is cited for active application in Evidence; it is a general self-etch review — the new ref 8 now carries that claim more directly.
 - Ref 9 (Ayar 2024) used bovine teeth and compared microbrush and diode-laser agitation; consider saying "in bovine dentin" if precision is wanted.
+
+---
+
+## Review loop 2026-11-22
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 15 references re-verified in PubMed (details correct, none retracted, no epubs outstanding). Ref 10 (de Almeida) confirmed as J Dent. 2026;164:106222 (PMID 41207460); earlier "year to confirm" item resolved.
+(c) New references: none.
+(d) Text changes:
+- Evidence, "Active beats passive application": "one found no difference … in shear testing [9]" → "one in-vitro study on bovine dentin found no difference … in shear testing [9]" (study type added; PMID 39257058).
+(e) For the author:
+- UNVERIFIED: etch times "enamel 15–30 s, dentin ≤15 s" attributed to ref 1 (PMID 21112620) — not in abstract.
+- UNVERIFIED: collagen-collapse mechanism attributed to ref 2 (PMID 1517516) — not in abstract.
+- UNVERIFIED: "Check the curing light's output, not just its timer" attributed to ref 6 (PMID 28902241) — not in abstract.
+- 13 Author-decision findings listed in `reviews/ch10_review.md` (Round 1, #1–13).
