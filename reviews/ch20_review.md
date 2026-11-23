@@ -52,3 +52,32 @@
 | Edit | Old | New | PMID |
 |---|---|---|---|
 | F1 | "review of more than thirty studies" | "review of more than 30 articles" | 15996383 |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 12 references re-read (match; none retracted; none Epub); all round 1–2 fixes confirmed. Raw 15 → merged 13. Filter done by the orchestrator. **13 confirmed: 0 critical, 3 major (Author), 10 minor.** 2 SAFE edits applied. (Review-file slip corrected: R2-11 concerns ref 12, not ref 10.)
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 50 | "a dual-cure cement is used to guarantee the deeper material sets" — Ch 15 says a dual-cure cement under an opaque restoration "may … cure far less than the clinician assumes" (A) | ch15.md lines 46, 88 | Align with Ch 15 | major | AUTHOR (LINKED Ch 15) | |
+| R3-2 | Line 32 (also 52, box, takeaway 83, Review Q3) | "the sealed surface must be cleaned and reactivated" uncited; ref 3 (SR/MA of in-vitro studies) found the uncleaned IDS surface bonded better than air abrasion (A) | PMID 40617523 | State what ref 3 found; give a sourced reactivation step or say none is established (see Content decisions) | major | AUTHOR | |
+| R3-3 | Takeaway 7, luting sequence | "high clinical survival" with no cement class named — Ch 15 ref 8 (12-year RCT of partial ceramic crowns): survival 36.4% with a self-adhesive cement vs 60.7% and 80.8% with a luting composite plus universal adhesive (B) | PMID 41402152 | Qualify and specify a conventional resin cement with an adhesive; cross-refer to Ch 15 | major | AUTHOR (LINKED Ch 15) | |
+| R3-4 | Takeaway 3 (line 82) | "a 2026 meta-analysis" — study type not named (in vitro) (B, C) | PMID 41237595 | See F1 | minor | SAFE | |
+| R3-5 | Line 28 | "measurably weaker [2]" — Magne: IDS "appears to achieve improved bond strength" (A, C) | PMID 15996383 | See F2 | minor | SAFE | |
+| R3-6 | Line 74 | "The repeated finding, that a bond to freshly sealed dentin outperforms…" sits after the null MA [7]; uncited (C) | PMIDs 38786477, 41237595 | Move after the ref 6 sentence and cite [6] | minor | AUTHOR | |
+| R3-7 | Lines 72, 74 | "less clear-cut" twice (C) | — | Reword one | minor | AUTHOR | |
+| R3-8 | Line 30 | "formalized" (same as R2-12, line 74) (A) | PMID 15996383 | Soften | minor | AUTHOR | |
+| R3-9 | Learning objective 3 | Try-in pastes preview "shade and fit"; text uses them for shade only (A) | — | Align | minor | AUTHOR | |
+| R3-10 | Line 76 | Open-questions sentence and "rest on solid ground" omit the unproven clinical benefit of IDS (A) | — | Add | minor | AUTHOR | |
+| R3-11 | Line 32 | "IDS raises the ultimate bond strength" uncited (refs 2, 6 would need renumbering) (A) | — | Cite | minor | AUTHOR | |
+| R3-12 | Text | "rubber dam is the standard of care" vs Ch 14 ("or at minimum rigorous cotton-roll and suction control") and Ch 15 ("where feasible") (B) | ch14.md, ch15.md | Align | minor | AUTHOR (LINKED R1 #12) | |
+| R3-13 | Line 50 | "amine-compatibility caveat" — Ch 15 calls it "the amine incompatibility problem"; no cross-reference (B) | ch15.md | Use the Ch 15 term and cite Chapter 15 | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "a 2026 meta-analysis found no advantage in marginal gap or microleakage" | "a 2026 meta-analysis of in vitro studies found no advantage in marginal gap or microleakage" | 41237595 |
+| F2 | "contaminated dentin are measurably weaker [2]" | "contaminated dentin appear to be weaker [2]" | 15996383 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and three major Author items (two linked to Ch 15). Fixes: 6 in total (round 1: 3 — 1 reference detail, 2 wording; round 2: 1; round 3: 2). Citations 1..12 in order; figure line intact.
