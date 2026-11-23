@@ -58,3 +58,4 @@ Renumbering map (old → new): 1–7 unchanged; 8→9, 9→10, 10→11; new refs
 - Critical: line 46 calls hydrolytic durability the "limitation" of tribochemical coating, cited to [4], which says adhesive monomers "provide results equal to the procedures of silanization and tribochemical silica coating"; also conflicts with Ch 16 and Rigos 2023 (PMID 37274447). Same caveat in takeaway line 83.
 - UNVERIFIED: claims about milled alloys (line 50); titanium cautions (line 52); one further item (see review #20).
 - Major Author-decision findings in `reviews/ch19_review.md`.
+- Round 2 (2026-11-23): 0 fixes. New major Author item: posterior vs anterior comparison (line 74, takeaway 6) made across separate reviews. New minor items: Kern 2005 cement and "markedly outperformed"; "well documented"; "confirmed" for ref 11. UNVERIFIED: "the oldest branch of adhesive prosthodontics".

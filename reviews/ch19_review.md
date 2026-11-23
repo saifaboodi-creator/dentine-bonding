@@ -35,3 +35,18 @@
 | S3 | "A later report from the same group extended this to ten years" | "A later clinical study from the same group extended this to ten years" | 28688950 |
 
 All re-checked by the orchestrator against the PubMed abstracts.
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 14 references re-fetched (match; refs 12 and 14 still Epub; none retracted); round-1 fixes S1–S3 confirmed; all Evidence numbers match their abstracts. Raw 17 → merged 8; 2 discarded (Pereira "2025": PubMed publication year is 2025, epub 2023 — correct; "in-vitro" as adjective is house style). Filter done by the orchestrator (abstracts re-read: PMIDs 15732550, 37978008, 42161568, 26875611). **8 confirmed: 0 critical, 1 major (Author), 7 minor. No SAFE edits this round.**
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 74, takeaway 6 | "The posterior region is less forgiving" / "posterior resin-bonded prostheses fail more often" compares separate reviews; no cited source compares regions; ref 14 covers posterior only; Kern 2005 anterior two-retainer 5-year survival 73.9% (below the posterior 82.8%) (A, B, C) | PMID 42161568; PMID 15732550: "The 5-year survival rate was 73.9% in the two-retainer group and 92.3% in the single-retainer group" | "lower survival in the available posterior studies" | major | AUTHOR | |
+| R2-2 | Line 74, ref 9 | Kern 2005 read as "MDP cement, or silica-coating plus silane" — both arms used the same Panavia cements; only conditioning differed; "MDP" not in the abstract (A, B, C) | PMID 15732550: "Panavia or Panavia 21 were used as luting agents either after silica-coating and silanation or after air-abrasion only" | Describe as in the abstract; LINKED to R1 #9 (brand knowledge) | minor | AUTHOR | |
+| R2-3 | Line 74, ref 9 | "markedly outperformed" — no significance test; small groups (16 vs 21); follow-up 75.8 vs 51.7 months; no debonding, losses were connector fractures (A, B, C) | PMID 15732550 | Report the survival figures without "markedly"; add the design limits | minor | AUTHOR | |
+| R2-4 | Line 74 | "well documented" vs the paragraph's own sources (high risk of bias; very low certainty; limited evidence) (A) | PMIDs 26875611, 42575241, 42457533, 42161568 | Soften | minor | AUTHOR | |
+| R2-5 | Line 74, ref 11 | "confirmed" overstates five pooled studies at high risk of bias (B) | PMID 26875611 | "suggested"; add the risk-of-bias rating | minor | AUTHOR | |
+| R2-6 | Lines 42, 44 | Primer sentences uncited although refs 1 and 4 cover them; "thiol" still unsupported (A) | — | Cite [1], [4]; LINKED to R1 items | minor | AUTHOR | |
+| R2-7 | Line 7 | "the oldest branch of adhesive prosthodontics" uncited (C) | — | Soften or log | minor | UNVERIFIED | |
+| R2-8 | Finding #1 fix | If the optional silica-coating point is added, keep the brand name out of the text (C) | — | — | minor | AUTHOR | |
