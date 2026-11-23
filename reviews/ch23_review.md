@@ -53,3 +53,29 @@
 | Edit | Old | New | PMID |
 |---|---|---|---|
 | F1 | "partial or complete masking is reported consistently, although few trials have followed it beyond a year and the overall evidence is not yet strong [8,9]" | "partial or complete masking is reported immediately after treatment, although only two studies followed it up to one year and the overall evidence is not yet strong [8,9]" | 27793705 |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 19 references exist and match PubMed, none retracted; numbers in refs 2, 10, 12–17, 19 match their abstracts; style clean. Raw 18 → merged 14; filter by the orchestrator (abstracts re-read: PMIDs 27793705, 42139649, 31882396, 41723426). Discarded 1: ref 14 title "and" vs PubMed "&" (normal Vancouver expansion; not an error). **13 confirmed: 0 critical, 1 major (Author), 12 minor (1 SAFE).** 1 SAFE edit applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | "Does resin infiltration last?" (line 110), line 70, Key takeaway 6 | Ref 10 pooled changes from post-treatment, so ΔE change 0 (95% CI −0.42 to 0.41, I² = 84%) and no significant change at 12 months mean the masking on average did not change; the chapter reads this as the effect fading. Ref 8: the two one-year studies "reported maintenance of original color masking". What the sources support: "highly inconsistent effects, compounded by limited follow-ups" (A-implicit, B, C) | PMIDs 42139649, 27793705 | Reword: durability not established (heterogeneity, short follow-up), not loss of effect | major | AUTHOR | |
+| R3-2 | Line 70, ref 8 | Round-2 fix omitted the rest of the source sentence: the two one-year studies "reported maintenance of original color masking" (A, B, C) | PMID 27793705 | See F1 | minor | SAFE | |
+| R3-3 | Line 70, ref 8 | Ref 8 covered developmental enamel defects as well as white-spot lesions (A) | PMID 27793705 | State the scope (with R2-8) | minor | AUTHOR | |
+| R3-4 | Line 84, ref 12 | Enamel result omitted (15-s phosphoric pre-etch improved adhesion on enamel); could also source the etch time (R1 #5) (C) | PMID 41270430 | Add | minor | AUTHOR (LINKED R1 #5) | |
+| R3-5 | Box line 96 vs line 54 | Box: "tungsten-carbide bur at low speed and polish"; text and refs 4, 5: two-stage with gentler finishing and multistep polishing; "low speed" in neither abstract (A, C) | PMIDs 39558892, 25327612 | Align box with text | minor | AUTHOR | |
+| R3-6 | Line 54, refs 4, 5 | Ref 4 also lists Arkansas/green stones and lasers among methods for adhesive removal; chapter's list is shorter (C) | PMID 25327612 | Optional | minor | AUTHOR | |
+| R3-7 | Lines 76–86, box, takeaway 7, review question 5 | Restored-surface protocols (intraoral roughen + silane, zirconia + MDP, aged composite, metal primer) and "every one of these bonds is lower and less predictable than a bond to etched enamel" uncited; ref 12 found "sufficient bond strength" on most restorative surfaces; ref 11 HF on feldspathic gave highest bond strengths (in vitro) (A, B, C) | refs 11, 12 | Cite or soften | minor | UNVERIFIED | |
+| R3-8 | Lines 42, 92 | Self-etching primers "forgiving of moisture" uncited; box turns it into an indication (C) | — | Cite or soften | minor | UNVERIFIED | |
+| R3-9 | Key takeaway 6, box | Flash adhesive given equal causal weight with plaque stagnation; body treats it as aggravating (C) | — | Align | minor | AUTHOR | |
+| R3-10 | Box "During treatment" | "fluoride toothpaste and rinse": ref 17 found fluoride mouthwash/toothpaste not significant for WSL score; only toothpaste showed benefit for prevalence (B) | PMID 41723426 | Align with ref 17 | minor | AUTHOR | |
+| R3-11 | Prevention paragraph (line 68) vs line 106 | Fluoride-releasing materials/RMGIC listed as prevention without caveat; Evidence section (refs 14, 15) shows no benefit (B) | PMIDs 31882396; ref 15 | Add caveat or cross-reference | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "although only two studies followed it up to one year and the overall evidence" | "although only two studies followed it up to one year (both reported that the masking was maintained) and the overall evidence" | 27793705 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and one major Author item (R3-1, reading of ref 10). Fixes: 4 in total (round 1: 2 — 1 year/study detail, 1 wording; round 2: 1 result-to-abstract; round 3: 1 result-to-abstract). Citations 1..19 in order; figure line intact. Proof stage: ref 17 has no article number in PubMed (publisher gives 358).
