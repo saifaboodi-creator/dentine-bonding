@@ -45,3 +45,17 @@ Renumbering map (old → new): 1–6 unchanged; 7→8, 8→10, 9→11, 10→12, 
 
 ## (e) UNVERIFIED items / for the author's attention
 - None unverified. Note: Frencken et al. 2021 (ref 8) is still listed in PubMed without volume/issue/pages, so it remains "Epub ahead of print"; Gizani et al. 2026 (ref 14) is likewise epub only.
+
+## Review loop 2026-11-23
+(a) Formatting: US spelling — "aesthetics"/"aesthetic" → "esthetics"/"esthetic" (lines 54, 56).
+(b) Reference corrections: none needed; all 14 match PubMed.
+(c) New references: none.
+(d) Text changes (round 1):
+| Old | New | Reason |
+|---|---|---|
+| "highest for laboratory-fabricated ceramic" | "highest for fabricated ceramic" | Match ref 14 abstract (PMID 42301611) |
+| "on strong evidence" (Key takeaway 2) | "on moderate-quality evidence" | Ref 5 grades it moderate (PMID 28759120); matches Evidence section |
+(e) For the author:
+- Major: clinical box "composite gives the best result" vs refs 9–11 (Hall/crowns); ART lead sentence "has not survived scrutiny" vs ref 9 (OR 2.67, 2.10).
+- UNVERIFIED: ref 8 later ART advantage attributed to primary molars (abstract silent); uncited claims — enamel half thickness, post-eruptive maturation, "commonest site of caries", saliva as dominant cause of sealant failure, amalgam decline reasons, "sealing caries arrests it", MIH bonds "substantially lower".
+- Details in `reviews/ch24_review.md`.
