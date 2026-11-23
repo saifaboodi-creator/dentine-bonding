@@ -37,3 +37,20 @@ The citations were already in order of first appearance, so refs 1–12 keep the
 - No UNVERIFIED references.
 - The file ends with the book glossary ("Bonding in Dentistry — Glossary", dated Nov 9, 2026), which seems to have been converted together with ch27. It was left in place and its wording was not changed (only the formatting fixes above). Please decide whether it belongs in a separate back-matter file.
 - The ISO/TS 11405 statements have no citation. Consider citing ISO/TS 11405:2015 directly.
+
+## Review loop 2026-11-23
+(a) Formatting: figure caption made consistent with text and takeaway 1 (systematic reviews alone at the apex).
+(b) Reference corrections: none needed; all 15 match PubMed. Text year for ref 15 corrected to 2026.
+(c) New references: none.
+(d) Text changes (round 1):
+| Old | New | Reason |
+|---|---|---|
+| microleakage/nanoleakage "correlate only weakly with clinical outcomes [4]" (text and takeaway) | dye-penetration microleakage does not correlate with any clinical parameter (moderate evidence) [4]; takeaway: not shown to predict clinical outcomes | Ref 4 abstract (PMID 22920539); ref 4 silent on nanoleakage |
+| "self-etch reduced postoperative sensitivity" | "… compared with etch-and-rinse (no difference was found against selective-enamel etch)" | Refs 11, 12 (PMIDs 34481667, 35151466) |
+| "a 2025 umbrella review" | "a 2026 umbrella review" | Reference list |
+| FDI revision "reorganized … into … domains and tied each score to a management decision" | "redefined some categories, placed the functional domain first … and cross-linked each score with a management option" | Ref 7 (PMID 36504246) |
+| caption: RCTs and SRs "at the apex" | RCTs near the top, SRs at the apex | Text, takeaway 1 |
+(e) For the author:
+- Major: "Laboratory bond strength correlates poorly with clinical retention [4,9]" — use the shared cross-chapter wording (immediate predicts poorly; aged correlated better with 5-year retention; ref 9 = PMID 20006379).
+- UNVERIFIED: thermocycling 5–55 °C / "thousands of cycles" vs ref 5; macro-test stress-distribution mechanism vs ref 1.
+- Details in `reviews/ch27_review.md`.
