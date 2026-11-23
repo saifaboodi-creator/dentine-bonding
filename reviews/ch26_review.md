@@ -30,3 +30,30 @@
 | F2 | 3 | "an experimental QAM-containing orthodontic bracket adhesive that reduced bacterial metabolic activity by around 60% immediately" | "in an in-vitro study, an experimental QAM-containing orthodontic bracket adhesive that reduced bacterial metabolic activity by about 60% relative to a commercial primer immediately" | 33950080 |
 | F3 | 4 | "fewer secondary caries or longer survival with ion-releasing restoratives [5]" | "fewer secondary caries or better retention with ion-releasing restoratives [5]" | 42405689 |
 | F4 | 5 | "healing efficiencies of roughly 60–75% at microcapsule loadings of about 5–15 wt%, a substantial mechanical recovery achievable without compromising baseline properties" | "substantial mechanical recovery (roughly 60–75%) at microcapsule loadings of about 5–15 wt%, achievable without compromising baseline properties" | 42869756 |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; F1–F4 confirmed correct; all 15 references re-checked (no retractions). Raw 16 → merged 10; filter by the orchestrator (abstracts re-read: PMIDs 33950080, 36464290). **10 confirmed: 0 critical, 0 major, 10 minor (3 SAFE).** 3 SAFE edits applied. No critical or major findings → loop stops.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 94, ref 10 | "an experimental QAM-containing … adhesive" then "both QAMs" — study tested two adhesives (DMADDM 5 wt%, DMAHDM 10 wt%) (A, B, C) | PMID 33950080 | See F1 | minor | SAFE | |
+| R2-2 | Line 94, ref 11 | "ecological modulation rather than blunt killing" — paper reports a dual function (strong antibacterial ability and modulation) and only a "non-cariogenic state tendency" (A, B) | PMID 36464290 | See F2 | minor | SAFE | |
+| R2-3 | Line 96 | "Here, unusually, there are randomized trials to pool" — previous paragraph pooled 11 trials (ref 8) and 10 RCTs (ref 9) (C) | PMIDs 41878562, 27107550 | See F3 | minor | SAFE | |
+| R2-4 | Line 94 | "two findings temper this" — the second is "the more hopeful signal" (B) | — | Reword | minor | AUTHOR | |
+| R2-5 | Line 98 | "put numbers on that balance" — balance never named (C) | ref 14 | Name the trade-off | minor | AUTHOR | |
+| R2-6 | Lines 24, 60, refs 1, 2 | MMPs "activated by the acidic bonding procedure [1,2]" — neither abstract mentions acid activation (ref 1: released slowly over time; ref 2: present and responsible) (A) | PMIDs 14981122, 22901826 | Check full text of ref 2 | minor | UNVERIFIED | |
+| R2-7 | Line 54, takeaway 3 | Silver: "finite" reservoir vs "persistent broad-spectrum action"; silver claims (discoloration, tissue exposure) uncited (A, B, C) | — | Cite or soften; resolve contradiction | minor | AUTHOR / UNVERIFIED | |
+| R2-8 | Line 46, takeaway 2 | Fluoride release "a burst that tails off", "lesion risk may be lowest", "recharging is imperfect" — uncited (C) | — | Cite or soften | minor | UNVERIFIED | |
+| R2-9 | Lines 64, 72, 76 | Uncited: cross-linkers slow/discoloring; self-healing composites recover much fracture toughness (ref 14 supports; citing would renumber); bioactive universal adhesives "in one bottle"; light/mild warmth to drive reactions (A, B) | ref 14 | Cite (renumber) or soften | minor | AUTHOR / UNVERIFIED | |
+| R2-10 | Lines 28, 88, 92, 100 | "honest" ×3, "stated plainly" — filler under the style rule (B, C) | UPDATE_BRIEF | Cut | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Finding | Old | New | PMID |
+|---|---|---|---|---|
+| F1 | R2-1 | "an experimental QAM-containing orthodontic bracket adhesive that reduced bacterial metabolic activity by about 60% relative to a commercial primer immediately showed" | "experimental orthodontic bracket adhesives containing one of two QAMs, which reduced bacterial metabolic activity by about 60% relative to a commercial primer immediately, showed" | 33950080 |
+| F2 | R2-2 | "to shift a three-species biofilm from a cariogenic toward a non-cariogenic composition, suggesting ecological modulation rather than blunt killing [11]" | "to suppress the cariogenic species in a three-species biofilm, with a tendency toward a non-cariogenic composition — ecological modulation in addition to killing [11]" | 36464290 |
+| F3 | R2-3 | "Here, unusually, there are randomized trials to pool." | "Here too there are randomized trials to pool." | 41878562, 27107550 |
+
+## Loop result
+Stopped after round 2: no critical or major findings. Fixes: 7 in total (round 1: 4 — 2 results/outcomes to abstracts, 1 study-type and comparator, 1 scope; round 2: 3 — 2 results to abstracts, 1 internal consistency). Citations 1..15 in order; figure line intact. Proof stage: ref 14 epub-only.

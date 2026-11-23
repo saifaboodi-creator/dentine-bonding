@@ -181,3 +181,10 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: ref 2 "only a fraction of … a fresh-to-fresh bond"; professional guidance/endorsement and remuneration barriers; "little or no anesthesia"; "buying years of further service"; "consensus approach" for composite repair; repair bond "at least as moisture-sensitive"; repair kits "package exactly these components".
 - Already open from earlier (unchanged): ref 1 and the "repeat restoration cycle"; ref 11 year.
 - Review loop ended after 3 rounds; 10 safe fixes applied.
+
+## Chapter 26 — review loop 2026-11-23 (details and Approve column in `reviews/ch26_review.md`)
+- Major: chlorhexidine in the clinical box and last takeaway ("cheap and low-risk", "usable … best reserved for high-risk patients and deep dentin") vs ref 8 (SR/MA, 11 trials: evidence "does not support its routine use"; "may still be useful for antimicrobial purposes or in high-caries-risk patients") and ref 9; align with Ch 8 (R1 #1).
+- Minor: "Reviews … [13]" (single review; ref 14 carries the payload point); figure "four strategies" vs three failure modes; ion-releasing materials favored for high-risk patients vs refs 5, 12; ethanol-wet bonding vs ref 9; microcapsule mechanism wording; "self-healing" used for two things, refs 13–14 are composites; one-study basis for antibacterial fading; "two findings temper this"; "that balance"; silver "finite" vs "persistent"; filler ("honest" ×3, "stated plainly").
+- UNVERIFIED: MDPB primer marketed/available and its deep-dentin indication (ref 3 abstract in vitro only; cf. Ch 8); "recurrent caries is the commonest reason restorations are replaced"; microcapsule size; S-PRG ion list; particle-loading effects; QAM decline mechanism, resistance and MMP inhibition; mineral-reinforced collagen; pH-responsive paragraph; riboflavin "ultraviolet"; MMP activation by acid [1,2]; silver claims; fluoride burst/recharge; cross-linker discoloration; bioactive universal adhesives; light/warmth triggers.
+- Proof stage: ref 14 epub-only.
+- Review loop ended after 2 rounds (no critical/major in round 2); 7 safe fixes applied.
