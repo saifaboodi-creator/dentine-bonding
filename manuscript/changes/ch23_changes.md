@@ -53,3 +53,16 @@ Renumbering map (old → new): 1→1, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 
 ## (e) UNVERIFIED items / for the author's attention
 - **Reynolds 6–8 MPa benchmark (text, sections "A bond designed to be removed" and Evidence): no citation in the draft.** The usual source, Reynolds IR. A review of direct orthodontic bonding. Br J Orthod. 1975;2(3):171–178, is not indexed in PubMed (citation lookup and author/title searches returned nothing), so it was not added. Please add it from your own records if you want it cited.
 - **Hussain et al. 2026 (new ref 17):** PubMed gives no article number for this BMC Oral Health paper; the citation reads "2026;26(1)" with DOI. Please add the e-location/article number at proof stage.
+
+---
+
+## Review loop 2026-11-23
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 19 references re-verified in PubMed; ref 17 has no article number in PubMed (publisher: 358 — proof stage).
+(c) New references: none.
+(d) Text changes (Round 1): ref 12 year in text made 2026 as in the reference list; "comfortably".
+(e) For the author:
+- Major: ref 9 cited for a claim it does not cover; ref 7 overstated; etch protocol and "moisture control is the single biggest determinant" uncited; Reynolds credited with the orthodontic adaptation (candidate Newman 1965, PMID 5214895).
+- UNVERIFIED: Reynolds 6–8 MPa benchmark (not in PubMed); enamel loss "a few to a few tens of micrometers"; "two or three years"; retainer self-cure example; casein-phosphopeptide pastes claim.
+- Details in `reviews/ch23_review.md`.
