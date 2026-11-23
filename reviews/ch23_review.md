@@ -6,12 +6,12 @@
 
 | # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
 |---|---|---|---|---|---|---|---|
-| 1 | Line 70, refs 8, 9 | Resin-infiltration masking/follow-up claim cites ref 9 (Lopes 2024), a review of diagnostic tools; ref 8 alone supports it; ref 9 cited nowhere else (A, B, C) | PMID 38195439 | Cite [8] only and remove or re-place ref 9 (renumbering) | major | AUTHOR | |
-| 2 | Lines 24, 102 | Reynolds 6–8 MPa benchmark uncited (Reynolds 1975 not in PubMed) (A, B, C) | — | Cite the book/article or soften | major | UNVERIFIED | |
-| 3 | Line 36 | Reynolds "adapted" acid-etch to orthodontics — uncited; usually credited to Newman 1965 (PMID 5214895, no abstract — candidate) (A, B) | PMID 5214895 | Check and cite | major | AUTHOR | |
-| 4 | Line 54 | Enamel loss "a few to a few tens of micrometers" — not supported by refs 4 or 5 (A, B, C) | — | Source or soften | major | UNVERIFIED | |
-| 5 | Lines 36, 92 | 35–37% / 15–30 s etch protocol and "moisture control is the single biggest determinant" uncited; Cochrane ref 13 found no trials on etch time or concentration (B, C) | ref 13 | Cite or soften | major | AUTHOR | |
-| 6 | Ref 7 sentence | "most consistent trial support" for varnish — most RCTs at high risk of bias; benefit mainly in poor-hygiene patients; CO2 laser also recommended; study type not named (A, B, C) | ref 7 | Qualify | major | AUTHOR | |
+| 1 | Line 70, refs 8, 9 | Resin-infiltration masking/follow-up claim cites ref 9 (Lopes 2024), a review of diagnostic tools; ref 8 alone supports it; ref 9 cited nowhere else (A, B, C) | PMID 38195439 | Cite [8] only and remove or re-place ref 9 (renumbering) | major | AUTHOR | Y — Done 2026-11-23 |
+| 2 | Lines 24, 102 | Reynolds 6–8 MPa benchmark uncited (Reynolds 1975 not in PubMed) (A, B, C) | — | Cite the book/article or soften | major | UNVERIFIED | Y — Done 2026-11-23 |
+| 3 | Line 36 | Reynolds "adapted" acid-etch to orthodontics — uncited; usually credited to Newman 1965 (PMID 5214895, no abstract — candidate) (A, B) | PMID 5214895 | Check and cite | major | AUTHOR | Y — Done 2026-11-23 |
+| 4 | Line 54 | Enamel loss "a few to a few tens of micrometers" — not supported by refs 4 or 5 (A, B, C) | — | Source or soften | major | UNVERIFIED | Y — Done 2026-11-23 |
+| 5 | Lines 36, 92 | 35–37% / 15–30 s etch protocol and "moisture control is the single biggest determinant" uncited; Cochrane ref 13 found no trials on etch time or concentration (B, C) | ref 13 | Cite or soften | major | AUTHOR | Y — Done 2026-11-23 |
+| 6 | Ref 7 sentence | "most consistent trial support" for varnish — most RCTs at high risk of bias; benefit mainly in poor-hygiene patients; CO2 laser also recommended; study type not named (A, B, C) | ref 7 | Qualify | major | AUTHOR | Y — Done 2026-11-23 |
 | 7 | Line 66 | "a quarter to nearly all" prevalence range cited to [6] (Gorelick, ~50%); 27–97% is in Salerno [18]; Salerno's pooled ~57% omitted (A, B, C) | ref 18 | Move the citation to [18] | minor | AUTHOR | |
 | 8 | Line 84, ref 12 | "A 2025 systematic review" — reference list and PubMed issue year 2026 (A, B, C) | ref 12 (Int Orthod 2026;24(2)) | See F1 | minor | SAFE | |
 | 9 | Line 24 | "comfortingly" — "comfortably" intended (A, B, C) | — | See F2 | minor | SAFE | |
@@ -36,9 +36,9 @@
 | # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
 |---|---|---|---|---|---|---|---|
 | R2-1 | Line 70, ref 8 | Masking "reported consistently"; "few trials have followed it beyond a year" — ref 8: masking reported "immediately after resin infiltration"; "Only two studies followed original outcomes up to one year" (A, B, C) | PMID 27793705 | See F1 | major | SAFE | |
-| R2-2 | Line 104, ref 13 | Self-etching primers "formally unproven" — rests on the 2013 Cochrane review; later meta-analyses (Dudás 2023, PMID 36222731: 4.9% vs 5.2% failure at 18 months; Namdari 2021, PMID 34629307: shorter bonding time) found no difference (A) | PMIDs 36222731, 34629307 (candidates) | Update with a verified newer meta-analysis | major | AUTHOR | |
-| R2-3 | Line 106, ref 14 | RMGIC: ref 14 reported accurately, but Dudás 2023 found far higher failure with RMGIC (36.6% at 18 months) (A) | PMID 36222731 (candidate) | Add | major | AUTHOR | |
-| R2-4 | Box line 94 vs line 108 | Fluoride varnish for "high-risk patients" (box) vs prevention must not be "reserved for patients judged high-risk" (text) (A) | — | One position | major | AUTHOR | |
+| R2-2 | Line 104, ref 13 | Self-etching primers "formally unproven" — rests on the 2013 Cochrane review; later meta-analyses (Dudás 2023, PMID 36222731: 4.9% vs 5.2% failure at 18 months; Namdari 2021, PMID 34629307: shorter bonding time) found no difference (A) | PMIDs 36222731, 34629307 (candidates) | Update with a verified newer meta-analysis | major | AUTHOR | Y — Done 2026-11-23 |
+| R2-3 | Line 106, ref 14 | RMGIC: ref 14 reported accurately, but Dudás 2023 found far higher failure with RMGIC (36.6% at 18 months) (A) | PMID 36222731 (candidate) | Add | major | AUTHOR | Y — Done 2026-11-23 |
+| R2-4 | Box line 94 vs line 108 | Fluoride varnish for "high-risk patients" (box) vs prevention must not be "reserved for patients judged high-risk" (text) (A) | — | One position | major | AUTHOR | Y — Done 2026-11-23 |
 | R2-5 | Line 66 vs ref 16 | "roughly a quarter to nearly all" vs ref 16's 12–55% at debonding (B) | PMID 37032523 | Align | minor | AUTHOR | |
 | R2-6 | Line 108, ref 18 | 27–97% is the review's background, not a result it "confirmed"; "under-controlled risk" vs "raise some concerns" (B, C) | PMID 38387465 | Reword | minor | AUTHOR | |
 | R2-7 | Line 54, ref 4 | "a thin layer" of enamel vs ref 4: carbide burs "remove a substantial layer" (B) | PMID 25327612 | Decide with R1 #4 | minor | AUTHOR (LINKED R1 #4) | |
@@ -60,7 +60,7 @@
 
 | # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
 |---|---|---|---|---|---|---|---|
-| R3-1 | "Does resin infiltration last?" (line 110), line 70, Key takeaway 6 | Ref 10 pooled changes from post-treatment, so ΔE change 0 (95% CI −0.42 to 0.41, I² = 84%) and no significant change at 12 months mean the masking on average did not change; the chapter reads this as the effect fading. Ref 8: the two one-year studies "reported maintenance of original color masking". What the sources support: "highly inconsistent effects, compounded by limited follow-ups" (A-implicit, B, C) | PMIDs 42139649, 27793705 | Reword: durability not established (heterogeneity, short follow-up), not loss of effect | major | AUTHOR | |
+| R3-1 | "Does resin infiltration last?" (line 110), line 70, Key takeaway 6 | Ref 10 pooled changes from post-treatment, so ΔE change 0 (95% CI −0.42 to 0.41, I² = 84%) and no significant change at 12 months mean the masking on average did not change; the chapter reads this as the effect fading. Ref 8: the two one-year studies "reported maintenance of original color masking". What the sources support: "highly inconsistent effects, compounded by limited follow-ups" (A-implicit, B, C) | PMIDs 42139649, 27793705 | Reword: durability not established (heterogeneity, short follow-up), not loss of effect | major | AUTHOR | Y — Done 2026-11-23 |
 | R3-2 | Line 70, ref 8 | Round-2 fix omitted the rest of the source sentence: the two one-year studies "reported maintenance of original color masking" (A, B, C) | PMID 27793705 | See F1 | minor | SAFE | |
 | R3-3 | Line 70, ref 8 | Ref 8 covered developmental enamel defects as well as white-spot lesions (A) | PMID 27793705 | State the scope (with R2-8) | minor | AUTHOR | |
 | R3-4 | Line 84, ref 12 | Enamel result omitted (15-s phosphoric pre-etch improved adhesion on enamel); could also source the etch time (R1 #5) (C) | PMID 41270430 | Add | minor | AUTHOR (LINKED R1 #5) | |
