@@ -44,3 +44,16 @@ Renumbering map (old → new): 1–7 unchanged; 8→10, 9→11; new refs 8, 9, 1
 
 ## (e) UNVERIFIED items
 None. All original references were verified in PubMed.
+
+---
+
+## Review loop 2026-11-23
+
+(a) Formatting: none.
+(b) Reference corrections (Round 1): ref 5 supplement "56(Suppl 1)" → "56 Suppl 1" (PubMed).
+(c) New references: none.
+(d) Text changes (Round 1): ferrule 1.5–2 mm as in refs (PMIDs 22152612, 41601347); Lai study named as in vitro; Tay 2003 tested chemically cured and dual-cured composites (ref 10 title; now agrees with Ch 15).
+(e) For the author:
+- Critical: "a coronal-to-apical gradient that every intraradicular bond obeys" (line 44, takeaway) — ref 2 found an apical drop for 2 of 4 luting systems.
+- UNVERIFIED: post-length / over-long post advice.
+- Major Author-decision findings in `reviews/ch22_review.md`.
