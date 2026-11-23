@@ -54,3 +54,4 @@ The citations were already in order of first appearance, so refs 1–12 keep the
 - Major: "Laboratory bond strength correlates poorly with clinical retention [4,9]" — use the shared cross-chapter wording (immediate predicts poorly; aged correlated better with 5-year retention; ref 9 = PMID 20006379).
 - UNVERIFIED: thermocycling 5–55 °C / "thousands of cycles" vs ref 5; macro-test stress-distribution mechanism vs ref 1.
 - Details in `reviews/ch27_review.md`.
+- Round 2 (same day): 2 fixes — takeaway 4 corrected to ref 4 (interface tests correlate only partly at best; marginal adaptation moderately with cervical retention; moderate evidence for no microleakage correlation; PMID 22920539); ADM guidance limited to microtensile testing (PMID 28007396). No critical or major findings; loop stopped. New UNVERIFIED: micro-test area (~1 mm²) and stress-distribution mechanism vs ref 2.
