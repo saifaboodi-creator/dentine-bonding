@@ -3883,6 +3883,10 @@ The single most important fact about this whole apparatus, and the thread that t
 
 15. Fernández E, Gil AC, Caviedes R, Díaz L, Bersezio C. Clinical longevity of direct dental restorations: an umbrella review of systematic reviews. J Esthet Restor Dent. 2026;38(2):307–324. doi:10.1111/jerd.70052
 
+```{=openxml}
+<w:p><w:r><w:br w:type="page"/></w:r></w:p>
+```
+
 # Bonding in Dentistry — Glossary
 
 Key terms appear in bold where each chapter first uses them. This glossary gathers them in one place, with a short definition and the chapter where each is developed most fully. Abbreviations are listed under their short form.
