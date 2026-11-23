@@ -112,3 +112,11 @@ R1 #1, #4 (threshold), #8 and #11 were already corrected by SAFE edits in the re
 - Uncited background left unchanged (not in the approved findings' fixes): silane shelf life (single-bottle vs two-component), "silane is chemically happiest…" (minor #18, now prefaced "it is thought"), lithium disilicate "considerably stronger than leucite ceramics" (qualitative; no chapter reference addresses strength).
 - The primer's chemistry ("fluoride source") was dropped: none of the abstracts read states the etching component's chemistry.
 - Minor findings (R1 #7, 9, 10, 17–21; R2-1, 2, 5–10; R3-4–11) were not part of the approved set and remain open where not already fixed in the loop.
+
+## Update 2026-11-23 (author-approved additions from the Quintessence AI cross-check)
+(a) Formatting: none.
+(b) Reference corrections: none; later references renumbered.
+(c) New references (checked in PubMed; abstracts read):
+- 14. da Silva PL, et al. J Esthet Restor Dent. 2024;36(10):1452–1458. doi:10.1111/jerd.13283 — PMID 39016071 (in vitro; one silane-containing universal adhesive on HF-etched lithium disilicate). Old refs 14–15 renumbered 15–16.
+(d) Text changes: Evidence section, after the meta-analysis [8]: separate-silane advantage is product-dependent — adhesive alone 43.3 vs 31.3 MPa (24 h) and 33.6 vs 30.3 MPa (6 months), degradation in both [14]. Key takeaway on silane: adds that the advantage is product-dependent. Product name not used (chemistry-not-brands rule).
+(e) For the author: source of the candidates was the author's Quintessence AI comparison (23 Nov 2026); every figure above is from the PubMed abstract. Citations renumbered in order; figure line intact.

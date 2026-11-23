@@ -36,3 +36,11 @@ Renumbering: old [8] (Bansal) → [9]; in-text "[1,8]" → "[1,9]".
 - None unverified.
 - Heading "The three classes of resin cement" while the text describes "Two broad families" (plus intermediate variants); wording left unchanged — please reconcile heading, text and figure.
 - Ref 8: PubMed lists the e-pub as Dec 2025; volume 42 is the 2026 volume, so year given as 2026.
+
+## Update 2026-11-23 (author-approved additions from the Quintessence AI cross-check)
+(a) Formatting: none.
+(b) Reference corrections: none; later references renumbered.
+(c) New references (checked in PubMed; abstracts read):
+- 9. Pfister JL, et al. J Adhes Dent. 2023;25:177–186. doi:10.3290/j.jad.b4478817 — PMID 37800873 (15-year randomized split-mouth trial; self-adhesive cement with vs without selective enamel etching). Old refs 9–10 renumbered 10–11.
+(d) Text changes: Evidence section, after the 12-year trial [8]: adds the 15-year trial — survival 78.1% with vs 42.9% without selective enamel etching under a self-adhesive resin cement (p = 0.004; recall 56%) [9].
+(e) For the author: source of the candidates was the author's Quintessence AI comparison (23 Nov 2026); every figure above is from the PubMed abstract. Citations renumbered in order; figure line intact.

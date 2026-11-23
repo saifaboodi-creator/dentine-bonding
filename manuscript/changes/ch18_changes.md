@@ -113,3 +113,12 @@ Approved set: every critical or major row in `reviews/ch18_review.md` (round 1: 
 - UNVERIFIED — low-temperature degradation "roughens and microcracks the outer layer and may, over years, reduce the strength" (Aging section): not in the Lughi abstract (PMID 20537701); now hedged ("is thought to"). Check the full text of ref 8 or cite a verified source.
 - Removed (no source; contradicted by refs 9, 10): "over-aggressive air-abrasion — high pressure, coarse particles — can introduce microcracks that weaken the ceramic"; box "avoid high pressure, which damages the ceramic"; takeaway 5 "high pressure drives … microcracks that weaken the ceramic"; the link between air abrasion and later low-temperature degradation. Ch 16 l.30 still says heavy abrasion "can also drive in microcracks" (Ch 16 owner).
 - Not applied: none of the approved findings was left out. Minor findings (not approved) were left unchanged, including brand names (Ivoclean kept in the box and Sukcheep brands kept in Evidence, pending the open brand decision; ZirClean and Katana Cleaner were removed from the Contamination section only because ref 11 did not test them), "evidence-based standard", "single most important discovery", "Zirconia is opaque".
+
+## Update 2026-11-23 (author-approved additions from the Quintessence AI cross-check)
+(a) Formatting: none.
+(b) Reference corrections: none; later references renumbered.
+(c) New references (checked in PubMed; abstracts read):
+- 14. Gardell E, Larsson C, von Steyern PV. Int J Prosthodont. 2021;34(2):163–172. doi:10.11607/ijp.6795 — PMID 33882563 (practice-based RCT, mean 40 months).
+- 15. Aziz AM, El-Mowafy O. J Oral Rehabil. 2023;50(12):1481–1486. doi:10.1111/joor.13580 — PMID 37638559 (retrospective, 176 crowns, 5 years). Old refs 14–17 renumbered 16–19.
+(d) Text changes: Evidence section, after Blatz 2018's "no long-term clinical data … monolithic zirconia" [13]: adds mid-term clinical data — 93.3% survival, no fractures at a mean 40 months (RCT, resin-cemented) [14]; 100% 5-year survival, no loss of retention, no effect of cement type (retrospective, two self-adhesive cements) [15]; notes these report crown survival, not surface-treatment comparisons.
+(e) For the author: source of the candidates was the author's Quintessence AI comparison (23 Nov 2026); every figure above is from the PubMed abstract. Citations renumbered in order; figure line intact.
