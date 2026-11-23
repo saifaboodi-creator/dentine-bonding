@@ -30,3 +30,27 @@
 | F3 | 3 | "A 2025 scoping review" | "A 2026 scoping review" | ref 5 |
 | F4 | 4 | "a systematic review and meta-analysis of repair protocols" | "a systematic review and meta-analysis of in-vitro studies of repair protocols" | ref 4 |
 | F5 | 5 | "laboratory microtensile data" | "laboratory (micro-)tensile data" | ref 13 |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 14 references re-read in PubMed (no retractions or errata). F1, F3, F4, F5 confirmed; F2 found selective (R2-1). Raw 17 → merged 11; filter by the orchestrator (abstracts re-read: PMIDs 21740243, 30189230). **11 confirmed: 0 critical, 1 major (SAFE, fixed — correction of round-1 F2), 10 minor (1 SAFE).** 2 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 58, ref 8 | Round-1 F2 selective: the 35.5 MPa group also used an opaquer; silica coating + silane + adhesive alone gave 20.1 MPa, about equal to sandblasting + alloy primer (19.1 MPa); "non-aged" is not in the abstract; abstract concludes only that conditioning "affected the bond strengths" (A, B, C) | PMID 21740243 | See F1 | major | SAFE | |
+| R2-2 | Ref 10 | Author initials: PubMed "Silva EJNLD", "Fidalgo TKDS" (C) | PMID 30189230 | See F2 | minor | SAFE | |
+| R2-3 | Line 104, refs 5, 13 | Scoping review "drew the same practical line" — holds for glass-ceramics, not oxide ceramics, where ref 13 found no pretreatment improved bonding; "mostly of bond strength" vs abstract "most frequently evaluated outcome" (A, C) | PMIDs 41474072, 40846046 | Qualify | minor | AUTHOR (LINKED open zirconia caveat) | |
+| R2-4 | Line 48 | Alumina air-abrasion or silica coating + silane "somewhat less effective" than HF — uncited; ref 13 supports it for silica coating (+20.58 vs +24.37 MPa, overlapping CIs); no cited source compares alumina with HF for all glass-ceramics (A, B, C) | refs 4, 13 | Cite [4,13] and limit to silica coating, or soften | minor | AUTHOR | |
+| R2-5 | Line 42 | "does not reach the cohesive strength of the original material" — uncited; ref 2 (in vitro) supports it ("the highest for the cohesive strength") (A, B, C) | PMID 21571359 | Add [2] (order unchanged) | minor | AUTHOR | |
+| R2-6 | Line 102, ref 3 | Omits "heterogeneity was high", "medium and high risk of bias", and that silane "could increase" repair bond strength (B) | PMID 33073776 | Add caveats | minor | AUTHOR | |
+| R2-7 | Line 104, ref 4 | Omits the conclusion that "the use of adhesive is optional when silane is applied" (B) | PMID 37635007 | Add | minor | AUTHOR | |
+| R2-8 | Line 102, ref 12 | "most interventions … were repairs" matches the abstract wording, but its own counts (353 failures, 183 replacements) imply at most 170 repairs — check full text (A, C) | PMID 35221128 | Check | minor | AUTHOR | |
+| R2-9 | Figure vs text | Zirconia row omits the adhesive step; glass-ceramic row gives no air-abrasion/silica-coating alternative (C) | — | Caption note or redraw | minor | AUTHOR | |
+| R2-10 | Line 70 | "it is worth holding in view as a single picture" — filler (B) | UPDATE_BRIEF | Cut | minor | AUTHOR | |
+| R2-11 | Line 58 | "Laboratory studies are more encouraging for tribochemical silica coating" — rests on ref 9; ref 8 does not show silica coating as such superior (C) | PMIDs 21740243, 38905606 | Cite [9] for the lead, or soften | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Finding | Old | New | PMID |
+|---|---|---|---|---|
+| F1 | R2-1 | "in non-aged amalgam the best silica-coating protocol (35.5 MPa) bonded significantly more strongly than a sandblasting-plus-alloy-primer protocol (19.1 MPa) [8]" | "in one study bond strength depended on the conditioning protocol, the highest (35.5 MPa) with silica coating, silane, an opaquer, and adhesive, against 20.1 MPa for silica coating, silane, and adhesive alone and 19.1 MPa for one sandblasting-plus-alloy-primer protocol [8]" | 21740243 |
+| F2 | R2-2 | "Silva EJNL … Fidalgo TKS" | "Silva EJNLD … Fidalgo TKDS" | 30189230 |
