@@ -55,3 +55,14 @@ The citations were already in order of first appearance, so refs 1–12 keep the
 - UNVERIFIED: thermocycling 5–55 °C / "thousands of cycles" vs ref 5; macro-test stress-distribution mechanism vs ref 1.
 - Details in `reviews/ch27_review.md`.
 - Round 2 (same day): 2 fixes — takeaway 4 corrected to ref 4 (interface tests correlate only partly at best; marginal adaptation moderately with cervical retention; moderate evidence for no microleakage correlation; PMID 22920539); ADM guidance limited to microtensile testing (PMID 28007396). No critical or major findings; loop stopped. New UNVERIFIED: micro-test area (~1 mm²) and stress-distribution mechanism vs ref 2.
+
+## Review 2026-11-23 (author-approved critical/major findings)
+(a) Formatting: none.
+(b) Reference corrections: none. Sources re-read in PubMed: refs 3, 4, 9 (PMIDs 28007396, 22920539, 20006379).
+(c) New references: none.
+(d) Text changes:
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| "Laboratory bond strength correlates poorly with clinical retention: a material can top the bench rankings and perform ordinarily in the mouth, or vice versa [4,9]." | "Laboratory bond strength is an imperfect predictor of clinical retention: immediate bond strength predicts it poorly, whereas aged bond strength correlated better with 5-year clinical retention in a literature review, and tensile tests correlate better than shear tests only when data from different institutes are pooled [4,9]. A material can top the bench rankings and perform ordinarily in the mouth, or vice versa." | R1 #2 | Shared cross-chapter wording (Ch 1, 7, 8; ref 9 = PMID 20006379, literature review); ref 4 (PMID 22920539): correlation "only partly established", tensile better than shear when pooled |
+| Takeaway 7: "laboratory bond strength correlates poorly with clinical retention:" | "laboratory bond strength predicts clinical retention imperfectly — immediate bond strength poorly, aged bond strength better:" | R1 #2 | As above; ref 3 (PMID 28007396): aged µTBS the best practical surrogate |
+(e) For the author: the "aged … 5-year" point rests on the full text of ref 9 (its abstract gives no result), as in Ch 1, 7 and 8; check against the publisher's PDF. Line 26 ("the promise is often not kept") left as is. Minor and UNVERIFIED items stay open. Citations 1..15 unchanged; figure line intact.
