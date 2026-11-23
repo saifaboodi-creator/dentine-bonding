@@ -28,3 +28,28 @@
 |---|---|---|---|
 | F1 | "A 2025 systematic review (36 of its 37 studies in vitro)" | "A 2026 systematic review (36 of its 37 studies in vitro)" | ref 12 (2026;24(2)) |
 | F2 | "sits comfortingly inside the window" | "sits comfortably inside the window" | — (wording) |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; both round-1 fixes confirmed; reference details match PubMed (ref 8 initials "TMF" match PubMed's fore name "T M F" — discarded). Raw 21 → merged 13. Filter done by the orchestrator (abstract re-read: PMID 27793705). **13 confirmed: 0 critical, 4 major (1 SAFE, 3 Author), 9 minor.** 1 SAFE edit applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 70, ref 8 | Masking "reported consistently"; "few trials have followed it beyond a year" — ref 8: masking reported "immediately after resin infiltration"; "Only two studies followed original outcomes up to one year" (A, B, C) | PMID 27793705 | See F1 | major | SAFE | |
+| R2-2 | Line 104, ref 13 | Self-etching primers "formally unproven" — rests on the 2013 Cochrane review; later meta-analyses (Dudás 2023, PMID 36222731: 4.9% vs 5.2% failure at 18 months; Namdari 2021, PMID 34629307: shorter bonding time) found no difference (A) | PMIDs 36222731, 34629307 (candidates) | Update with a verified newer meta-analysis | major | AUTHOR | |
+| R2-3 | Line 106, ref 14 | RMGIC: ref 14 reported accurately, but Dudás 2023 found far higher failure with RMGIC (36.6% at 18 months) (A) | PMID 36222731 (candidate) | Add | major | AUTHOR | |
+| R2-4 | Box line 94 vs line 108 | Fluoride varnish for "high-risk patients" (box) vs prevention must not be "reserved for patients judged high-risk" (text) (A) | — | One position | major | AUTHOR | |
+| R2-5 | Line 66 vs ref 16 | "roughly a quarter to nearly all" vs ref 16's 12–55% at debonding (B) | PMID 37032523 | Align | minor | AUTHOR | |
+| R2-6 | Line 108, ref 18 | 27–97% is the review's background, not a result it "confirmed"; "under-controlled risk" vs "raise some concerns" (B, C) | PMID 38387465 | Reword | minor | AUTHOR | |
+| R2-7 | Line 54, ref 4 | "a thin layer" of enamel vs ref 4: carbide burs "remove a substantial layer" (B) | PMID 25327612 | Decide with R1 #4 | minor | AUTHOR (LINKED R1 #4) | |
+| R2-8 | Lines 70, 110, ref 10 | Ref 10 covered white-spot lesions of any origin, ages 7–40 (B) | ref 10 | State the scope | minor | AUTHOR | |
+| R2-9 | Line 38, ref 2 | Umbrella review: most included reviews low or critically low quality (4 of 7 critically low, AMSTAR-2) (B, C) | PMID 40592029 | Add | minor | AUTHOR | |
+| R2-10 | Line 58 | Lasers "soften the adhesive"; silane-coated ceramic brackets bond more tenaciously; shattering — uncited; ref 19 supports only lower debonding force (A, B, C) | ref 19 | Cite or soften | minor | UNVERIFIED | |
+| R2-11 | Box | "hydrofluoric acid plus silane for porcelain" vs text and refs 11, 12 (protocol depends on ceramic; intraoral HF undesirable) (C) | refs 11, 12 | Align | minor | AUTHOR | |
+| R2-12 | Aligner-attachment paragraph | Uncited; learning objective 3 relies on it (C) | — | Cite or soften | minor | UNVERIFIED | |
+| R2-13 | Line 70 | Remineralization / CPP-ACP claim could cite refs 15, 17 (ref 7 disagrees on CPP-ACP); ref 12 covered fixed retainers too (A) | — | Cite; add scope | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "partial or complete masking is reported consistently, although few trials have followed it beyond a year and the overall evidence is not yet strong [8,9]" | "partial or complete masking is reported immediately after treatment, although only two studies followed it up to one year and the overall evidence is not yet strong [8,9]" | 27793705 |

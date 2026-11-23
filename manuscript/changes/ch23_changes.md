@@ -66,3 +66,4 @@ Renumbering map (old → new): 1→1, 2→3, 3→4, 4→5, 5→6, 6→7, 7→8, 
 - Major: ref 9 cited for a claim it does not cover; ref 7 overstated; etch protocol and "moisture control is the single biggest determinant" uncited; Reynolds credited with the orthodontic adaptation (candidate Newman 1965, PMID 5214895).
 - UNVERIFIED: Reynolds 6–8 MPa benchmark (not in PubMed); enamel loss "a few to a few tens of micrometers"; "two or three years"; retainer self-cure example; casein-phosphopeptide pastes claim.
 - Details in `reviews/ch23_review.md`.
+- Round 2 (same day): 1 fix — resin-infiltration masking as in ref 8 (immediately after treatment; two studies up to one year; PMID 27793705). New major Author items: self-etching primers "formally unproven" and RMGIC failure — newer meta-analyses (candidates Dudás 2023, PMID 36222731; Namdari 2021, PMID 34629307); fluoride-varnish box vs text. UNVERIFIED: laser and ceramic-bracket claims (line 58); aligner-attachment paragraph.
