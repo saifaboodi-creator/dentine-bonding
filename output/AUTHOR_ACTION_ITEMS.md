@@ -155,3 +155,9 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: bond-or-cement rule; ref 10 fistula direction; screw-retention trend; RMGI "popular default"; cement-retention advantages; "an increasing share of modern crowns".
 - Loop ended after 3 rounds (limit); 7 safe fixes applied.
 
+## Chapter 22 — review loop and review 2026-11-23 (details in `reviews/ch22_review.md`)
+- **Applied 2026-11-23 (author-approved critical/major):** all 14 critical/major rows done (gradient, ferrule, hypochlorite mechanism, fiber posts, self-adhesive cements, light- vs dual-cure, sclerotic dentin, post length); refs renumbered (Hajeer 2026 now ref 7).
+- Minor (open): C-factor model's thin-film compensation and "bond consumed" sentence; "oxidized" apical dentin uncited; "chief reasons" ranking; ref 13 heterogeneity caution; ref 7 study type; "at least as well as metal"; "reassuring"/"serves well" vs ref 12's 57.7% 10-year success; ref 10 generalized and "silicoating = tribochemical"; metal posts "often unrestorable" fractures and retrievability/color claims uncited; sodium ascorbate trigger (>2.5% for >1 min) in box and takeaway; Zhou's "collagen crosslinkers" grouping; Antunes heterogeneity caveat; EDTA statement could cite ref 8 (renumbering); crown-vs-composite point in box/takeaways; Tay 2005 is a sealer model; Zhou RA exception; Morris "completely reversed"; fiber vs metal takeaway; "over a generation", "more elegant", "encouragingly".
+- UNVERIFIED: post-length / over-long post rule; moisture and light obstacles (now uncited); free-radical mechanism (hedged); apical light penetration "barely or not at all"; posts "increasingly" bonded.
+- Review loop ended after 3 rounds (limit); 7 safe fixes applied.
+
