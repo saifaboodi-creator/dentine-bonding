@@ -46,3 +46,16 @@ Renumbering map (old → new): 1–7 unchanged; 8→10, 9→13; new refs 8, 9, 1
 - Ref 9 (Moradianlotfi 2026) has no DOI in PubMed. It is cited with PMID only (42746821). Add the DOI if the journal assigns one.
 - Doolgindachbaporn was published online in 2025 and is cited by its issue year (2026;135(3)).
 - The Doolgindachbaporn meta-regression (zinc oxide cement linked with more bone loss) and Moradianlotfi (zinc oxide cements leave the least residue) point in different directions on zinc oxide cements. The text reports both without a recommendation. The author may want to add a view.
+
+---
+
+## Review loop 2026-11-23
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 13 references re-verified in PubMed; ref 9 has no DOI in PubMed.
+(c) New references: none.
+(d) Text changes (Round 1): Wilson 2009 result restated as in the abstract (25 of 33 cleaned sites at 30 days; PMID 19722787); in-vitro labels for refs 5–7 (PMIDs 21382089, 32631640).
+(e) For the author:
+- Major: self-adhesive "comparable clinical performance [2,13]" vs Manso; Wilson framed as causal; "near-parallel" vs Goodacre 10–20°; "no connective-tissue attachment"; "one of the leading avoidable causes"; bond-or-cement rule uncited; Ch 18 Blatz conflict.
+- UNVERIFIED: bond-or-cement rule and "glass-ceramic … bonded whatever the retention form"; ref 10 "less fistula and suppuration" direction.
+- Details in `reviews/ch21_review.md`.
