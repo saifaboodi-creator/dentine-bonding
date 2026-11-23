@@ -100,3 +100,17 @@ All critical and major findings in `reviews/ch06_review.md` (#1–#9) were appro
 - Finding #8 not applied in Ch 6: handled in Ch 1 (crosswalk promise removed there).
 - Still open from the review: pH thresholds attributed to ref 2 (#17, minor, UNVERIFIED); brand names in the table, benchmark sentence, two-step self-etch paragraph and takeaway 3 (#18, minor, open brand decision); ref 14 article number (proof stage).
 - Correction to section (e) of the 2026-11-17 entry: "Chapter 27 refers back to them" is false — Chapter 27 does not discuss the benchmark adhesives; the cross-reference now points to its general principle of ranking against reference adhesives (#7).
+
+## Update 2026-11-23 (selective enamel etching; author-approved handoff from the Google Doc review)
+(a) Formatting: none.
+(b) Reference corrections: none. Old refs 12–15 renumbered 13–16.
+(c) New references (all checked in PubMed; abstracts read):
+- 12. Ma KS, Wang LT, Blatz MB. J Prosthodont Res. 2023;67(1):35–44. doi:10.2186/jpr.JPR_D_21_00279 — PMID 35691823 (SR and network meta-analysis of 16 double-blind RCTs).
+- 17. Ñaupari-Villasante R, et al. Dent Mater. 2023;39(6):586–594. doi:10.1016/j.dental.2023.04.007 — PMID 37147235 (5-year multicenter RCT).
+- 18. Omoto ÉM, et al. J Adhes Dent. 2025;27:209–219. doi:10.3290/j.jad.c_2318 — PMID 41165258 (5-year RCT).
+(d) Text changes:
+| Old | New | Reason |
+|---|---|---|
+| "…(low to very low certainty) [11], and a 2026 network meta-analysis…" | adds: network meta-analysis of 16 double-blind RCTs (>12 months) — higher risks of marginal discoloration, unfavorable marginal adaptation, and unfavorable retention and fractures with self-etch alone than with etch-and-rinse; similar risks for etch-and-rinse and selective enamel etching [12] | Ma 2023 abstract |
+| Evidence section, after the 7.5-year RCT [16] | adds two 5-year RCTs: retention 81% self-etch vs 87% selective enamel etching (78–84% etch-and-rinse; no significant difference) [17]; similar survival with and without selective enamel conditioning, but more marginal-integrity defects in the selectively etched composite group than in the resin-modified glass-ionomer groups [18] | Ñaupari-Villasante 2023 and Omoto 2025 abstracts; product names not used (chemistry-not-brands rule) |
+(e) For the author: the Google Doc "Ch06 Classification of Adhesive Strategies" is an older version (10 references) and its suggestion numbering ([11]–[13]) does not match this master; the Doc's "did not significantly change retention" sentence was already replaced here in the review loop. The Doc's conclusion "recommended chiefly for margin quality" was not carried over: Omoto 2025 found more marginal defects with selective enamel etching than with the glass-ionomer groups. Optional for Ch 11: Omoto 2025 found NCCL retention influenced by tooth type (premolars), degree of dentin sclerosis, and marginal tissue recession. Citations 1..18 in order; figure line intact.
