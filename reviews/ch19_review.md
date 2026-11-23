@@ -50,3 +50,33 @@ All re-checked by the orchestrator against the PubMed abstracts.
 | R2-6 | Lines 42, 44 | Primer sentences uncited although refs 1 and 4 cover them; "thiol" still unsupported (A) | — | Cite [1], [4]; LINKED to R1 items | minor | AUTHOR | |
 | R2-7 | Line 7 | "the oldest branch of adhesive prosthodontics" uncited (C) | — | Soften or log | minor | UNVERIFIED | |
 | R2-8 | Finding #1 fix | If the optional silica-coating point is added, keep the brand name out of the text (C) | — | — | minor | AUTHOR | |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 14 references re-checked (match; none retracted; refs 12 and 14 still Epub); round-1 fixes confirmed; all numbers match their abstracts. Raw 14 → merged 12. Filter done by the orchestrator (abstracts re-read: PMIDs 19328279, 20157664, 37978008, 15732550, 28688950). **12 confirmed: 0 critical, 2 major (Author), 10 minor.** 2 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 72 (also line 28) | The "whereas" sentence sets a resin luting-cement study [7] against denture-base PMMA studies [2,8] (ref 1 is denture-base work too) without naming the material; and Fonseca [7] tested a thiouracil and a thione-phosphate primer — sulfur primers the chapter assigns to noble alloys — one of them the same product as group 2 in Matsuda [2] (A, C) | PMID 19328279; PMID 20157664; PMID 10722903 (ref 3 names both primers) | Name the material each study bonded and the primer chemistry tested; LINKED to R1 #9 | major | AUTHOR | |
+| R3-2 | Learning objective 3 (line 15) | Tribochemical coating followed by "coupling chemistry matched to the metal (phosphate/sulfur)" — lines 46, 64, 83 say silane follows coating for either metal (B) | — | "…or tribochemical coating then silane for either" | major | AUTHOR | |
+| R3-3 | Line 72, ref 2 | "after thermocycling" — the abstract does not tie the significant improvement to the post-thermocycling time point (C) | PMID 20157664: "The strengths decreased after thermocycling in all combinations. Among the treatment methods assessed, groups 2 and 4 showed significantly (p < 0.05) enhanced shear bond strengths" | See F1 | minor | SAFE | |
+| R3-4 | Line 72, ref 8 | Merges two findings: MDP primers "showed the highest" values among primers; air abrasion + MDP primer "increased" the bond (A, B) | PMID 37978008 | See F2 | minor | SAFE | |
+| R3-5 | Box line 60, line 42 | No particle size; refs 2, 3, 7 used 50 µm (50–70 µm) alumina; ref 5 used 125 µm, which smoothed cast alloys; no abstract gives a pressure (C) | PMIDs 20157664, 10722903, 19328279 | "50 µm alumina [2,3,7]" | minor | AUTHOR | |
+| R3-6 | Takeaway 5 (line 84) | Repeats "milled alloys cleaner and denser" / "laser-sintered more porous" (round-1 #5, #6 cover line 50 only) (B) | — | Change with #5, #6 | minor | AUTHOR | |
+| R3-7 | Review Q2 (line 91) | Asks why MDP bonds "poorly to a noble alloy"; no cited source compares primers on noble alloys (B) | — | Reword as suitability | minor | AUTHOR | |
+| R3-8 | Line 50 | "Laser-sintered frameworks … are the newest route" uncited (B) | — | Soften | minor | UNVERIFIED | |
+| R3-9 | Line 7, takeaway 1 | Metal crown luting "depends on" a resin–metal bond — uncited; line 22 says "in varying degrees" (A) | — | Align | minor | AUTHOR | |
+| R3-10 | Line 74, ref 10 | Kern 2017 is retrospective (MeSH); mean follow-up 92.2 months; 98.2% is an estimated 10-year rate (A) | PMID 28688950: "The mean observation time of the RBFDPs was 92.2±33months" | Add the design and follow-up | minor | AUTHOR | |
+| R3-11 | Line 74, ref 13 | Ma also reports 84.3% success for resin-bonded FDPs, omitted (A) | PMID 42575241 | Add | minor | AUTHOR | |
+| R3-12 | Box, line 42 | "controlled pressure" vs Ch 18 "moderate pressure" (A) | PMID 25059831 | Align | minor | AUTHOR | |
+
+Note: round-1 #1 and #2 (tribochemical "durability caveat", line 46 and takeaway 4) are now also contradicted by the revised Ch 18 (citing PMID 37274447) — LINKED to Ch 16 and Ch 18.
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "cast titanium and cobalt-chromium after thermocycling [2]" | "cast titanium and cobalt-chromium, tested before and after 10,000 thermocycles [2]" | 20157664 |
+| F2 | "points the same way: air-abrasion with alumina followed by a 10-MDP-based primer gave the highest bond strengths [8]" | "points the same way: 10-MDP-based primers gave the highest bond strengths among the primers tested, and air-abrasion with alumina followed by a 10-MDP-based primer increased the bond [8]" | 37978008 |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and two major Author items. Fixes: 5 in total (round 1: 3 study-type/wording; round 2: 0; round 3: 2 result wording) — no reference details needed correction. Citations 1..14 in order; figure line intact.
