@@ -56,3 +56,28 @@
 |---|---|---|---|
 | F1 | "pooled marginal bone changes of 0.20 mm for cement-retained and 0.11 mm for screw-retained crowns" | "pooled marginal bone changes of 0.201 mm for cement-retained and 0.105 mm for screw-retained crowns" | 40393900 |
 | F2 | "so excess can be seen and removed (in vitro) [5]," | "so excess can be seen and removed, as an in-vitro study showed [5]," | 21382089 |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 13 references match PubMed (none retracted); all round 1–2 fixes confirmed factually (F2 wording reworded again for readability). Raw 12 → merged 9. Filter done by the orchestrator. **9 confirmed: 0 critical, 2 major (Author), 7 minor.** 2 SAFE edits applied (one style).
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 48, line 72, takeaway 82 | Screw-retained restoration "uses no cement at all" / "cement-free" — crowns on titanium bases are bonded to the base extraorally; ref 4 concerns titanium-base abutments; a 2024 systematic review covers bonding them (C) | PMID 39871463; PMID 39189297 (Ntovas 2024, candidate) | "no cement in the mouth" | major | AUTHOR | |
+| R3-2 | Line 32 | Bonded cases "an increasing share of modern crowns" — uncited (C) | — | Cite or soften | major | UNVERIFIED | |
+| R3-3 | Box, takeaway | "glass-ionomer leaves less residue than resin cement" stated as a rule — one RCT (ref 8); ref 9 reports "mixed outcomes" for glass-ionomer (A, C) | PMIDs 41795226, 42746821 | Qualify | minor | AUTHOR | |
+| R3-4 | Line 42 vs lines 52, 72 | Zinc oxide and polycarboxylate cements compared without being introduced (A) | PMIDs 37232125, 40393900 | Add to the cement list | minor | AUTHOR | |
+| R3-5 | Line 52, ref 7 | Ref 7 also found venting the abutment reduces residual cement; not mentioned (A) | PMID 37232125 | Optional addition | minor | AUTHOR | |
+| R3-6 | Ref 11 | A critical letter on inclusion bias (PMID 41420642) and the authors' reply (PMID 41496002) are published; no abstracts (B) | PMIDs 41420642, 41496002 | Optionally note the result rests on six studies | minor | AUTHOR | |
+| R3-7 | Lines 52, 64, 83 | "extra-orally" — US "extraorally" (ref 6 title uses "extraoral") (B) | — | See F2 | minor | SAFE | |
+| R3-8 | Line 52 (round-2 F2) | "as an in-vitro study showed [5]" breaks the list; mixed spellings in one paragraph (A, B, C) | — | See F1 | minor | SAFE | |
+| R3-9 | Takeaway 81 | "RMGI" not defined (C) | — | Spell out | minor | AUTHOR | |
+
+### Fixes applied (round 3)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "so excess can be seen and removed, as an in-vitro study showed [5]," | "so excess can be seen and removed (shown in vitro) [5]," | 21382089 |
+| F2 | "extra-orally" (3×) | "extraorally" | — (US spelling) |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and two major Author items. Fixes: 7 in total (round 1: 3; round 2: 2; round 3: 2) — number, study-type and wording corrections to match the cited abstracts, plus one spelling fix; no reference details needed correction. Citations 1..13 in order; figure line intact.
