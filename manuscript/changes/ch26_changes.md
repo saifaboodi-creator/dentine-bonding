@@ -62,3 +62,14 @@ No bibliographic errors found. Renumbered because of the new references.
 - UNVERIFIED: MDPB primer marketed/available and its deep-dentin indication (ref 3 abstract: in-vitro only); "recurrent caries is the commonest reason restorations are replaced"; microcapsule size; S-PRG ion list; particle-loading effects; QAM decline mechanism, resistance and MMP inhibition; mineral-reinforced collagen; pH-responsive paragraph; riboflavin "ultraviolet".
 - Details in `reviews/ch26_review.md`.
 - Round 2 (same day): 3 fixes — ref 10 two QAM adhesives (PMID 33950080); ref 11 dual function and "tendency" (PMID 36464290); "unusually" removed (refs 8, 9 already pooled trials). No critical or major findings; loop stopped. New UNVERIFIED: MMP activation by acid [1,2]; silver claims; fluoride burst/recharge; cross-linker discoloration; bioactive universal adhesives; light/warmth triggers.
+
+## Review 2026-11-23 (author-approved critical/major findings)
+(a) Formatting: none.
+(b) Reference corrections: none. Sources re-read in PubMed: ref 8 (PMID 41878562), ref 9 (PMID 27107550).
+(c) New references: none.
+(d) Text changes:
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Box: "Chlorhexidine can be applied to etched dentin before bonding as an adjunct aimed at slowing hybrid-layer breakdown — cheap and low-risk, though its clinical benefit is unproven (see below)." | "Chlorhexidine can be applied to etched dentin before bonding, but pooled clinical trials have shown no better retention, sensitivity, or secondary-caries outcomes, and the evidence does not support its routine use to prolong the bond; it may still be considered for its antimicrobial effect in high-caries-risk patients (see below)." | R1 #1 | Ref 8 (SR/MA, 11 trials): no differences; "does not support its routine use"; "may still be useful for antimicrobial purposes or in high-caries-risk patients"; ref 9: benefit "not supported by sufficient evidence"; uncited "low-risk" removed |
+| Last takeaway: "… and chlorhexidine as a low-cost adjunct are usable — best reserved for high-risk patients and deep dentin — while …" | "… and an MDPB antibacterial primer are usable — best reserved for high-risk patients and deep dentin — and chlorhexidine is at most an antimicrobial adjunct in high-caries-risk patients, since pooled trials show no gain in bond longevity; meanwhile …" | R1 #1 | As above |
+(e) Not applied / for the author: Ch 8 still calls chlorhexidine "a reasonable low-cost adjunct" (box line 76, takeaway line 89); align Ch 8 with this wording if wanted. Minor and UNVERIFIED items stay open. Citations 1..15 unchanged; figure line intact.
