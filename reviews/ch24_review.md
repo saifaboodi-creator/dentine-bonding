@@ -27,3 +27,28 @@
 | F2 | 4 | "resin sealants prevent occlusal caries on strong evidence" | "resin sealants prevent occlusal caries on moderate-quality evidence" | PMID 28759120 |
 | F3 | 5 | "strength, wear, and aesthetics," | "strength, wear, and esthetics," | US spelling |
 | F4 | 5 | "environmental and aesthetic reasons" | "environmental and esthetic reasons" | US spelling |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; all four round-1 fixes confirmed correct; all 14 references re-checked against PubMed (no retractions, no newer Cochrane versions). Raw 13 → merged 10; filter by the orchestrator (abstract re-read: PMID 37372913). **10 confirmed: 0 critical, 0 major, 10 minor (1 SAFE).** 1 SAFE edit applied. No critical or major findings → loop stops.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 104, ref 5 | "among the best-established findings in preventive dentistry" — Cochrane grades it moderate-quality; quality reduced at longer follow-up (F2 fixed the takeaway only) (A, B) | PMID 28759120 | "well established, on moderate-quality evidence" | minor | AUTHOR | |
+| R2-2 | Line 104, ref 5 | "11% to 51%" reads as relative; abstract gives absolute reductions in decayed surfaces depending on baseline risk (16%→5.2%, 70%→19%); pooled OR 0.12 (A) | PMID 28759120 | Add "depending on baseline caries risk" or the OR | minor | AUTHOR | |
+| R2-3 | Line 110, ref 12 | Study type not named (SR/MA) (A) | PMID 37372913 | See F1 | minor | SAFE | |
+| R2-4 | Line 106, ref 8 | Conclusion reported without caveat: "A low risk of bias was observed for two reports" of 14 trials (B) | PMID 33883705 | Add | minor | AUTHOR | |
+| R2-5 | Line 110, ref 13 | "retained protein", "post-eruptive breakdown" credited to Almulhim (narrative review); abstract lists reduced mineralization, hypersensitivity, anesthesia, behavior, retention; full text PMC8369532 unchecked (B) | PMID 34506432 | Check full text | minor | UNVERIFIED | |
+| R2-6 | Line 108, refs 10, 11 | Hall "comparable to conventional preformed metal crowns … consistent with the broader Cochrane review" — Hu pooled non-randomized studies (I² 89.5%); Cochrane: "There are no RCTs comparing crowns fitted conventionally versus using the Hall Technique" (C) | PMIDs 36185501, 26718872 | Qualify | minor | AUTHOR | |
+| R2-7 | Figure caption/flowchart (line 64) | Preformed metal crown (Hall or conventional) reachable only on the "dry field = yes" branch, vs body/box/footnote: Hall needs no isolation; review question 3 then lacks a clear answer (linked R1 #1) (C) | PMID 36185501 | Extend caption (figure unchanged) | minor | AUTHOR (LINKED R1 #1) | |
+| R2-8 | Line 26, ref 2 | Reduced etching time: no effect on immediate bond strength (P = .95, .69), marginal aged effect (P = .04), "All studies presented high bias risk" not stated (C) | PMID 33405356 | Add limits | minor | AUTHOR | |
+| R2-9 | Line 40 | GI sealant "lost … as a visible bulk" while leaving "fluoride-rich material in the depths" — uncited; Cochrane: GI evidence inconclusive (A, C) | PMID 28759120 | Cite or soften | minor | UNVERIFIED | |
+| R2-10 | Lines 48, 68, 72 | Uncited: HV-GI "definitive restorations in many primary molars" (ref 8 supports but citing would renumber); MIH prevalence "wide range" (ref 13 2.5–40.2%, renumber); removing all affected enamel "gives a reliable bonding substrate" vs line 110 "not definitively established" (A, C) | refs 8, 13 | Cite (renumber) or soften | minor | AUTHOR / UNVERIFIED | |
+
+### Fixes applied (round 2)
+| Edit | Finding | Old | New | PMID |
+|---|---|---|---|---|
+| F1 | R2-3 | "MIH is common and is associated with a higher caries experience" | "MIH is common, and a systematic review and meta-analysis found it associated with a higher caries experience" | 37372913 |
+
+## Loop result
+Stopped after round 2: no critical or major findings. Fixes: 5 in total (round 1: 4 — 1 number/wording to abstract, 1 evidence grade made consistent with source, 2 US spelling; round 2: 1 study-type label). Citations 1..14 in order; figure line intact. Proof stage: refs 8 and 14 still epub-only in PubMed.

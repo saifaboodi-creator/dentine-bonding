@@ -59,3 +59,4 @@ Renumbering map (old → new): 1–6 unchanged; 7→8, 8→10, 9→11, 10→12, 
 - Major: clinical box "composite gives the best result" vs refs 9–11 (Hall/crowns); ART lead sentence "has not survived scrutiny" vs ref 9 (OR 2.67, 2.10).
 - UNVERIFIED: ref 8 later ART advantage attributed to primary molars (abstract silent); uncited claims — enamel half thickness, post-eruptive maturation, "commonest site of caries", saliva as dominant cause of sealant failure, amalgam decline reasons, "sealing caries arrests it", MIH bonds "substantially lower".
 - Details in `reviews/ch24_review.md`.
+- Round 2 (same day): 1 fix — study type named for ref 12 (systematic review and meta-analysis, PMID 37372913). No critical or major findings; loop stopped. New UNVERIFIED: ref 13 credited with retained protein and post-eruptive breakdown (abstract silent); GI sealant leaving "fluoride-rich material in the depths"; removal of all affected MIH enamel "gives a reliable bonding substrate".
