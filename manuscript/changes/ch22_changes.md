@@ -57,3 +57,4 @@ None. All original references were verified in PubMed.
 - Critical: "a coronal-to-apical gradient that every intraradicular bond obeys" (line 44, takeaway) — ref 2 found an apical drop for 2 of 4 luting systems.
 - UNVERIFIED: post-length / over-long post advice.
 - Major Author-decision findings in `reviews/ch22_review.md`.
+- Round 2 (same day): 3 fixes — Lai hedge "may be related to … redox potential" (PMID 11706952); "biomechanical reinforcement" (PMID 41601347); Tay named as in vitro (PMID 12729081). New major Author items: ferrule "does more for long-term survival than any refinement of the post cementation" (text, box, takeaway, Review Q5) vs ref 6; "well demonstrated" gradient (line 70); fiber posts "default" / "largely replaced metal posts" uncited; takeaway free-radical mechanism.
