@@ -43,3 +43,20 @@ No bibliographic errors found. Renumbered because new references 5, 11, 13 and 1
 - Ref 11 (Oper Dent): PubMed gives volume 50, issue 5, pages 477–490, with an article date of 5 Feb 2026. Volume 50 is the 2025 volume, so it is cited as 2025. Please confirm the issue year against the journal.
 - Ref 1 (Eltahlah 2018) supports replacement patterns and secondary caries as the main reason for replacement. It does not describe the "repeat restoration cycle" itself. Consider adding a primary source for the cycle concept.
 - Kanzow [13] found no benefit of surface pretreatment on oxide ceramics, but that rests on two studies only. The book's air-abrasion + MDP recommendation for zirconia repair was kept, with that caveat.
+
+## Review loop 2026-11-23
+(a) Formatting: none.
+(b) Reference corrections: none needed in the list; text year for ref 5 corrected to 2026.
+(c) New references: none.
+(d) Text changes (round 1):
+| Old | New | Reason |
+|---|---|---|
+| metal primer "again typically MDP-based … [6,7]" | metal primer [6,7]; one in-vitro study: 4-META primer systems gave higher bonds [7] | Refs 6, 7 name no MDP; ref 7 credits 4-META (PMIDs 24431753, 23833452) |
+| silicoating aged amalgam "substantially higher … than air abrasion alone [8,9]" | ref 8 (non-aged): best silica-coating 35.5 vs sandblasting + alloy primer 19.1 MPa; ref 9 (aged): silicoating highest with all three agents vs air abrasion ± metal primer | Match abstracts (PMIDs 21740243, 38905606) |
+| "A 2025 scoping review" | "A 2026 scoping review" | Reference list and PubMed |
+| ref 4 "systematic review and meta-analysis of repair protocols" | "… of in-vitro studies of repair protocols" | Study type |
+| "laboratory microtensile data" | "laboratory (micro-)tensile data" | Ref 13 scope |
+(e) For the author:
+- Box, takeaway and figure still say MDP primer for metal (linked to the fix above); amalgam called "modest/unpredictable/weak" without citation and silica coating omitted from box/figure; universal-adhesive claims uncited (candidate SR/MA PMID 35282935); "faster, cheaper"; "strong argument"; protocol order; "chapters that follow".
+- UNVERIFIED: ref 2 "only a fraction of … a fresh-to-fresh bond"; professional guidance/endorsement and remuneration barriers; "little or no anesthesia"; "buying years of further service"; "consensus approach" for composite repair.
+- Details in `reviews/ch25_review.md`.
