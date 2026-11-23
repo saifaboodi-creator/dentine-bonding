@@ -116,3 +116,4 @@ Renumbering map (old → new): 1→1, 2→2, 4→3, (new Ntovas)→4, (new Ivano
 - Ntovas 2024 (ref 4) is a systematic review of in-vitro studies on cementing CAD/CAM prostheses to titanium bases; it supports that such crowns are cemented to the base, not any clinical outcome.
 - Ivanovski 2018 (ref 5) is a narrative review; "may make implants more susceptible" is its wording.
 - Minor findings (not approved) left unchanged, e.g. line 44 usage claim citing ref 2 (R2-9), "Chapters 16 to 18" (R1 #15), "aesthetic", "careful removal".
+- Correction (same day, orchestrator check): the Wilson study was described as "uncontrolled"; its abstract reports 20 control implants without inflammation (PMID 19722787). Now: "a single-practice series, with 20 non-inflamed implants as controls and a 30-day follow-up".
