@@ -45,3 +45,19 @@ No bibliographic errors found. Renumbered because of the new references.
 - Ref 14 (Tuygunov 2026) is still Epub ahead of print. Check for volume and pages before going to press.
 - Ref 6 (Gómez 2026) covers erosion-affected dentin only. The text says so, but the paragraph heading asks about patients in general. The new ref 7 adds sound-dentin laboratory data.
 - Refs 10 and 11 are orthodontic-material studies. They are now labeled that way in the text. Consider whether restorative-adhesive QAM data would serve the argument better.
+
+## Review loop 2026-11-23
+(a) Formatting: none.
+(b) Reference corrections: none needed; all 15 match PubMed.
+(c) New references: none.
+(d) Text changes (round 1):
+| Old | New | Reason |
+|---|---|---|
+| "For sound dentin, a 2026 meta-analysis …" | "A broader 2026 meta-analysis … of resin-dentin interfaces …" | Ref 7 not limited to sound dentin (PMID 42642292) |
+| QAM bracket adhesive "by around 60% immediately" | "in an in-vitro study … by about 60% relative to a commercial primer immediately" | Study type and comparator (PMID 33950080) |
+| "or longer survival … [5]" | "or better retention … [5]" | Ref 5 outcomes (PMID 42405689) |
+| "healing efficiencies of roughly 60–75% …" | "substantial mechanical recovery (roughly 60–75%) …" | Ref 14 abstract wording (PMID 42869756) |
+(e) For the author:
+- Major: chlorhexidine in the clinical box and last takeaway vs refs 8–9 (does not support routine use); align with Ch 8.
+- UNVERIFIED: MDPB primer marketed/available and its deep-dentin indication (ref 3 abstract: in-vitro only); "recurrent caries is the commonest reason restorations are replaced"; microcapsule size; S-PRG ion list; particle-loading effects; QAM decline mechanism, resistance and MMP inhibition; mineral-reinforced collagen; pH-responsive paragraph; riboflavin "ultraviolet".
+- Details in `reviews/ch26_review.md`.
