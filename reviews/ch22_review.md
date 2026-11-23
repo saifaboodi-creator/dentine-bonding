@@ -58,3 +58,25 @@
 | S1 | "they attributed the effect to a change in the redox state of the bonding substrate" | "they suggested the effect may be related to a change in the redox potential of the bonding substrate" | 11706952 |
 | S2 | "matched the reinforcement of a natural dentin ferrule" | "matched the biomechanical reinforcement of a natural dentin ferrule" | 41601347 |
 | S3 | "Tay and colleagues' demonstration that" | "Tay and colleagues' in vitro demonstration that" | 12729081 |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 13 references match PubMed (none retracted); all round 1–2 fixes (F1–F4, S1–S3) confirmed; Evidence-section numbers match their abstracts. Raw 14 → merged 12. Filter done by the orchestrator. **12 confirmed: 0 critical, 2 major (Author), 10 minor. No SAFE edits this round.**
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 38 | "self-adhesive resin cements … are widely used for posts" uncited — ref 5 says they "have also been proposed" and their bond durability "still needs to be verified" (A) | PMID 21564118 | Use ref 5's wording; decide with R1 #8 | major | AUTHOR (LINKED R1 #8) | |
+| R3-2 | Line 24 | "a light- or dual-cured cement … must rely on a chemical cure" — a light-cured cement has no chemical cure; contradicts Ch 15 lines 42, 44 (B) | ch15.md | "a light-cured cement will not set there; a dual-cured one relies on its self-cure" | major | AUTHOR (LINKED Ch 15) | |
+| R3-3 | Line 36 | Metal posts cause "catastrophic, often unrestorable vertical root fractures" — uncited; RCT meta-analysis found no significant difference in failure rates (C); fiber posts "retrievable", color claims uncited (A, B) | PMID 35430048 | Soften; decide with R1 #16 | minor | AUTHOR (LINKED R1 #16) | |
+| R3-4 | Line 36, ref 5 | "elastic modulus close to that of dentin" — ref 5 says only "more biomimetic behaviour" (B) | PMID 21564118 | Use ref 5's wording | minor | AUTHOR | |
+| R3-5 | Takeaway line 81, box line 58 | Sodium ascorbate helps "most clearly" after strong exposure; box gives no trigger (Zhou: >2.5% for >1 min) (C) | PMID 40271350 | Add the trigger | minor | AUTHOR | |
+| R3-6 | Line 72 (round-2 S1 sentence) | "rather than to collagen removal alone" — Lai: the loss "cannot be attributed to incomplete deproteinization" (C) | PMID 11706952 | Reword | minor | AUTHOR | |
+| R3-7 | Line 72, ref 8 | Zhou grouped sodium ascorbate, EDTA and proanthocyanidin as "collagen crosslinkers" (B) | PMID 40271350 | Name the grouping | minor | AUTHOR | |
+| R3-8 | Line 72, ref 9 | Antunes caveat on "substantial heterogeneity" omitted (B) | PMID 41810922 | Add | minor | AUTHOR | |
+| R3-9 | Line 32 | EDTA statement uncited; ref 8 supports it (would need renumbering) (A) | PMID 40271350 | Cite [8] with renumbering | minor | AUTHOR | |
+| R3-10 | Lines 44, 7 | Light "reaches the apical third barely or not at all"; posts "— increasingly —" bonded: uncited (A) | — | Cite or soften; LINKED R1 #2, R2 #3 | minor | UNVERIFIED | |
+| R3-11 | Review Q4 | Answerable only from the uncited post-length claim (R1 #7) (C) | — | Revise with R1 #7 | minor | AUTHOR | |
+| R3-12 | Box, takeaways | Omit the crown-vs-composite point from the Evidence section (C) | PMID 41760412 | Optional addition | minor | AUTHOR | |
+
+## Loop result
+Stopped after 3 rounds (limit); round 3 found no critical items and two major Author items. Fixes: 7 in total (round 1: 4 — 1 reference detail, 3 number/study-type/wording; round 2: 3; round 3: 0). Citations 1..13 in order; figure line intact.

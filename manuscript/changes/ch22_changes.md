@@ -58,3 +58,4 @@ None. All original references were verified in PubMed.
 - UNVERIFIED: post-length / over-long post advice.
 - Major Author-decision findings in `reviews/ch22_review.md`.
 - Round 2 (same day): 3 fixes — Lai hedge "may be related to … redox potential" (PMID 11706952); "biomechanical reinforcement" (PMID 41601347); Tay named as in vitro (PMID 12729081). New major Author items: ferrule "does more for long-term survival than any refinement of the post cementation" (text, box, takeaway, Review Q5) vs ref 6; "well demonstrated" gradient (line 70); fiber posts "default" / "largely replaced metal posts" uncited; takeaway free-radical mechanism.
+- Round 3 (same day): 0 fixes. Loop ended at the 3-round limit. New major Author items: self-adhesive cements "widely used for posts" (ref 5: "proposed"); "a light- or dual-cured cement … must rely on a chemical cure" vs Ch 15. UNVERIFIED: apical light penetration "barely or not at all"; posts "increasingly" bonded.
