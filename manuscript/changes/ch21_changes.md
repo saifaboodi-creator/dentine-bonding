@@ -59,3 +59,4 @@ Renumbering map (old → new): 1–7 unchanged; 8→10, 9→13; new refs 8, 9, 1
 - Major: self-adhesive "comparable clinical performance [2,13]" vs Manso; Wilson framed as causal; "near-parallel" vs Goodacre 10–20°; "no connective-tissue attachment"; "one of the leading avoidable causes"; bond-or-cement rule uncited; Ch 18 Blatz conflict.
 - UNVERIFIED: bond-or-cement rule and "glass-ceramic … bonded whatever the retention form"; ref 10 "less fistula and suppuration" direction.
 - Details in `reviews/ch21_review.md`.
+- Round 2 (same day): 2 fixes — ref 12 bone changes 0.201 and 0.105 mm as in the abstract (PMID 40393900); ref 5 label reworded. New major Author items: residual-cement danger "well proven" vs ref 9 (mostly in-vitro evidence); "parallel" walls in three more places; glass-ionomer "without any true adhesion" / "for a century". UNVERIFIED: screw-retention "increasingly preferred"; RMGI "a popular default"; cement-retention advantages.

@@ -29,3 +29,30 @@
 | F1 | "that removing the excess cement resolved the clinical and endoscopic signs of inflammation in 74% of them [3]" | "that 30 days after the excess cement was removed, 25 of the 33 cleaned sites showed no clinical or endoscopic signs of inflammation [3]" | 19722787 |
 | F2 | "so excess can be seen and removed [5]," | "so excess can be seen and removed (in vitro) [5]," | 21382089 |
 | F3 | "before intraoral cementation [6,7]" | "before intraoral cementation (in vitro) [6,7]" | 32631640; ref 7 |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 13 references match PubMed; round-1 fixes confirmed (F2 wording improved). Raw 20 → merged 14. Filter done by the orchestrator (abstract re-read: PMID 40393900; checkers' agreed quotes accepted for 42746821, 38797576, 41795226). **14 confirmed: 0 critical, 6 major (Author), 8 minor.** 2 SAFE edits applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Lines 70, 72 | Residual-cement danger "well proven" / "established by direct clinical observation" — ref 9 says the evidence is "predominantly derived from in vitro laboratory models"; Wilson is an association in one series (A, B, C) | PMID 42746821; PMID 19722787 | Soften; decide with R1 #2 and #5 | major | AUTHOR (LINKED R1 #2, #5) | |
+| R2-2 | Lines 52, 62, 72, 82 | Screw-retention "increasingly preferred" / "the profession has drifted toward" — no source on practice trends (A, C) | — | Cite or soften | major | UNVERIFIED | |
+| R2-3 | Line 42, box, takeaway | Resin-modified glass-ionomer "a popular default" — uncited (A, C) | — | Cite or soften | major | UNVERIFIED | |
+| R2-4 | Line 48 | Cement-retention advantages (cleaner occlusal surface, easier angulation, "more passive fit") uncited (A, C) | — | Cite or soften | major | UNVERIFIED | |
+| R2-5 | Lines 28, 58 (box), Review Q3(a) | "parallel" walls — same conflict with Goodacre 10–20° total convergence as R1 #3 (A, C) | PMID 11319534 | Fix all four places with R1 #3 | major | AUTHOR (LINKED R1 #3) | |
+| R2-6 | Line 22 vs line 42 | Glass-ionomer works "without any true adhesion" and has retained crowns "for a century" — line 42 says "a degree of chemical adhesion"; glass-ionomer is much younger than a century (C, A) | — | Align; correct the history | major | AUTHOR | |
+| R2-7 | Line 72, ref 12 | Rounded "0.20 mm … 0.11 mm" — abstract: 0.201 mm and 0.105 mm (C) | PMID 40393900: "0.201 mm … 0.105 mm" | See F1 | minor | SAFE | |
+| R2-8 | Line 52 (round-1 F2) | "seen and removed (in vitro) [5]" reads awkwardly (B) | PMID 21382089 | See F2 | minor | SAFE | |
+| R2-9 | Line 44, ref 2 | Ref 2 (SR/MA of failure rates) cited for how widely self-adhesive cements are used; it says only "good acceptance by clinicians"; also names one trial where ceramic crowns failed more often with self-adhesive cement (A, B) | PMID 38797576 | Cite usage separately; add the exception and cross-refer to Ch 15's 12-year RCT | minor | AUTHOR | |
+| R2-10 | Line 52, ref 8 | "careful removal" not in the abstract (A, C) | PMID 41795226 | Drop "careful" | minor | AUTHOR | |
+| R2-11 | Text | "conventional cement" means non-resin cement in some lines and "conventional resin cement" (Ch 15 sense) in others (B) | ch15.md | Define once | minor | AUTHOR | |
+| R2-12 | Review Q5 | Depends on the line-50 sentence found inaccurate in R1 #4 (C) | — | Follow the R1 #4 rewording | minor | AUTHOR (LINKED R1 #4) | |
+| R2-13 | Book-wide | "in vitro" (Ch 19, 21) vs "in-vitro" (Ch 18, brief) as adjective (B) | UPDATE_BRIEF.md | Book-wide style decision | minor | AUTHOR | |
+| R2-14 | Text | "for a century" (see R2-6) (A) | — | — | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "pooled marginal bone changes of 0.20 mm for cement-retained and 0.11 mm for screw-retained crowns" | "pooled marginal bone changes of 0.201 mm for cement-retained and 0.105 mm for screw-retained crowns" | 40393900 |
+| F2 | "so excess can be seen and removed (in vitro) [5]," | "so excess can be seen and removed, as an in-vitro study showed [5]," | 21382089 |
