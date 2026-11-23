@@ -45,7 +45,7 @@
 | R2-8 | Line 76 | "the clinical case for enamel preservation" uncited; ref 1 (retrospective) supports it (veneers bonded to dentin ~10× more likely to fail) (A) | PMID 23342345 | Cite [1] | minor | AUTHOR | |
 | R2-9 | Ref 6 sentence | "across varied materials" — ref 6 covers 7 in-vitro studies of resin-based CAD/CAM materials only (B, C) | PMID 38786477 | Name the materials | minor | AUTHOR | |
 | R2-10 | Ref 3 sentence | "50 µm" given only for the overall analysis, not the IDS subgroup; ref 3 titled SR/MA but followed PRISMA-ScR (B, C) | PMID 40617523 | Qualify | minor | AUTHOR | |
-| R2-11 | Ref 10 sentence | 91% at 10 years applies to glass-ceramic and feldspathic restorations only; chapter also names zirconia onlays (B) | PMID 27287305 | Name the materials | minor | AUTHOR | |
+| R2-11 | Ref 12 sentence | 91% at 10 years applies to glass-ceramic and feldspathic restorations only; chapter also names zirconia onlays (B) | PMID 27287305 | Name the materials | minor | AUTHOR | |
 | R2-12 | Line 74 | "formalized by Magne" not supported by the abstract (C) | PMID 15996383 | Soften | minor | AUTHOR | |
 
 ### Fixes applied (round 2)
