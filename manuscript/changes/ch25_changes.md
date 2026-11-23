@@ -62,3 +62,19 @@ No bibliographic errors found. Renumbered because new references 5, 11, 13 and 1
 - Details in `reviews/ch25_review.md`.
 - Round 2 (same day): 2 fixes — round-1 amalgam sentence corrected to report ref 8 fully (35.5 MPa with silica coating + silane + opaquer + adhesive; 20.1 MPa without opaquer; 19.1 MPa sandblasting + alloy primer; "non-aged" removed; PMID 21740243); ref 10 author initials to PubMed (Silva EJNLD, Fidalgo TKDS; PMID 30189230). New Author items: scoping review vs ref 13 on oxide ceramics; HF vs alumina/silica coating uncited; omitted caveats for refs 3 and 4; ref 12 "most … repairs"; figure rows; filler at line 70.
 - Round 3 (same day): 3 fixes — ref 7 credit to "a hybrid composite and a 4-META primer" (PMID 23833452); ref 8 sentence made exact (in vitro; 35.5 vs 20.1 vs 19.1 MPa with the opaquer in both comparators named; PMID 21740243); curly apostrophe. UNVERIFIED: repair bond "at least as moisture-sensitive"; repair kits "package exactly these components" incl. HF. Loop ended after 3 rounds (no critical/major in round 3); 10 safe fixes in total.
+
+## Review 2026-11-23 (author-approved consistency items)
+(a) Formatting: clinical box steps reordered to match the protocol (identify every exposed substrate, then isolate and clean).
+(b) Reference corrections: none. Sources re-read in PubMed: PMIDs 41474072, 40846046 (refs 5, 13); refs 7–9 abstracts as re-read in the review loop.
+(c) New references: none.
+(d) Text changes:
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| "The chapters that follow this one in the clinic, so to speak, are about" | "The sections that follow are about" | R1 #15 | Wording |
+| Box: "air-abrade and MDP-prime zirconia and metal" | "air-abrade zirconia and apply an MDP-containing primer; air-abrade exposed metal and apply a metal primer; silica-coat amalgam where the equipment allows" | R1 #6, #8 | Match text (refs 6, 7 name no MDP; refs 8, 9 favor silica coating in vitro) |
+| Box: "the amalgam repair bond is weak and may need mechanical retention" | "the amalgam repair bond is modest and unpredictable, clinical data are scarce, and it may need mechanical retention" | R1 #8 | Match body text (line 58) |
+| Takeaway 4: "air-abrasion and MDP primer for zirconia and metal" | "air-abrasion and an MDP-containing primer for zirconia (on limited repair-specific data), air-abrasion and a metal primer for exposed metal" | R1 #6; open zirconia caveat | Match text and ref 13 (two oxide-ceramic studies) |
+| Takeaway 5: "its repair relies largely on mechanical retention and gives a modest, unpredictable bond" | "its bond is modest and unpredictable, although laboratory studies favor silica coating. Clinical data are scarce, so repair relies largely on mechanical retention." | R1 #8 | Match body text |
+| Figure caption (figure unchanged) | adds: zirconia also receives adhesive after its primer; exposed metal takes a metal primer; glass-ceramic can be air-abraded or silica-coated where HF is impractical | R2-9 | Match text |
+| Ref 5 sentence: "mostly of bond strength, drew the same practical line: …" | "in which bond strength was the most frequently evaluated outcome, drew the same line for glass-ceramics — hydrofluoric acid and silane — and recommended air-abrasion and an MDP-containing primer for oxide ceramics" | R2-3 | Ref 13 found no pretreatment helped on oxide ceramics; ref 5 abstract wording |
+(e) Not applied / for the author: line 58 "modest and unpredictable" remains uncited (now consistent across text, box, takeaway); figure p213_51.png rows unchanged (caption note only). All other minor and UNVERIFIED items stay open. Citations 1..14 unchanged; figure line intact.

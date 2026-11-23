@@ -11,16 +11,16 @@
 | 3 | Line 104, ref 5 | "A 2025 scoping review" — reference list and PubMed: 2026 (epub Dec 2025) (A, B, C) | ref 5 | See F3 | minor | SAFE | |
 | 4 | Line 104, ref 4 | Study type: SR/MA of in-vitro studies (123 in-vitro studies) not stated (A, B, C) | ref 4 | See F4 | minor | SAFE | |
 | 5 | Line 104, ref 13 | "microtensile" — ref 13 pooled (micro-)tensile data (A, B, C) | ref 13 | See F5 | minor | SAFE | |
-| 6 | Box line 88, takeaway line 113, figure | "MDP-prime zirconia and metal" / "MDP primer for … metal" / "MDP/metal primer" — the cited metal sources name no MDP (ref 7: 4-META); linked to #1 (A, B, C) | PMID 23833452 | Align with text | minor | AUTHOR (LINKED #1) | |
+| 6 | Box line 88, takeaway line 113, figure | "MDP-prime zirconia and metal" / "MDP primer for … metal" / "MDP/metal primer" — the cited metal sources name no MDP (ref 7: 4-META); linked to #1 (A, B, C) | PMID 23833452 | Align with text | minor | AUTHOR (LINKED #1) || Y — Done 2026-11-23 |
 | 7 | Line 34, ref 2 | "only a fraction of the strength of a fresh-to-fresh bond" — Loomans (in vitro) compared repair with the material's cohesive strength, gives no ratio; also found no best method, so "a refinement" overstates silica coating (A, B, C) | ref 2 | Reword | minor | AUTHOR / UNVERIFIED | |
-| 8 | Line 58, box, takeaway | Amalgam bond "modest and unpredictable"/"weak" — uncited; the chapter's lab sources report 25.9–35.5 MPa after silicoating; figure and box omit silica coating (A, B, C) | PMIDs 21740243, 38905606 | Soften; add silica coating to box | minor | AUTHOR | |
+| 8 | Line 58, box, takeaway | Amalgam bond "modest and unpredictable"/"weak" — uncited; the chapter's lab sources report 25.9–35.5 MPa after silicoating; figure and box omit silica coating (A, B, C) | PMIDs 21740243, 38905606 | Soften; add silica coating to box | minor | AUTHOR || Y — Done 2026-11-23 (box/takeaway aligned with text; line 58 "modest and unpredictable" still uncited) |
 | 9 | Text, figure footnote, box | Universal adhesives "combine silane and MDP", bond to every substrate, "designed … for exactly this situation" — uncited; an SR/MA of in-vitro studies (PMID 35282935) found HF + silane-containing universal adhesive less effective than HF + glass-ceramic primer (A, B, C) | PMID 35282935 (candidate) | Qualify | minor | AUTHOR | |
 | 10 | Text and takeaway 1 | "faster, cheaper" uncited; ref 11 lists cost-effectiveness among studies still needed; ref 14 time saving significant only in molars, in dental students; "Time is not the obstacle" (A, B, C) | refs 11, 14 | Qualify | minor | AUTHOR | |
 | 11 | Evidence section, takeaway 7 | "a strong argument" — evidence moderate-to-low certainty (B, C) | ref 11 | Add certainty | minor | AUTHOR | |
 | 12 | Adoption-barriers paragraph | "professional guidance actively encourages", "endorsed by professional bodies", remuneration as a barrier — uncited; ref 11: standardized guidelines lacking (A, B, C) | ref 11 | Cite or soften | minor | UNVERIFIED | |
 | 13 | Uncited claims | "little or no anesthesia"; "buying years of further service" for ceramic repair; "consensus approach" for composite repair rests on lab data (A, B) | — | Cite or soften | minor | UNVERIFIED | |
-| 14 | Protocol vs box | Step order differs (identify substrates → isolate/clean vs the reverse); box lacks a separate adhesive step (A, B, C) | — | Align | minor | AUTHOR | |
-| 15 | Line 28 | "The chapters that follow this one in the clinic, so to speak" — means the sections of this chapter (A, C) | — | "The sections that follow" | minor | AUTHOR | |
+| 14 | Protocol vs box | Step order differs (identify substrates → isolate/clean vs the reverse); box lacks a separate adhesive step (A, B, C) | — | Align | minor | AUTHOR || Y — Done 2026-11-23 |
+| 15 | Line 28 | "The chapters that follow this one in the clinic, so to speak" — means the sections of this chapter (A, C) | — | "The sections that follow" | minor | AUTHOR || Y — Done 2026-11-23 |
 
 ### Fixes applied (round 1)
 | Edit | Finding | Old | New | PMID |
@@ -39,13 +39,13 @@
 |---|---|---|---|---|---|---|---|
 | R2-1 | Line 58, ref 8 | Round-1 F2 selective: the 35.5 MPa group also used an opaquer; silica coating + silane + adhesive alone gave 20.1 MPa, about equal to sandblasting + alloy primer (19.1 MPa); "non-aged" is not in the abstract; abstract concludes only that conditioning "affected the bond strengths" (A, B, C) | PMID 21740243 | See F1 | major | SAFE | |
 | R2-2 | Ref 10 | Author initials: PubMed "Silva EJNLD", "Fidalgo TKDS" (C) | PMID 30189230 | See F2 | minor | SAFE | |
-| R2-3 | Line 104, refs 5, 13 | Scoping review "drew the same practical line" — holds for glass-ceramics, not oxide ceramics, where ref 13 found no pretreatment improved bonding; "mostly of bond strength" vs abstract "most frequently evaluated outcome" (A, C) | PMIDs 41474072, 40846046 | Qualify | minor | AUTHOR (LINKED open zirconia caveat) | |
+| R2-3 | Line 104, refs 5, 13 | Scoping review "drew the same practical line" — holds for glass-ceramics, not oxide ceramics, where ref 13 found no pretreatment improved bonding; "mostly of bond strength" vs abstract "most frequently evaluated outcome" (A, C) | PMIDs 41474072, 40846046 | Qualify | minor | AUTHOR (LINKED open zirconia caveat) || Y — Done 2026-11-23 (oxide-ceramic contrast with ref 13 stated; ref 5 outcome wording) |
 | R2-4 | Line 48 | Alumina air-abrasion or silica coating + silane "somewhat less effective" than HF — uncited; ref 13 supports it for silica coating (+20.58 vs +24.37 MPa, overlapping CIs); no cited source compares alumina with HF for all glass-ceramics (A, B, C) | refs 4, 13 | Cite [4,13] and limit to silica coating, or soften | minor | AUTHOR | |
 | R2-5 | Line 42 | "does not reach the cohesive strength of the original material" — uncited; ref 2 (in vitro) supports it ("the highest for the cohesive strength") (A, B, C) | PMID 21571359 | Add [2] (order unchanged) | minor | AUTHOR | |
 | R2-6 | Line 102, ref 3 | Omits "heterogeneity was high", "medium and high risk of bias", and that silane "could increase" repair bond strength (B) | PMID 33073776 | Add caveats | minor | AUTHOR | |
 | R2-7 | Line 104, ref 4 | Omits the conclusion that "the use of adhesive is optional when silane is applied" (B) | PMID 37635007 | Add | minor | AUTHOR | |
 | R2-8 | Line 102, ref 12 | "most interventions … were repairs" matches the abstract wording, but its own counts (353 failures, 183 replacements) imply at most 170 repairs — check full text (A, C) | PMID 35221128 | Check | minor | AUTHOR | |
-| R2-9 | Figure vs text | Zirconia row omits the adhesive step; glass-ceramic row gives no air-abrasion/silica-coating alternative (C) | — | Caption note or redraw | minor | AUTHOR | |
+| R2-9 | Figure vs text | Zirconia row omits the adhesive step; glass-ceramic row gives no air-abrasion/silica-coating alternative (C) | — | Caption note or redraw | minor | AUTHOR || Y — Done 2026-11-23 (caption note; figure unchanged) |
 | R2-10 | Line 70 | "it is worth holding in view as a single picture" — filler (B) | UPDATE_BRIEF | Cut | minor | AUTHOR | |
 | R2-11 | Line 58 | "Laboratory studies are more encouraging for tribochemical silica coating" — rests on ref 9; ref 8 does not show silica coating as such superior (C) | PMIDs 21740243, 38905606 | Cite [9] for the lead, or soften | minor | AUTHOR | |
 
