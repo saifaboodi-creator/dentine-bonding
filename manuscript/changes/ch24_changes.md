@@ -60,3 +60,15 @@ Renumbering map (old → new): 1–6 unchanged; 7→8, 8→10, 9→11, 10→12, 
 - UNVERIFIED: ref 8 later ART advantage attributed to primary molars (abstract silent); uncited claims — enamel half thickness, post-eruptive maturation, "commonest site of caries", saliva as dominant cause of sealant failure, amalgam decline reasons, "sealing caries arrests it", MIH bonds "substantially lower".
 - Details in `reviews/ch24_review.md`.
 - Round 2 (same day): 1 fix — study type named for ref 12 (systematic review and meta-analysis, PMID 37372913). No critical or major findings; loop stopped. New UNVERIFIED: ref 13 credited with retained protein and post-eruptive breakdown (abstract silent); GI sealant leaving "fluoride-rich material in the depths"; removal of all affected MIH enamel "gives a reliable bonding substrate".
+
+## Review 2026-11-23 (author-approved critical/major findings)
+(a) Formatting: none.
+(b) Reference corrections: none. Sources re-read in PubMed: PMIDs 41013342, 36185501, 26718872.
+(c) New references: none.
+(d) Text changes:
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Clinical box: "composite gives the best result — etch, prime, bond, place, and cure under proper isolation." | "composite is the strongest direct restoration — … under proper isolation. For a large or multi-surface lesion, a preformed metal crown is likely to outlast any filling, and fitted by the Hall technique it needs neither isolation nor tooth preparation." | R1 #1 | Refs 9–11: Hall most successful at every time point (OR 4.17 vs conventional at 12–24 months); Hall 80% more likely to succeed than direct restorations, "particularly for proximal or multi-surface dentine lesions"; crowns reduce long-term major failure vs fillings (RR 0.18, moderate quality) |
+| Figure caption: "…between a direct composite and full coverage." | adds "A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field." | R2-7 | Flowchart offered crowns only on the dry-field branch; figure itself unchanged |
+| ART paragraph: "…has not survived scrutiny." | "…is only partly borne out." | R1 #2 | Ref 9: conventional restorations significantly more successful than ART at 6 and 12 months (OR 2.67, 2.10) |
+(e) Not applied / for the author: figure p201_51.png still shows crowns only on the dry-field branch — redraw if wanted. Minor findings remain open. Citations 1..14 unchanged; figure line intact.

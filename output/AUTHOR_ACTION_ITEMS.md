@@ -169,7 +169,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Review loop ended after 3 rounds (limit); 4 safe fixes applied.
 
 ## Chapter 24 — review loop 2026-11-23 (details and Approve column in `reviews/ch24_review.md`)
-- Major: clinical box "composite gives the best result" vs refs 9–11 favoring Hall/crowns (R1 #1, linked figure-caption item R2-7); ART lead sentence "has not survived scrutiny" contradicted by ref 9 (OR 2.67, 2.10) (R1 #2).
+- **Applied 2026-11-23 (author-approved major):** clinical box now offers preformed metal crowns (Hall or conventional) for large/multi-surface lesions; caption notes Hall needs no isolation; ART lead sentence softened to "only partly borne out". Still open: figure p201_51.png shows crowns only on the dry-field branch — redraw if wanted.
 - Minor: "no single bonding protocol … [13]" re-cite; Pires "modestly lower" and in-vitro label; GI sealant interim vs comparable; "most" vs "one of the most cost-effective"; Sahebalam conclusion and certainty; review question 1 "three ways"; "among the best-established findings"; Cochrane 11–51% as absolute, risk-dependent; Frencken risk of bias; Hall vs conventional crowns (no RCTs); Gindri limits; HV-GI and MIH prevalence citations (renumbering).
 - UNVERIFIED: ref 8 later ART advantage attributed to primary molars; ref 13 retained protein/post-eruptive breakdown; enamel half thickness; post-eruptive maturation; "commonest site of caries"; saliva as dominant cause of sealant failure; amalgam decline reasons; "sealing caries arrests it"; MIH bonds "substantially lower"; GI sealant "fluoride-rich material in the depths"; removing all MIH enamel "reliable bonding substrate".
 - Proof stage: refs 8 and 14 epub-only in PubMed.
