@@ -54,3 +54,26 @@
 |---|---|---|---|---|
 | F1 | R2-1 | "in non-aged amalgam the best silica-coating protocol (35.5 MPa) bonded significantly more strongly than a sandblasting-plus-alloy-primer protocol (19.1 MPa) [8]" | "in one study bond strength depended on the conditioning protocol, the highest (35.5 MPa) with silica coating, silane, an opaquer, and adhesive, against 20.1 MPa for silica coating, silane, and adhesive alone and 19.1 MPa for one sandblasting-plus-alloy-primer protocol [8]" | 21740243 |
 | F2 | R2-2 | "Silva EJNL … Fidalgo TKS" | "Silva EJNLD … Fidalgo TKDS" | 30189230 |
+
+## Round 3 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 14 references re-read in PubMed (no retractions or errata); every number matches its abstract; study-type labels correct. Raw 8 → merged 6; filter by the orchestrator (abstracts of PMIDs 21740243, 23833452 already re-read in rounds 1–2). **6 confirmed: 0 critical, 0 major, 6 minor (3 SAFE).** 3 SAFE edits applied. No critical or major findings → loop stops.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Line 52, ref 7 | Round-1 F1 credits the primer alone; abstract credits systems "which contain hybrid composites and 4-META as primer" (B, C) | PMID 23833452 | See F1 | minor | SAFE | |
+| R3-2 | Line 58, ref 8 | Round-2 F1 still selective: the 19.1 MPa arm also used an opaquer (Sb+AP+PP+CstO); "the highest" not stated (group 5 value not given); study type ("in vitro") lost (A, B) | PMID 21740243 | See F2 | minor | SAFE | |
+| R3-3 | Line 36 | Straight apostrophe "composite's" (all others curly) (B) | — | See F3 | minor | SAFE | |
+| R3-4 | Line 68, box | "a repair bond is at least as moisture-sensitive as an original one" — uncited comparison (B) | — | Cite or soften | minor | UNVERIFIED | |
+| R3-5 | Review question 3 | Asks how to condition exposed "porcelain, opaque, and bare metal"; chapter gives no protocol for the opaque layer; figure has no opaque row (C) | — | Add sourced sentence or drop "opaque" | minor | AUTHOR | |
+| R3-6 | Line 48 | "Chairside ceramic repair kits package exactly these components — a buffered or gel hydrofluoric acid…" — uncited; refs 6, 7 describe repair systems with air abrasion, bur, phosphoric acid, 4-META primer (C) | PMIDs 24431753, 23833452 | Soften or cite | minor | UNVERIFIED | |
+
+### Fixes applied (round 3)
+| Edit | Finding | Old | New | PMID |
+|---|---|---|---|---|
+| F1 | R3-1 | "repair systems containing a 4-META primer gave higher bond strengths [7]" | "repair systems containing a hybrid composite and a 4-META primer gave higher bond strengths [7]" | 23833452 |
+| F2 | R3-2 | "in one study bond strength depended on the conditioning protocol, the highest (35.5 MPa) with silica coating, silane, an opaquer, and adhesive, against 20.1 MPa for silica coating, silane, and adhesive alone and 19.1 MPa for one sandblasting-plus-alloy-primer protocol [8]" | "in one in-vitro study bond strength depended on the conditioning protocol: silica coating, silane, an opaquer, and adhesive (35.5 MPa) bonded significantly more strongly than silica coating, silane, and adhesive alone (20.1 MPa) and than sandblasting with an alloy primer, a porcelain bonding agent, and an opaquer (19.1 MPa) [8]" | 21740243 |
+| F3 | R3-3 | "composite's" | "composite’s" | — |
+
+## Loop result
+Stopped after round 3 (no critical or major findings; also the round limit). Fixes: 10 in total — round 1: 5 (2 results to abstracts [metal primer, amalgam], 1 year, 2 study-type/scope labels); round 2: 2 (amalgam sentence completed from ref 8; ref 10 author initials); round 3: 3 (ref 7 and ref 8 wording to abstracts; 1 typographic). Citations 1..14 in order; figure line intact. Proof stage: ref 11 year (2025 in list, 2026 in PubMed) still open.

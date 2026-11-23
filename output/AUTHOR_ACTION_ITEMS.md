@@ -174,3 +174,10 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: ref 8 later ART advantage attributed to primary molars; ref 13 retained protein/post-eruptive breakdown; enamel half thickness; post-eruptive maturation; "commonest site of caries"; saliva as dominant cause of sealant failure; amalgam decline reasons; "sealing caries arrests it"; MIH bonds "substantially lower"; GI sealant "fluoride-rich material in the depths"; removing all MIH enamel "reliable bonding substrate".
 - Proof stage: refs 8 and 14 epub-only in PubMed.
 - Review loop ended after 2 rounds (no critical/major in round 2); 5 safe fixes applied.
+
+## Chapter 25 — review loop 2026-11-23 (details and Approve column in `reviews/ch25_review.md`)
+- No open major items (both round-1 majors and the round-2 major were source corrections, applied).
+- Minor: box, takeaway 4 and figure still say MDP primer for metal (text now cites ref 7's 4-META systems); amalgam "modest/unpredictable/weak" uncited, silica coating missing from box/figure; "Laboratory studies are more encouraging" lead rests on ref 9; universal-adhesive claims (candidate SR/MA PMID 35282935); "faster, cheaper"; "strong argument" without certainty; protocol step order vs box; "chapters that follow"; scoping review vs ref 13 on oxide ceramics; HF vs alumina/silica coating uncited; "does not reach the cohesive strength" could cite ref 2; omitted caveats for refs 3 and 4; ref 12 "most … repairs" (check full text); figure zirconia and glass-ceramic rows; filler at line 70; review question 3 asks about the opaque layer.
+- UNVERIFIED: ref 2 "only a fraction of … a fresh-to-fresh bond"; professional guidance/endorsement and remuneration barriers; "little or no anesthesia"; "buying years of further service"; "consensus approach" for composite repair; repair bond "at least as moisture-sensitive"; repair kits "package exactly these components".
+- Already open from earlier (unchanged): ref 1 and the "repeat restoration cycle"; Kanzow zirconia caveat in box/takeaway/figure; ref 11 year.
+- Review loop ended after 3 rounds; 10 safe fixes applied.
