@@ -48,3 +48,16 @@ Renumbering map (old → new): 1→1, 2→2, 3→4, 4→5, 5→6, 6→8, 7→9, 
 - Core text (IDS advantages paragraph) still says IDS "forms a better-adapted, gap-free layer" and protects against "bacterial leakage", attributed to Magne 2005. These claims are about the adhesive layer and were kept, but they sit somewhat uneasily with Moghaddas 2026 (no difference in restoration-margin gap or microleakage). Consider softening them.
 - Review question 2 ("give three reasons it outperforms sealing the dentin at cementation") was left unchanged. It may need rewording to fit the more qualified evidence.
 - Moghaddas 2026 was published online in 2025 and is cited by its issue year (2026).
+
+---
+
+## Review loop 2026-11-23
+
+(a) Formatting: none.
+(b) Reference corrections (Round 1): ref 3 first author "Santos JVN" → "Santos JVDN" (PubMed).
+(c) New references: none.
+(d) Text changes (Round 1): Magne 2005 "appears to achieve" (PMID 15996383); ref 9 named as a 2024 narrative review with its own conclusion (PMID 39476015).
+(e) For the author:
+- Major: IDS "reduces post-operative sensitivity", "largely prevented", "gap-free layer", "protects the pulp", Review Q2 "outperforms" — contradicted by refs 7, 8, 9 (no clinical or marginal-gap advantage shown).
+- UNVERIFIED: "A bonded onlay can return much of the strength…"; "rubber dam is the standard of care"; onlay vs crown; cure-related shade shift; amine caveat; glycerin step.
+- Details in `reviews/ch20_review.md`.
