@@ -28,3 +28,27 @@
 | F1 | "3. Santos JVN," | "3. Santos JVDN," | PubMed record of ref 3 |
 | F2 | "rather than at cementation — achieves improved bond strength" | "rather than at cementation — appears to achieve improved bond strength" | 15996383 |
 | F3 | "a recent evidence review concluded that IDS has not yet been shown to improve post-operative sensitivity or longevity over delayed sealing [9]" | "a 2024 narrative review concluded that IDS and resin coating give similar post-operative sensitivity and longevity to delayed dentin sealing [9]" | 39476015 |
+
+## Round 2 (2026-11-23)
+
+**Summary.** Three new independent checkers; all 12 references re-read (match; none retracted); round-1 fixes F1–F3 confirmed. Raw 18 → merged 12. Filter done by the orchestrator (abstracts re-read earlier this loop: PMIDs 15996383, 39476015; checkers' quotes for 31217921, 29314449, 38786477, 40866239, 40617523, 27287305 accepted where all agree). **12 confirmed: 0 critical, 3 major (Author), 9 minor.** 1 SAFE edit applied.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | Line 44 (and line 76) | Try-in paste preview "a close guide rather than a guarantee [4,5]" — ref 5 (in vitro, zirconia veneers) found "Perceptible color difference … in most colors investigated"; ref 4 (in vitro) found agreement for most shades but try-in-to-cement differences up to ~5 ΔE; both worse under thinner ceramic; study types not named; line 76 calls this a "narrower" question (A, B, C) | PMIDs 31217921, 29314449 | Say agreement varies with shade and thickness (in vitro) | major | AUTHOR | |
+| R2-2 | Line 74 | "Subsequent laboratory work has borne this out" after Magne's four claimed benefits — ref 6 tested bond strength only; refs 7–9 show no gap, leakage or sensitivity advantage (B) | PMID 38786477; PMIDs 41237595, 31461393, 39476015 | Limit to bond strength | major | AUTHOR | |
+| R2-3 | Try-in clean-up text and box | "rinsed and cleaned" / "Remove all paste afterward" — Ch 17 (ref 15, SR/NMA) says water or alcohol do not remove try-in contamination; phosphoric acid needed for lithium disilicate; zirconia re-cleaning (Ch 18) not covered (B) | PMID 40866239; ch17.md, ch18.md | Cross-refer to Ch 17/18 cleaning | major | AUTHOR (LINKED Ch 17, Ch 18) | |
+| R2-4 | Line 74, ref 2 | "more than thirty studies" — abstract: "More than 30 articles were reviewed" (A) | PMID 15996383 | See F1 | minor | SAFE | |
+| R2-5 | Line 32 | "randomized trials have not yet confirmed" — plural and uncited; one RCT [8], which found no sensitivity change in either group (A, C) | PMID 31461393 | "a randomized trial [8] and a narrative review [9]" | minor | AUTHOR | |
+| R2-6 | Line 74, ref 8 | The RCT used a self-etch adhesive plus flowable resin, not the recommended three-step etch-and-rinse with filled resin (A) | PMID 31461393 | Add the protocol caveat | minor | AUTHOR | |
+| R2-7 | Line 32 | Adhesive "sets without competing shrinkage stress" uncited (A) | — | Cite or soften | minor | UNVERIFIED | |
+| R2-8 | Line 76 | "the clinical case for enamel preservation" uncited; ref 1 (retrospective) supports it (veneers bonded to dentin ~10× more likely to fail) (A) | PMID 23342345 | Cite [1] | minor | AUTHOR | |
+| R2-9 | Ref 6 sentence | "across varied materials" — ref 6 covers 7 in-vitro studies of resin-based CAD/CAM materials only (B, C) | PMID 38786477 | Name the materials | minor | AUTHOR | |
+| R2-10 | Ref 3 sentence | "50 µm" given only for the overall analysis, not the IDS subgroup; ref 3 titled SR/MA but followed PRISMA-ScR (B, C) | PMID 40617523 | Qualify | minor | AUTHOR | |
+| R2-11 | Ref 10 sentence | 91% at 10 years applies to glass-ceramic and feldspathic restorations only; chapter also names zirconia onlays (B) | PMID 27287305 | Name the materials | minor | AUTHOR | |
+| R2-12 | Line 74 | "formalized by Magne" not supported by the abstract (C) | PMID 15996383 | Soften | minor | AUTHOR | |
+
+### Fixes applied (round 2)
+| Edit | Old | New | PMID |
+|---|---|---|---|
+| F1 | "review of more than thirty studies" | "review of more than 30 articles" | 15996383 |

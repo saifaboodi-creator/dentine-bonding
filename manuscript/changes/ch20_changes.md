@@ -61,3 +61,4 @@ Renumbering map (old → new): 1→1, 2→2, 3→4, 4→5, 5→6, 6→8, 7→9, 
 - Major: IDS "reduces post-operative sensitivity", "largely prevented", "gap-free layer", "protects the pulp", Review Q2 "outperforms" — contradicted by refs 7, 8, 9 (no clinical or marginal-gap advantage shown).
 - UNVERIFIED: "A bonded onlay can return much of the strength…"; "rubber dam is the standard of care"; onlay vs crown; cure-related shade shift; amine caveat; glycerin step.
 - Details in `reviews/ch20_review.md`.
+- Round 2 (same day): 1 fix — Magne reviewed "more than 30 articles" (PMID 15996383). New major Author items: try-in paste "a close guide" vs refs 4, 5 (in vitro; perceptible differences, worse under thin ceramic); "laboratory work has borne this out" (ref 6 tested bond strength only); try-in clean-up vs Ch 17/18 (water or alcohol do not remove try-in contamination). UNVERIFIED: "sets without competing shrinkage stress".
