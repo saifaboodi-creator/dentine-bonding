@@ -45,3 +45,16 @@ Renumbering map (old → new): 1–7 unchanged; 8→9, 9→10, 10→11; new refs
 - None unverified.
 - Refs 12 and 14 are Epub ahead of print (no volume or pages yet). Update them at proof stage.
 - Ref 9 (Kern 2005) has no DOI in PubMed. That is correct for this journal and year.
+
+---
+
+## Review loop 2026-11-23
+
+(a) Formatting: none.
+(b) Reference corrections: none needed — all 14 references re-verified in PubMed; refs 12 and 14 still Epub ahead of print.
+(c) New references: none.
+(d) Text changes (Round 1): study types named for Matsuda 2010 and Fonseca 2009 (in vitro) and Kern 2017 (clinical study); "markedly" → "significantly" as in the abstract (PMIDs 20157664, 19328279, 28688950).
+(e) For the author:
+- Critical: line 46 calls hydrolytic durability the "limitation" of tribochemical coating, cited to [4], which says adhesive monomers "provide results equal to the procedures of silanization and tribochemical silica coating"; also conflicts with Ch 16 and Rigos 2023 (PMID 37274447). Same caveat in takeaway line 83.
+- UNVERIFIED: claims about milled alloys (line 50); titanium cautions (line 52); one further item (see review #20).
+- Major Author-decision findings in `reviews/ch19_review.md`.
