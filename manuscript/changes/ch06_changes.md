@@ -114,3 +114,51 @@ All critical and major findings in `reviews/ch06_review.md` (#1–#9) were appro
 | "…(low to very low certainty) [11], and a 2026 network meta-analysis…" | adds: network meta-analysis of 16 double-blind RCTs (>12 months) — higher risks of marginal discoloration, unfavorable marginal adaptation, and unfavorable retention and fractures with self-etch alone than with etch-and-rinse; similar risks for etch-and-rinse and selective enamel etching [12] | Ma 2023 abstract |
 | Evidence section, after the 7.5-year RCT [16] | adds two 5-year RCTs: retention 81% self-etch vs 87% selective enamel etching (78–84% etch-and-rinse; no significant difference) [17]; similar survival with and without selective enamel conditioning, but more marginal-integrity defects in the selectively etched composite group than in the resin-modified glass-ionomer groups [18] | Ñaupari-Villasante 2023 and Omoto 2025 abstracts; product names not used (chemistry-not-brands rule) |
 (e) For the author: the Google Doc "Ch06 Classification of Adhesive Strategies" is an older version (10 references) and its suggestion numbering ([11]–[13]) does not match this master; the Doc's "did not significantly change retention" sentence was already replaced here in the review loop. The Doc's conclusion "recommended chiefly for margin quality" was not carried over: Omoto 2025 found more marginal defects with selective enamel etching than with the glass-ionomer groups. Optional for Ch 11: Omoto 2025 found NCCL retention influenced by tooth type (premolars), degree of dentin sclerosis, and marginal tissue recession. Citations 1..18 in order; figure line intact.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I Quintessence AI change log, section (a) (Ch 6 edits 6.E1–6.E6 applied there) and the Ch 6 QAI comparison report. All nine new references and all PMIDs in the conflict tables re-confirmed in PubMed on 2026-11-26 (abstracts read; numbers in the new text match the abstracts).
+
+(a) Formatting: three inline conflict blocks added (blockquote label + three-column Markdown table), each directly after the paragraph it concerns; they render as tables in pandoc/docx. Tables cite by author-year + PMID only, so citation numbering is unaffected. Figure line `![](figures/p046_400.png)` unchanged.
+
+(b) Reference corrections: none. Existing references renumbered (order of first appearance): 1–5 → 1–5; 6 → 7; 7 → 12; 8 → 13; 9 → 14; 10 → 17; 11 → 19; 12 → 20; 13 → 21; 14 → 23; 15 → 24; 16 → 25; 17 → 26; 18 → 27.
+
+(c) New references (9)
+
+| New # | Reference | PMID | DOI | Study type |
+|---|---|---|---|---|
+| 6 | Peumans M, et al. J Adhes Dent. 2021;23(3):201–215 | 34060300 | 10.3290/j.jad.b1367831 | RCT, 6 years |
+| 8 | Peumans M, et al. J Adhes Dent. 2023;25:147–158 | 37435814 | 10.3290/j.jad.b4208859 | RCT, 14 years |
+| 9 | Dreweck FDS, et al. J Adhes Dent. 2021;23(3):187–200 | 34060299 | 10.3290/j.jad.b1367811 | SR/MA of 15 RCTs |
+| 10 | Elsayed A, et al. J Adhes Dent. 2017;19(3):221–228 | 28597007 | 10.3290/j.jad.a38436 | In vitro |
+| 11 | Maier E, et al. J Adhes Dent. 2019;21(3):209–217 | 31165103 | 10.3290/j.jad.a42546 | In vitro |
+| 15 | Suyama Y, et al. J Adhes Dent. 2013;15(4):317–324 | 23593634 | 10.3290/j.jad.a29554 | In vitro |
+| 16 | Belli R, et al. J Adhes Dent. 2011;13(6):507–516 | 21246073 | 10.3290/j.jad.a19814 | In vitro |
+| 18 | Rathke A, et al. J Adhes Dent. 2013;15(2):107–114 | 23534014 | 10.3290/j.jad.a28671 | In vitro |
+| 22 | Schittly E, et al. J Adhes Dent. 2010;12(2):137–142 | 20157667 | 10.3290/j.jad.a17546 | In vitro |
+
+(d) Text changes
+
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…and 97% retention after 8 years in an RCT [5]." | adds: an intermediately strong two-step self-etch adhesive matched the three-step etch-and-rinse benchmark in a 6-year RCT (239 NCCLs, 94% recall; retention 92.9% vs 88.9%, success 81.9% vs 80.9%, no significant difference) [6] | 6.E2 | Peumans 2021 abstract; product names replaced by chemistry |
+| "…although the best mild ones approach the multi-step benchmarks [4]." | adds: 14-year RCT (267 NCCLs, 63% recall): HEMA-free one-step self-etch = three-step etch-and-rinse benchmark (success 58.9% vs 57.9%; retention loss 19.4% vs 19.6%; marginal deterioration main failure reason, then retention loss) [8]; SR/MA of 15 RCTs: no retention difference at 12–24, 24–36, 60 months; 14/15 unclear risk of bias [9] | 6.E1 | Peumans 2023 and Dreweck 2021 abstracts; the product is not called "mild" (pH not in abstract); "not debonding" from the report softened to the abstract's "followed by loss of retention" |
+| "…and bonds to tooth and to many indirect substrates." | adds: silane in some universal adhesives no substitute for a separate ceramic primer in laboratory tests [10]; separate silanization raised bond of a silane-containing universal adhesive to HF-etched lithium disilicate (in vitro) [11] (Chapters 16–18) | 6.E5 | Elsayed 2017 and Maier 2019 abstracts; the optional shorter alternative was not applied |
+| "…no effect of smear-layer thickness over the range it tested [14]." | adds: smear layer lowered mild/ultra-mild but not strong one-step or three-step etch-and-rinse bonds [15]; thickness mattered only with one coat [16] (both in vitro) | 6.E3 | Suyama 2013 and Belli 2011 abstracts; "Clearfil SE Bond" given as "the mild two-step self-etch benchmark" |
+| "…a universal and a mild two-step self-etch adhesive [17]." | adds: pre-etching significantly helped only 1 of 3 two-step self-etch adhesives; primer over etched enamel lowered bond 19% (n.s.), 36%, 75% [18] (in vitro) | 6.E4 | Rathke 2013 abstract; product names replaced |
+| Clinical application bullet "Avoid one-step self-etch …(deep, load-bearing, or dual-cure situations)." | adds: two one-step self-etch adhesives totally incompatible with self-curing resin cement; three two-step systems compatible with self- and dual-curing cement; bond strength correlated with pH [22] (in vitro) | 6.E6 | Schittly 2010 abstract; supplies a source for the previously uncited dual-cure warning (review minor #16) |
+
+(e) UNVERIFIED items, edits not applied, conflict tables
+- Not applied: 6.E7 (Fuentes 2023, PMID 35821134) — optional, listed in the author's section (c) as not applied. Optional variants for E5 (shorter wording) and E6 (one-step paragraph placement) not applied.
+- Already present: none of the six applied edits duplicated text already in the master (Ma 2023, Ñaupari-Villasante 2023 and Omoto 2025, added 2026-11-23, are untouched).
+- No clash with earlier author-approved fixes (table "least predictable as a class", two-step etch-and-rinse sentence, benchmark wording all kept).
+- UNVERIFIED: Takamizawa 2017 (cited by QAI in conflict C1) — PMID not confirmed; listed in the C1 table as "PMID not confirmed". A related in-vitro paper by the same group, Suda 2018 (Dent Mater J, PMID 29176303), found the pre-etch effect on two-step self-etch enamel fatigue bonds "material-dependent"; not cited.
+- Conflict tables added:
+
+| ID | Grade | Location |
+|---|---|---|
+| C2 | Minor | After the "Universal (multimode)" paragraph (The categories in brief) |
+| C1 | Minor | After the "On enamel the problem is sharper" paragraph (The smear layer and selective etching) |
+| C3 | Minor | After "Acidity as a predictor" (Evidence & controversies) |
