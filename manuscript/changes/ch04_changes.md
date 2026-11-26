@@ -106,3 +106,50 @@ None. Renumbering after adding new ref 7: old 1–6 → 1–6; old 7–18 → 8�
 - All approved findings (1–6, 12, R2-1) were applied; none left unapplied.
 - Still open (minor, not approved in this round): "~4-nm periodicity" (cited abstracts give ~3.7 nm in ref 13); spacer-chain hydrolysis claim (uncited, still UNVERIFIED); clinical box "Bonding zirconia… (Part III)" not redirected to Ch 18 (minor).
 - Proof stage: ref 16 (formerly 15) article number (publisher: 26(1):1632); ref 19 (formerly 18) still Epub ahead of print.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: QAI comparison report for Chapter 4 and the author's Part I change log (section (a) applied edits 4.E1, 4.E2, 4.E3, 4.E5, 4.E6; section (c) optional items not applied). All new references re-read in PubMed on 2026-11-26 before insertion.
+
+### (a) Formatting
+- Four inline conflict tables added (blockquote label + 3-column Markdown table), each directly after the paragraph it concerns; they render as tables in pandoc. Tables cite sources by author-year + PMID only (no bracketed numbers).
+- Figure line `![](figures/p033_197.png)` unchanged in content and in its place under "The two fates of an acidic monomer"; its file line number moved from 27 to 34 only because the N1 table sits in the preceding section. Chapter structure unchanged.
+
+### (b) Reference corrections and renumbering
+- No corrections to existing references.
+- Renumbering map (old → new): 1–12 unchanged; 13 → 14; 14 → 15; 15 → 17; 16 → 20; 17 → 21; 18 → 22; 19 → 26. New references take 13, 16, 18, 19, 23, 24, 25, 27. Script check: citations run 1–27 in order of first appearance and match the 27-item list.
+- Foly 2025: author initials set to "Foly JCSDN" as in PubMed (the Part I log had "JCSN").
+
+### (c) New references
+| New # | Reference | PMID / DOI | Study type |
+|---|---|---|---|
+| 13 | Han F, Sun Z, Xie H, Chen C. Improved bond performances of self-etch adhesives to enamel through increased MDP-Ca salt formation via phosphoric acid pre-etching. Dent Mater. 2022;38(1):133–146 | 34836697 / 10.1016/j.dental.2021.10.017 | In vitro |
+| 16 | Ahmed MH, Yoshihara K, Nagaoka N, Yao C, Matsukawa A, Yoshida Y, et al. Acrylamide monomers in universal adhesives. Dent Mater. 2023;39(3):246–259 | 36710097 / 10.1016/j.dental.2023.01.003 | In vitro |
+| 18 | Fehrenbach J, Lacerda-Santos R, Machado LS, Miotti LL, de Carvalho FG, Münchow EA. Which self-etch acidic composition may result in higher dental bonds at the long-term? J Dent. 2022;126:104283 | 36087873 / 10.1016/j.jdent.2022.104283 | Network MA of in-vitro studies |
+| 19 | Foly JCSDN, Weissheimer M, Gaspar CF, Fehrenbach J, Miotti LL, Piva E, et al. Bonding performance of universal adhesive systems to enamel: effects of the acidic composition. Dent Mater. 2025;41(3):272–282 | 39734140 / 10.1016/j.dental.2024.12.011 | In vitro |
+| 23 | Alammar A, Att W. Bonding durability between zirconia and different types of tooth or implant abutments: a systematic review. Part II. Int J Prosthodont. 2022;35(4):512–529 | 36125875 / 10.11607/ijp.6871 | SR of clinical studies (no MA) |
+| 24 | Su C, Lu ZC, Yu H. [10-MDP in resin-to-zirconia bonding durability: SR/MA]. Zhonghua Kou Qiang Yi Xue Za Zhi. 2023;58(12):1281–1290 | 38061871 / 10.3760/cma.j.cn112144-20230915-00158 | SR/MA of laboratory studies (Chinese, English abstract; MD unit not stated) |
+| 25 | Chaar MS, Passia N, Becker M, Kern M. Long-term clinical outcome of three-unit fixed-fixed posterior zirconia ceramic inlay-retained FDPs with a modified design. J Dent. 2024;140:104781 | 37981045 / 10.1016/j.jdent.2023.104781 | Clinical cohort (30 IRFDPs) |
+| 27 | Pascoal SCD, Estellita MCA, Costa FWG, Mendonça JS. Effect of mussel-inspired primers on resin-dentin bonding interface stability: SR/MA. Eur J Oral Sci. 2025;133(3):e70011 | 40302039 / 10.1111/eos.70011 | SR/MA of in-vitro studies |
+
+### (d) Text changes
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…reserve phosphoric acid for enamel." (Clinical application) | + "On enamel the effect runs the other way. In vitro, pre-etching enamel raised the proportion of MDP–calcium salt formed by an experimental MDP adhesive from 43% in self-etch mode to 73%, and improved wetting [13]." | 4.E3 | PMID 34836697: EXP_ER 73.13% vs EXP_SE 43.27%; lower contact angles on pre-etched enamel |
+| "…perform inconsistently across studies." | + four sentences on the acrylamide co-monomer study [16] | 4.E1 | PMID 36710097: FAM-201 higher μTBS than HEMA at 1 w and 6 m in both modes; HEAA lower at 1 w in SE; stable nano-layering in all |
+| "…different measures [17]. Newer data push the point further." | + network MA [18] and enamel study [19]; "Newer data…" → "For dentin, newer data push the point further." | 4.E2 | PMID 36087873 (83 meta-analyzed; lower than 10-MDP for 4-META, sulfonic, unspecified phosphate, mixed acids; benefit >6 months; no prevailing composition on enamel); PMID 39734140 (14.7–26.8 MPa; GPDM- and 10-MDP-based best; 10-MDP not associated). Connecting words changed because the following sentences are dentin-only |
+| "…certainty of evidence was rated very low [22]." | + clinical SR [23], laboratory MA [24], 10-year cohort [25] | 4.E5 | PMIDs 36125875, 38061871 (MD 10.17; 95% CI 8.20–12.14; vehicle no effect), 37981045 (89% at 10 years; "phosphate monomer containing luting resin"). "Bridges" written as "fixed dental prostheses" |
+| "…improves conversion and bond durability [26]." | + SR/MA of seven in-vitro studies [27] | 4.E6 | PMID 40302039 |
+
+### (e) UNVERIFIED, not applied, and conflict tables
+- No new reference is unverified; all eight PMIDs and DOIs match PubMed.
+- Not applied (optional, section (c) of the author's log): 4.E4 (Han 2022 PENTA, PMID 35550398) and the optional 4.E5 sentence (Alammar & Blatz 2022, PMID 35072329). Optional "move zirconia detail to Ch 18" not done.
+- Already present: none of the edits duplicated existing text.
+- No clash with earlier author-approved fixes (the 2026-11-22 "Prefer 10-MDP chemistry" and zirconia wording were kept unchanged; C1/C2 are tables, not text edits).
+- Conflict tables added (all marked UNVERIFIED):
+  - N1 — Minor — after the AD-concept paragraph ("If the salt is stable…"), section "The adhesion–decalcification concept".
+  - N2 — Minor — after the first paragraph of "10-MDP and the functional-monomer hierarchy" (spacer-chain hydrolysis claim; already listed as UNVERIFIED on 2026-11-22).
+  - C2 — Minor — after the Clinical application bullet "Prefer 10-MDP chemistry, but judge the product".
+  - C1 — Major — after the Clinical application bullet "Bonding zirconia"; also quotes the Kern & Wegner sentence in "Why this chemistry connects everything".

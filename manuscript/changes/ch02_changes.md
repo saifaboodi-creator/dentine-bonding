@@ -100,3 +100,52 @@ Findings applied from `reviews/ch02_review.md`, Round 1: #1, #2 (Ch 2 side), #3,
 - #8: the statement that fluorosed enamel "resists acid dissolution" and needs a longer etch remains uncited (refs 11, 12 do not address etching; minor finding #9 not approved). The tetracycline clause remains uncited (minor #9).
 - #4: "sodium hypochlorite" is kept as an example; the abstracts of refs 7 and 8 say "deproteinization" without naming the agent. "5%" dropped (no source).
 - Ref 5 and ref 21 (books) remain UNVERIFIED, as before.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I QAI change log (section (a): Ch 2 Edits 1–7 applied; section (c): Edit 8 not applied) and the Chapter 2 QAI report. Every new reference was re-read in PubMed on 2026-11-26 (authors, title, journal, year, volume(issue), pages, DOI, and the numbers in the new text against the abstract).
+
+(a) Formatting
+- Four inline conflict blocks added (blockquote label + three-column table: Book says | Conflicting evidence | Suggested resolution). Tables cite by author-year and PMID only (no [n] numbers), so citation order is unaffected. Figure line unchanged.
+
+(b) Reference corrections
+- None to existing entries. Renumbering (old → new): 1→1, 2→2, 3→4, 4→5, 5→7, 6→8, 7→9, 8→10, 9→12, 10→16, 11→17, 12→18, 13→20, 14→22, 15→24, 16→25, 17→26, 18→27, 19→28, 20→29, 21→30.
+
+(c) New references
+| New # | Reference | PMID / DOI | Study type | Edit |
+|---|---|---|---|---|
+| 3 | de Souza J, Ñaupari-Villasante R, Hass V, et al. Dent Mater. 2025;41(7):850–861 | 40461317 / 10.1016/j.dental.2025.05.004 | In vitro (4-year water storage) | E5 |
+| 6 | Forville H, Wendlinger M, Cochinski GD, et al. J Dent. 2025;152:105495 | 39613137 / 10.1016/j.jdent.2024.105495 | SR/MA of 5 split-mouth RCTs | E1 |
+| 11 | Fernández-Barrera MÁ, da Silva AF, Pontigo-Loyola AP, et al. J Adhes Dent. 2021;23(4):287–296 | 34269539 / 10.3290/j.jad.b1649893 | SR/MA of 23 in-vitro studies | E2 |
+| 13 | Tekçe N, Demirci M, Tuncer S, Güder G, Sancak EI. J Adhes Dent. 2022;24:77–86 | 35322945 / 10.3290/j.jad.b2838105 | Prospective clinical study | E3 |
+| 14 | Tekçe N, Demirci M, Sancak EI, Güder G, Tuncer S, Baydemir C. Oper Dent. 2022;47(6):620–629 | 36281978 / 10.2341/21-106-C | Prospective clinical study | E3 |
+| 15 | Sönmez IS, Aras S, Tunç ES, Küçükeşmen C. Quintessence Int. 2009;40(2):113–118 | 19169442 / none in PubMed | Split-mouth RCT (4 children, 32 teeth) | E3 |
+| 19 | Ateyah N, Akpata E. Oper Dent. 2000;25(3):216–222 | 11203819 / none in PubMed | In vitro (117 extracted teeth) | E7 |
+| 21 | Mahn E, Rousson V, Heintze S. J Adhes Dent. 2015;17(5):391–403 | 26525003 / 10.3290/j.jad.a35008 | MA of 81 prospective clinical studies | E6 |
+| 23 | Matos AB, Wu CD, Li W, Bedran-Russo AK. J Adhes Dent. 2020;22(4):415–420 | 32666068 / 10.3290/j.jad.a44873 | In vitro | E4 |
+
+(d) Text changes
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "...to form the **hybrid layer** (Chapter 5). Two problems follow." | inserted: "Less etching may be enough. In an in-vitro study of four commercial phosphoric acids, a 3-s etch demineralized dentin less than a 15-s etch with most of the acids but still allowed adhesive infiltration, and bond strength and nanoleakage after 4 years of water storage depended on the acid formulation rather than on etching time [3]." | E5 | Ref 3 abstract. "with most of the acids" added: one acid showed similar demineralization at 3 s and 15 s |
+| "...techniques developed in Chapters 3 and 10." | inserted: "Clinically, the margin for error appears wider than the laboratory suggests. A 2025 SR/MA of five split-mouth RCTs ... (moderate certainty) [6]." | E1 | Ref 6: no difference at any recall (RR 0.91, 0.82, 1.0; RD 0.00) |
+| "...raised the bond strength of etch-and-rinse adhesives [10]." | inserted: "On sound enamel the sequence appears to matter. A 2021 SR/MA of 23 in-vitro studies found that sodium hypochlorite or papain raised immediate bond strength only when applied before phosphoric-acid etching, with no effect when applied after [11]. The best sequence for MIH enamel is therefore not settled." | E2 | Ref 11 (p ≤ 0.006 before; p ≥ 0.27 after). The 2026-11-22 approved wording (#4) and the box's "after etching" were kept; see conflict C2 |
+| "...removed completely [12]." | inserted: AI clinical outcomes (anterior 80.5%/92.5% at 4 years, fracture main cause [13]; posterior 98.1%/92.2% [14]; NaOCl after acid conditioning no significant effect over 36 months, split-mouth RCT, 32 teeth in 4 children [15]) | E3 | Refs 13–15 abstracts. Report's "split-mouth trial" written as "split-mouth RCT" (PubMed type) and "AI" spelled out |
+| "A longer or more aggressive etch is needed to create an adequate pattern, ..." | "A longer or more aggressive etch is commonly advised to create an adequate pattern, ... The support is thin and in vitro: in 117 extracted teeth, the severity of fluorosis did not affect the shear bond strength of composite, and a 120-s etch bonded more strongly than a 60-s etch only in teeth from patients younger than 40 [19]." | E7 (replace) | Applied as a replace edit, as the author did. Previously uncited claim (2026-11-22 minor #9, not approved then); clinical box bullet unchanged (see C3) |
+| "...without extra mechanical retention [20]." | inserted: "Clinical data on cervical restorations in general, not on sclerotic lesions alone, point the same way. A meta-analysis of 81 prospective clinical studies found that roughening the dentin and using rubber dam significantly raised retention, whereas beveling the enamel had no influence on retention, marginal integrity or marginal discoloration [21]." | E6 | Ref 21 abstract |
+| "...than in intact dentin [22]." | inserted: "How the substrate is produced in the laboratory matters. In an in-vitro comparison, artificial caries-affected dentin made with *Streptococcus mutans* ... may therefore overstate how well, and how durably, real CAD bonds [23]." | E4 | Ref 23 abstract |
+
+(e) UNVERIFIED items, edits not applied, conflict tables
+- Not applied: Edit 8 (Hosaka 2007, PMID 18297824, pulpal pressure) — optional, not applied by the author (their section (c)). Other optional suggestion not applied: moving E5 into the "Sound dentin" bullet.
+- Already present: none of Edits 1–7 duplicated existing text or references.
+- No clash with author-approved wording: E2 adds a qualification after the 2026-11-22 approved MIH sentence (#4) without changing it; E7 replaces a sentence that the 2026-11-22 review left uncited (minor #9 not approved then).
+- Refs 15 and 19: PubMed lists no DOI; entries end with the PMID. Check the publisher records before typesetting.
+- Refs 13 and 14 (Tekçe 2022) appear to report the same 15-patient cohort; the text says "two prospective clinical studies of 15 patients". Ref 14 also has a duplicate PubMed record (PMID 36279361, malformed DOI); 36281978 used.
+- Conflict tables added (all marked UNVERIFIED; all PMIDs confirmed in PubMed 2026-11-26):
+  - C1 — Major — after the Clinical application "Sound dentin" bullet (Forville 2025, PMID 39613137).
+  - C2 — Major — after the Clinical application "MIH / hypomineralized enamel" bullet; also covers the Altered substrates sentence (Fernández-Barrera 2021, PMID 34269539; Favetti 2022, PMID 35584331; Sönmez 2009, PMID 19169442).
+  - C3 — Minor — after the Clinical application "Fluorosed enamel" bullet; also flags takeaway 3 (Ateyah 2000, PMID 11203819).
+  - C4 — Minor — after the Evidence paragraph "Bonding to sclerotic dentin" (Luque-Martinez 2018, PMID 30417895; Ramos 2024, PMID 38461887).
+- The report had no check notes (N-…), so no note tables were added.
