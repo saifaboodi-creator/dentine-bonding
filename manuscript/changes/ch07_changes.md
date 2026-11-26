@@ -113,3 +113,63 @@ None to existing references. Renumbered after two insertions: old 1–4 → 1–
 - Not applied (outside this chapter): round-2 #11 (Ch 8 line 84 bond-strength sentence) and #12 (Ch 8 line 82 "Proven: … mild self-etch/10-MDP"). Carry the Ch 7 wording above to Ch 8.
 - Minor findings were not approved and remain open (e.g. "transient" chlorhexidine on ref 15, "chiefly MMP-2, -8, -9", "≤ 15 s", "principal biological cause", "not from saliva", "exaggerating other parts").
 - Earlier UNVERIFIED items stand: ISO/TS 11405:2015 (ref 10); "≥10,000 thermocycles … 500 cycles" (ref 11).
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I QAI change log (section (a), Chapter 7: edits 7.E1–7.E5 applied) and the Chapter 7 QAI comparison report. All new references were re-read in PubMed before insertion and the numbers in the new text checked against their abstracts.
+
+### (a) Formatting
+- Four inline conflict tables added (blockquote label plus a three-column table), each directly after the paragraph it concerns; see the list in (e). The tables cite sources by author-year and PMID only, so they do not affect citation numbering.
+- Figure line `![](figures/p054_161.png)` unchanged and still in "How the hybrid layer comes apart"; its line number moved from 39 to 66 only because of the text and tables inserted above it.
+
+### (b) Reference corrections
+None to existing references. Renumbered after nine insertions (old → new): 1–6 → 1–6; 7 → 10; 8 → 13; 9 → 14; 10 → 15; 11 → 16; 12 → 18; 13 → 19; 14 → 20; 15 → 21; 16 → 22; 17 → 26; 18 → 27; 19 → 28; 20 → 29. Citations run 1..29 in order of first appearance and match the list (script check).
+
+### (c) New references
+
+| New # | Reference (study type) | PMID / DOI | Edit |
+|---|---|---|---|
+| 7 | Zhou H, et al. The role of oral environmental factors in the degradation of resin-dentin interfaces: a comprehensive review. J Dent. 2025;159:105839 (narrative review) | 40409703 / 10.1016/j.jdent.2025.105839 | 7.E5 |
+| 8 | Armstrong SR, et al. Effects of exogenous collagenase and cholesterol esterase on the durability of the resin-dentin bond. J Adhes Dent. 2006;8(3):151–160 (in vitro) | 16830661 / none in PubMed | 7.E5 |
+| 9 | Cavalcanti KGBA, et al. Effect of irradiance and exposure time on the adhesive properties of universal adhesives after 2 years of storage. Clin Oral Investig. 2023;27(9):5223–5232 (in vitro) | 37458867 / 10.1007/s00784-023-05142-8 | 7.E3 |
+| 11 | Stape THS, Mutluay M, Tezvergil-Mutluay A. To etch or not to etch, Part III… Dent Mater. 2024;40(1):44–52 (in vitro) | 37891131 / 10.1016/j.dental.2023.09.012 | 7.E1 |
+| 12 | Berkman M, et al. Effect of an additional hydrophobic adhesive layer application on the clinical performance of Class V resin composite restorations: an 18-month RCT. Oper Dent. 2024;49(6):642–654 (RCT) | 39407427 / 10.2341/23-024-C | 7.E1 |
+| 17 | Braem M. Microshear fatigue testing of tooth/adhesive interfaces. J Adhes Dent. 2007;9(Suppl 2):249–253 (in vitro) | 18340981 / none in PubMed | 7.E4 |
+| 23 | Cuevas-Suárez CE, et al. Bonding performance of universal adhesives: an updated SR and MA. J Adhes Dent. 2019;21(1):7–26 (MA of 59 in vitro studies) | 30799468 / 10.3290/j.jad.a41975 | 7.E2 |
+| 24 | Fehrenbach J, et al. Which self-etch acidic composition may result in higher dental bonds at the long-term? NMA of in vitro studies. J Dent. 2022;126:104283 (NMA, 83 in vitro studies) | 36087873 / 10.1016/j.jdent.2022.104283 | 7.E2 |
+| 25 | Jin X, et al. The roles of 10-methacryloyloxydecyl dihydrogen phosphate and its calcium salt in preserving the adhesive-dentin hybrid layer. Dent Mater. 2022;38(7):1194–1205 (in vitro) | 35715248 / 10.1016/j.dental.2022.06.007 | 7.E2 |
+
+Refs 8 and 17 have no DOI in PubMed; as with the chapter's other no-DOI entries, the list entry ends at the page range.
+
+### (d) Text changes
+
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…leaving leachable, permeable, water-attracting material behind." (end of Resin degradation, para 1) | + "In the mouth, enzymes from outside the tooth add to this chemical attack. A 2025 review describes salivary esterases … [7]. In vitro, after 12 weeks, artificial saliva containing cholesterol esterase lowered resin–dentin bond strength more than saliva containing collagenase [8]." | 7.E5 | Resin hydrolysis is not only water-driven (PMIDs 40409703, 16830661) |
+| "A higher degree of conversion builds a denser, less permeable network." | + "More light is not automatically better, however. … 3200 mW/cm² for 10 s gave the lowest bond strengths and the most nanoleakage … about 14–16 J/cm² … [9]." | 7.E3 | 2-year in vitro aging study (PMID 37458867) |
+| "…reduces water uptake and shields the interface [10]." | + "The laboratory benefit is real but inconsistent. … 20–32% … [11]. It has not yet shown up clinically. In an 18-month RCT of 160 non-carious cervical restorations in 31 patients … 92.5% … 97.5% … 100% … [12]." | 7.E1 | Lab benefit (PMID 37891131) vs no clinical effect in an RCT (PMID 39407427) |
+| "…and mechanical or fatigue loading [16]." | + "Fatigue loading matters because interfaces fail below their static strength. … 24–76% of the quasi-static microshear strength … the product mattered more than the strategy [17]." | 7.E4 | Gives the reason fatigue testing is recommended (PMID 18340981) |
+| "…found no significant difference in restoration retention [22]." | + "Two meta-analyses of laboratory studies support the aging claim itself. Across 59 in vitro studies … [23]. A network meta-analysis of 83 in vitro studies … longer than 6 months [24]. MDP may also protect collagen directly. In vitro, both free MDP and its calcium salt inhibited MMP activity … [25]." | 7.E2 | Pooled lab evidence for the "degrade less in laboratory aging" claim (PMIDs 30799468, 36087873, 35715248) |
+| All other citations | Renumbered as in (b) | — | Order of first appearance |
+
+Text of each insertion is the author-applied wording from the QAI report; "in-vitro" written as "in vitro" to match the chapter. No connecting words had to change: all five anchors still matched the master.
+
+### (e) UNVERIFIED items, edits not applied, and conflict tables
+
+- **Not applied (optional, listed in the author's section (c)):** Ch7 E1 sub-part — Fuentes 2023 (PMID 35821134) as a second clinical citation, and softening of the chairside bullet "Cure well and add a hydrophobic coat" to "…admits less water in the laboratory; clinical trials have not yet shown better retention". Left for the author.
+- **Already present:** none of the nine papers was already in Chapter 7.
+- **Clash with earlier decisions:** none. The conflicts below concern wording that the 2026-11-22 review left open as minor findings ("principal biological cause", "not from saliva"); the book text was not changed.
+- **Note:** the Tjäderhane 2015 abstract (ref 2, PMID 25615637) does not contain the words "much of" used in Two processes, para 2 ("A review attributes much of the loss…"); the abstract says bond loss "is due to" the endogenous enzymes and also names hydrophilicity-related problems. Wording left for the author.
+- **No check notes (N-…)** in the Chapter 7 report, so no note tables were added.
+- **Conflict tables added (all marked UNVERIFIED; book text unchanged):**
+
+| ID | Grade | Location (table placed after) | Sources (PMID) |
+|---|---|---|---|
+| C4 | Major | Resin degradation, para 2 ("…drives the whole process.") | Peumans 2023 RCT (37435814); Dreweck 2021 SR/MA (34060299) |
+| C2 | Minor | Collagen degradation, para 1 ("…over months to years [1].") | Zhang 2014 in vitro (25202748); Sebold 2022 in vitro (35289283) |
+| C1 | Minor | Collagen degradation, para 2 ("Three features…"); also covers learning objective 1 | Armstrong 2006 in vitro (16830661); Tjäderhane 2015 review (25615637) |
+| C3 | Minor | Collagen degradation, para 2 (after C1) | Zhou 2025 review (40409703); Armstrong 2006 in vitro (16830661) |
+
+- Earlier UNVERIFIED items stand: ISO/TS 11405:2015 edition and content (now ref 15); "≥10,000 thermocycles … 500 cycles of the older ISO protocol" (now ref 16); "chiefly MMP-2, -8, and -9"; r = 0.58 for ref 18 (Van Meerbeek 2010) from a third-party copy.

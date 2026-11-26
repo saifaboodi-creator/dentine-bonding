@@ -100,3 +100,55 @@ Applied: Round 1 #1, #2, #4, #5, #6, #8; Round 2 R2-1; Round 3 R3-1 (all majors;
 - Clinical box: the shared wording "typically 15 s or less" still includes 15 s, which ref 8 (in vitro) places in the harmful range (≥ 15 s). Kept for book-wide consistency; shortening is an author decision.
 - Hybrid-layer thickness: no verified source gives an upper figure (e.g., 1–5 µm) for phosphoric-acid-etched dentin, so no number is given. The intro ("single most important micron") and line 49 ("within that single micron") were left unchanged (minor finding #3, not approved).
 - Not applied: all minor findings (#3, #7, #9–#20, R2-2), as instructed.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I Quintessence AI (QAI) change log (section (a), Chapter 5: Edits 5.E1–5.E6 applied) and `ch05_report.md`. Every new reference was re-read in PubMed on 2026-11-26 (authors, title, journal, year, volume(issue), pages, DOI, and the numbers in the new text against the abstract).
+
+**(a) Formatting.** Three inline conflict tables added (blockquote label + three-column table), each directly after the paragraph it concerns; sources in the tables are cited by author-year + PMID only, so the citation sequence is untouched. Figure lines unchanged.
+
+**(b) Reference corrections.** None to existing entries. Renumbering by first citation (old → new): 1–5 unchanged; 6→8, 7→9, 8→10, 9→13, 10→14, 11→15, 12→16, 13→17, 14→18, 15→21, 16→22, 17→24, 18→25, 19→26. Script check: citations run 1..29 in order of first appearance and match the list.
+
+**(c) New references.**
+
+| New # | Reference | PMID / DOI | Edit |
+|---|---|---|---|
+| 6 | Hariri I, et al. J Adhes Dent. 2012;14(3):235–243 (in vitro) | 22043472 / 10.3290/j.jad.a22192 | E4, E5 |
+| 7 | Torkabadi S, et al. J Adhes Dent. 2009;11(5):347–353 (in vitro) | 19841760 / none in PubMed | E4 |
+| 11 | Lohbauer U, et al. J Adhes Dent. 2008;10(2):97–103 (in vitro) | 18512506 / none in PubMed | E2 |
+| 12 | Wang Y, et al. Dent Mater. 2025;41(4):473–481 (in vitro) | 39966031 / 10.1016/j.dental.2025.02.002 | E3 |
+| 19 | Avila WM, et al. J Adhes Dent. 2019;21(5):391–399 (SR/MA) | 31624804 / 10.3290/j.jad.a43183 | E6 |
+| 20 | Boing TF, et al. J Adhes Dent. 2018;20(5):435–452 (SR/MA of RCTs) | 30349908 / 10.3290/j.jad.a41310 | E6 |
+| 23 | Heintze SD. J Adhes Dent. 2007;9 Suppl 1:77–106 (systematic reviews; author employed by Ivoclar Vivadent) | 18341236 / none in PubMed | E5 |
+| 27 | Cruz J, et al. J Adhes Dent. 2021;23(5):379–387 (RCT) | 34549921 / 10.3290/j.jad.b2000173 | E1 |
+| 28 | Barceleiro MO, et al. Clin Oral Investig. 2022;26(6):4337–4350 (RCT) | 35142923 / 10.1007/s00784-022-04397-x | E1 |
+| 29 | Ma KS, Wang LT, Blatz MB. J Prosthodont Res. 2023;67(1):35–44 (SR/network MA of RCTs) | 35691823 / 10.2186/jpr.JPR_D_21_00279 | E1 (also Chapter 6 ref 12; separate entry here, chapters stand alone) |
+
+**(d) Text changes.**
+
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…far better than the dentin bond. This is why a preserved…" | Two sentences inserted before "This is why…": enamel bond unaffected by 10,000 thermocycles vs dentin drop after 2,000 [6]; bonded enamel margins kept 6-month dentin µTBS stable, direct water exposure lowered it [7] | E4 | Cites two previously uncited claims (in vitro) |
+| "…cures as **resin tags**, adding a secondary, lateral component of retention." | "…cures as **resin tags**, which seal them; their contribution to strength appears small. In an in-vitro study … [11]." | E2 (replace) | Only direct test of the claim (Lohbauer 2008): tag coverage 24.7% → 3.1% without change in initial µTBS |
+| "…the weak point from which the bond later fails." | + confocal Raman sentence (9–24% water; water at the base with the more hydrophobic adhesive) [12] | E3 | Direct in-vitro measurement of the resin-sparse base |
+| "…formed a hybrid layer (in vitro, TEM) [18]." | + two sentences on polyacrylic-acid conditioning (lab benefit, no clinical difference) [19] and GIC vs composite retention in NCCLs [20] | E6 | Clinical-level evidence for glass-ionomer bonding |
+| "…later begins [22]. It reveals interfacial defects…" | Two sentences inserted before "It reveals…": early nanoleakage rise [6]; laboratory marginal tests poorly predict clinic [23] | E5 | Explains use of nanoleakage; supports "no clinical validation" |
+| "…spare the dentin and etch the enamel, in one trial." | + four sentences: Cruz 2021 [27], Barceleiro 2022 [28], Ma 2023 NMA [29]; "whether sparing the dentin improves retention depends on the adhesive" | E1 | The retention lesson is not consistent across trials |
+| E5 as applied: "and that microleakage data showed no correlation with clinical parameters" | "and that the literature suggests no correlation between laboratory microleakage data and clinical parameters" | E5 (wording) | Aligned with the Heintze 2007 abstract ("literature data suggest that there is no correlation"); the dye-penetration arm found too few studies to test directly |
+
+**(e) UNVERIFIED, not applied, already present, conflict tables.**
+- Not applied (optional, section (c) of the author's log): E7 Hass 2022 (sonic vs manual RCT) and E8 Staehle & Sekundo 2024 (1949 report).
+- Already present: none. No new paper was already in the Chapter 5 list.
+- Open (from the author's implementation notes, not changed): after E2, the figure-section sentence "the tags add lateral retention" and the key takeaway "with resin tags sealing the tubules" no longer match the softened text in the same way; the takeaway is consistent, the figure-section sentence is not. Author decision.
+- PMID not confirmed: Zanchi 2010 (QAI's source for a 30-s etch benefit on caries-affected dentin). The only Zanchi 2010 PubMed record found (PMID 20718212, Am J Dent) compares sound and artificial caries-affected dentin and does not test etching time. Listed in table C3 as "PMID not confirmed".
+- Conflict tables added:
+
+| ID | Grade | Location |
+|---|---|---|
+| C3 | Minor | After the Clinical application bullet "Match infiltration to demineralization" |
+| C2 | Minor | After the Clinical application bullet "Cure well" |
+| C1 | Major | After the Evidence & controversies paragraph "Etching time and application technique" (partly addressed by E1) |
+
+- The report has no check notes (N-…) for Chapter 5. Book-wide note Ch 6 C2 refers to a "built around 10-MDP" sentence at "Chapter 5 line 409" of the Part I PDF; that sentence is not in this chapter's master text, so no table was added here.

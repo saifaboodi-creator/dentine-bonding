@@ -87,3 +87,47 @@ Findings applied from `reviews/ch03_review.md`: Round 1 items 1, 2, 3, 4, 5, 6, 
 - R1-8 (sensitivity): applied on the Ch 3 side only, using the review's suggested wording; the matching Ch 14 item (AUTHOR_ACTION_ITEMS, Ch 14 major (6)) is handled separately — check the two chapters agree after both are edited. Review question 5 left unchanged (still consistent).
 - GPDM row cited by cross-reference to Chapter 4, not as new Ch 3 references (see c).
 - Not applied: none of the approved findings. Minor findings (items 7, 9–17, R2-3, R3-1, R3-2) not approved and left, although R2-3 (study type for ref 7) is now named as part of item 2.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I Quintessence AI update (change log section (a), Chapter 3 edits 3.E1–3.E6), applied to the repository master. Every new reference re-confirmed in PubMed today (authors, title, journal, year, volume(issue), pages, DOI; numbers in the new text checked against the abstract).
+
+(a) Formatting: three inline conflict tables added (blockquote label + three-column Markdown table; sources cited by author-year + PMID only, no bracketed numbers). They render as tables in pandoc/docx. The C1 table is placed after the figure caption paragraph that closes "The three components", not between the paragraph and the figure, so the figure line stays where it is.
+
+(b) Reference corrections: none to existing entries. Renumbered in order of first appearance (23 references): old 1–3 → 1–3; old 4 → 6; 5 → 7; 6 → 9; 7 → 10; 8 → 12; 9 → 13; 10 → 14; 11 → 15; 12 → 16; 13 → 18; 14 → 19; 15 → 20.
+
+(c) New references
+| New # | Reference | PMID / DOI | Study type | Edit |
+|---|---|---|---|---|
+| 4 | Lima RBW, Melo AMDS, Dias JDN, et al. J Mech Behav Biomed Mater. 2023;143:105905 | 37201225 / 10.1016/j.jmbbm.2023.105905 | SR of in-vitro studies | 3.E5 |
+| 5 | Fernández Godoy E, Chaple Gil A, Caviedes Thomas R, et al. Clin Oral Investig. 2025;29(8):384 | 40668390 / 10.1007/s00784-025-06457-4 | SR of 26 in-vitro studies | 3.E5 |
+| 8 | Vervliet P, De Nys S, Duca RC, et al. Clin Oral Investig. 2023;27(12):7189–7198 | 38051347 / 10.1007/s00784-023-05075-2 | Observational (in vivo, 5 patients) | 3.E6 |
+| 11 | Herbst SR, Pitchika V, Herbst CS, Kosan E, Schwendicke F. Int Endod J. 2025;58(8):1110–1125 | 40394883 / 10.1111/iej.14256 | SR/MA of 5 RCTs | 3.E4 (also Ch 12 ref 10; cross-referenced "(Chapter 12)") |
+| 17 | Hollanders ACC, Kuper NK, Bronkhorst EM, Laske M, Huysmans MCDNJM. Dent Mater. 2023;39(8):756 | 37394389 / 10.1016/j.dental.2023.06.011 | Practice-based clinical trial | 3.E1 |
+| 21 | Peumans M, Van de Maele E, De Munck J, Van Landuyt K, Van Meerbeek B. J Adhes Dent. 2023;25:147–158 | 37435814 / 10.3290/j.jad.b4208859 | RCT (14 years) | 3.E2 |
+| 22 | Abdelkhalek E, Hamama HH, Mahmoud SH. Syst Rev. 2025;14(1):17 | 39838443 / 10.1186/s13643-025-02763-w | SR of 7 clinical studies | 3.E2 |
+| 23 | Fuentes MV, Perdigão J, Baracco B, Giráldez I, Ceballos L. Clin Oral Investig. 2023;27(2):837–848 | 35821134 / 10.1007/s00784-022-04613-8 | RCT (5 years) | 3.E3 |
+
+(d) Text changes
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…into a cross-linked network. Two consequences follow." | "…into a cross-linked network. Some materials add or substitute alternative photoinitiators such as TPO … [4,5]. Matching the light to the material's photoinitiator is part of curing it well. Whatever the initiator, two consequences follow." | 3.E5 | Chapter described only camphorquinone–amine; "Whatever the initiator" added so "Two consequences" still refers to curing, not to the inserted text (connecting words only). |
+| "…liberating further monomer and breakdown products [4,5]." | "… [6,7]. In patients, this time course has now been measured. In an observational study of five patients … still present weeks later, before the next restorative session [8]." | 3.E6 | First in-vivo salivary data (PMID 38051347). |
+| "…calcium-silicate (MTA-type) materials are generally preferred [4] (Chapter 12) — and the adhesive is kept to the surrounding dentin." | "… [6] (Chapter 12) — and the adhesive is kept to the surrounding dentin. That preference now rests on clinical evidence. A 2025 systematic review and meta-analysis … (OR 2.68, 95% CI 1.70–4.22; moderate certainty) … [11] (Chapter 12)." | 3.E4 | Replaces textbook-only support (PMID 40394883); cross-reference to Ch 12 per coordinator note. |
+| "…aim to attack the bacterial side of this problem directly [12] (Chapter 8)." | "… [16] (Chapter 8). So far, that aim has not shown up in clinical outcomes. In a prospective practice-based trial … [17]." | 3.E1 | Only large clinical dataset on MDPB (PMID 37394389). |
+| "Removing hydrophilic monomer is not a free gain: the resin must still wet the substrate it meets." | Same sentence, followed by the HEMA-free text [21,22] and then the extra-hydrophobic-layer text [23]. | 3.E2, 3.E3 | PMIDs 37435814, 39838443, 35821134; 3.E3 placed directly after 3.E2, as the author did. |
+
+(e) UNVERIFIED, not applied, already present
+- Already present: none of the eight papers was in the chapter before.
+- Not applied (author's section (c), optional): 3.E7 Warshaw 2022 (PMID 35029351); the Clinical application change "calcium hydroxide is a less successful fallback"; softening "a weak link in durability" (3.E2 note); moving 3.E3/3.E5 to other chapters; the silorane cross-reference to Chapter 1 (§6).
+- Tension left for the author: the new Herbst sentence (calcium silicate more successful than calcium hydroxide) sits beside the Clinical application bullet that still offers "a conventional (non-resin-modified) calcium silicate, or calcium hydroxide"; this is the open minor item from the 2026-11-22 review loop and the optional change above.
+- The earlier (e) item "calcium-silicate preference rests on ref 4 and the Ch 12 cross-reference only" is now resolved by ref 11.
+- Clash with author-approved fixes: none.
+- Check before typesetting: ref 17 is "Dent Mater. 2023;39(8):756" (single page, as in PubMed); confirm the page range with the publisher.
+- Renumbering note: pointers elsewhere that use old numbers ("Ch 3 ref 4" for Schmalz, "Ch 3 refs 13, 15" proof-stage items in AUTHOR_ACTION_ITEMS) now refer to refs 6, 18 and 20.
+- Inline conflict tables added (all labelled UNVERIFIED):
+  - C1, Major: after the figure caption paragraph closing "The three components" (statement: "why the simplest systems are also the least durable"); Dreweck 2021 PMID 34060299, Peumans 2023 PMID 37435814, Mahn 2015 PMID 26525003.
+  - N-A, Minor (note): after the remaining-dentin-thickness paragraph ("a millimeter or more of intact dentin …"); no source PMID available.
+  - C2, Major: after the "Estrogenicity and bisphenol A" paragraph ("advises minimizing their placement during pregnancy"); Bao 2022 PMID 35119241.
