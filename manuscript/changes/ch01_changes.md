@@ -87,3 +87,60 @@ New ref 4 (book chapter) inserted at first citation; all later references shift 
 - Ref 9 (PMID 32030373): whether the full text calls the generation system "discouraged" is not checked; the sentence now claims only what the abstract says.
 - Not applied: R1 #10 (cleaning vs etching "all work the same way"; surface-tension definition). The review's source check lowered it to minor, so it is outside the approved critical/major set. Left for the author.
 - Not applied (minor, not approved): R1 #8, #12–#16; R2-1, R2-3; R3-2–R3-4.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I QAI change log (section (a), Chapter 1: edits 1.E1–1.E7 applied) and `ch1_report.md`. Optional Edit 8 (van Dijken & Pallesen 2017) and the optional wording suggestions in section (c) were not applied. All ten new references and all conflict-table PMIDs re-read in PubMed on 2026-11-26.
+
+### (a) Formatting
+Eight inline conflict tables added (blockquote label plus a three-column table), each directly after the paragraph holding the book statement; sources in the tables are cited by author-year and PMID only, so the citation order is untouched. Pandoc renders all eight as tables. The figure line `![](figures/p010_330.png)` is unchanged and stays under its heading; its line number moves from 30 to 36 because the C6 table sits above it.
+
+### (b) Reference corrections / renumbering
+No existing reference changed. Ten references inserted at first citation; list renumbered 1–23. Map old → new: 1→1, 2→2, 3→3, 4→5, 5→6, 6→8, 7→11, 8→14, 9→15, 10→16, 11→17, 12→20, 13→23. New: 4 Bourgi, 7 Zhou, 9 Magno, 10 Sengupta, 12 Feitosa, 13 Jacobsen, 18 Heintze, 19 Peutzfeldt, 21 Pfister 2023, 22 Alghauli. Magno 2016 author initials follow PubMed (Nascimento GC, Rocha YS, Ribeiro BD); the author's docx and Ch 13 ref 7 use fuller initials (GCR, YSP, BDPG/BDG) — harmonize at proof stage.
+
+### (c) New references
+| New # | Reference | PMID / DOI | Study type | Sentence supported |
+|---|---|---|---|---|
+| 4 | Bourgi R, et al. J Esthet Restor Dent. 2023;35(8):1218–1238 | 37395344 / 10.1111/jerd.13078 | SR of 62 lab studies | Contamination impairs dentin bonds; water spray and reapplication can reverse it (Cleanliness) |
+| 7 | Zhou Z, et al. Dent Mater. 2023;39(12):1137–1149 | 37838610 / 10.1016/j.dental.2023.10.014 | Literature review | C-factor is a rule of thumb, valid only under near-rigid compliance |
+| 9 | Magno MB, et al. J Adhes Dent. 2016;18(5):375–386 | 27695714 / 10.3290/j.jad.a36916 | SR/MA of 11 RCTs | Silorane vs methacrylate composites clinically similar |
+| 10 | Sengupta A, et al. Evid Based Dent. 2023;24(3):143 | 37402908 / 10.1038/s41432-023-00905-4 | SR of 18 RCT reports | Bulk-fill vs incremental similar over 6 months to 10 years |
+| 12 | Feitosa VP, et al. J Adhes Dent. 2019;21(3):199–207 | 31093617 / 10.3290/j.jad.a42510 | In vitro (5-year simulated pulpal pressure) | Degradation pathway depends on bonding strategy |
+| 13 | Jacobsen T, Finger WJ, Kanehira M. J Adhes Dent. 2006;8(6):387–392 | 17243596 / no DOI in PubMed | In vitro | Air-drying ≥10 s gave best SBS and margins |
+| 18 | Heintze SD, Rousson V. J Adhes Dent. 2011;13(2):107–110 | 21594222 / 10.3290/j.jad.a21345 | Regression of pooled lab data against clinical meta-analysis data | Pooled tensile data correlate with 2-year cervical retention |
+| 19 | Peutzfeldt A, Hug T, Wierichs RJ. Dent Mater. 2024;40(6):966–975 | 38724332 / 10.1016/j.dental.2024.05.004 | In vitro matched to retrospective clinical data | Significant but weak lab–clinic correlations |
+| 21 | Pfister JL, Federlin M, et al. J Adhes Dent. 2023;25:177–186 | 37800873 / 10.3290/j.jad.b4478817 | RCT (split-mouth, 15 years) | 78.1% vs 42.9% survival with/without selective enamel etching |
+| 22 | Alghauli MA, et al. J Dent. 2023;129:104394 | 36566829 / 10.1016/j.jdent.2022.104394 | SR/MA of 9 RCTs | Self-adhesive luting worse than selective-etch/self-etch, not different from etch-and-rinse |
+
+### (d) Text changes (all insertions; no existing sentence reworded)
+| Old (anchor) | New (inserted after) | Edit | Reason |
+|---|---|---|---|
+| "…the reason isolation is a chapter of its own (Chapter 9)." | "A systematic review of 62 laboratory studies found that any contamination … could reverse the loss, and hemostatic agents were not recommended for decontaminating blood [4]. A later review is less optimistic about blood (Chapter 9)." | 1.E7 | Author-applied. Last sentence added so Ch 1 does not contradict Ch 9 (which sets Bourgi 2023 against a 2026 review on blood); "haemostatic" → US spelling |
+| "…as in a cavity (Chapter 13)." | "The configuration factor (C-factor) … a condition not typical of clinical practice [7]." | 1.E4 | Author-applied; "2023 review" → "2023 literature review" (abstract wording) |
+| "…as an overview of the subject concludes [8]." | "Clinical trials, however, have not shown that reducing shrinkage pays off. A systematic review and meta-analysis of 11 RCTs … [9]. A systematic review of 18 RCT reports … [10]." | 1.E3 | Author-applied; "meta-analysis" → "systematic review and meta-analysis", "analysed" → "analyzed" |
+| "…for the life of the restoration [11]." | "Which pathway dominates depends on the bonding strategy. In an in vitro study, five years of simulated pulpal pressure reduced the bond strength of both a simplified etch-and-rinse adhesive and a one-step self-etch adhesive; … the authors concluded that multistep self-etch adhesives may give more durable dentin bonds [12]." | 1.E6 | Author-applied; report's "but not for a two-step self-etch control" replaced by the abstract's conclusion (the abstract does not state the control's result) |
+| "…plasticizer that weakens the bond, not an ingredient." | "How long matters. In a laboratory study of five self-etch adhesives … every adhesive performed best after 10 s or more, which diverged from the manufacturers' directions [13]. This is in vitro evidence only." | 1.E5 | Author-applied; "progressively" and "longer than some manufacturers then recommended" replaced by abstract wording ("increased significantly with drying time"; "diverge from the manufacturer's directions") |
+| "…aged bond strength correlated better with 5-year clinical retention in a literature review [17]." | "How well laboratory data predict clinical results depends on the test and on how the data were gathered. In a regression analysis of bond-strength data pooled from several institutes … [18]. A study that tested eight adhesive–composite combinations in vitro … [19]." | 1.E1 | Author-applied; existing shared wording kept; "24-hour" dropped (not in the abstract) |
+| "…applied without and with selective enamel etching [20]." | "A second randomized split-mouth trial points the same way: … 78.1% … 42.9% … only 56% of patients were recalled [21]. A systematic review and meta-analysis of nine RCTs … no difference from etch-and-rinse protocols … [22]." | 1.E2 | Author-applied; "total-etch" → "etch-and-rinse" (book terminology) |
+
+### (e) UNVERIFIED items, edits not applied, conflict tables
+- Not applied: optional Edit 8 (van Dijken & Pallesen 2017, PMID 28849796) and the optional suggestions (soften "Respect shrinkage…"; move E7 to Ch 9), per section (c) of the author's log.
+- Already present: none. Bourgi 2023 is also Ch 9 ref 11 and Ch 14 ref 2 (shared paper, separate entry).
+- No clash with author-approved fixes: the 2026-11-22 wording for immediate strength, solvents/viscosity (Summitt ref 5) and contraction stress (ref 8) is kept unchanged.
+- Jacobsen 2006 (ref 13): PubMed lists no DOI; entry ends with the PMID. Check the publisher record.
+- Conflict tables added (all marked UNVERIFIED; statements left unchanged for the author):
+
+| ID | Grade | Location (after paragraph) |
+|---|---|---|
+| C6 | Minor | "What adhesion is", paragraph 1 (adhesive vs cohesive failure) |
+| C2 | Minor | "Surface energy and wetting", paragraph 1 (pumice) |
+| C5 | Minor | Variables, "Viscosity" |
+| C8 | Minor | Variables, durability paragraph ("Good technique and good materials…") |
+| C3 | Major | Clinical application, "Respect shrinkage" |
+| C4 | Minor | Clinical application, "Respect shrinkage" (after C3) |
+| C7 | Minor | Evidence, "Mechanical versus chemical bonding" (no PMID: no tooth-substrate study found) |
+| C1 | Major | Evidence, "Why immediate strength misleads" |
+
+The report has no check notes (N-…) for Chapter 1.
