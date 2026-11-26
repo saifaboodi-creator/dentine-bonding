@@ -117,3 +117,62 @@ None.
 - MDPB: ref 21 is a 2015 SR; it shows that an MDPB adhesive was commercially available then. Current (2026) market status was not checked and is not claimed; the text says "has been commercially available". No brand is named.
 - All approved findings were applied; none was left out.
 - The UNVERIFIED list from the review loop above (7 claims) is unchanged; minor findings were not approved and remain open in `reviews/ch08_review.md`.
+
+---
+
+## QAI update 2026-11-26 (author-approved Part I edits and inline conflicts)
+
+Source: the author's Part I QAI change log (section (a): Ch 8 Edits 1–7 applied; Edit 7 as a replace). Optional Edit 8 (Heintze & Rousson 2012) and the optional sub-suggestions (Readiness column note on glutaraldehyde desensitizers; N-B rephrasing; Readiness "[4,21]" → Hollanders) were not applied, as in the author's section (c). Every new reference was re-read in PubMed on 2026-11-26.
+
+### (a) Formatting
+Four inline conflict blocks (blockquote label + 3-column table) added after the paragraphs they concern (list in (e)). Figure line unchanged. Citations renumbered 1..42 in order of first appearance (script-checked); reference list rebuilt to match.
+
+### (b) Reference corrections
+None to existing references. Renumbering map (old → new): 1–4 → 1–4; 5 → 9; 6 → 11; 7 → 12; 8–10 → 15–17; 11–13 → 18–20; 14–17 → 21–24; 18 → 28; 19 → 29; 20 → 31; 21 → 39; 22 → 32; 23 → 33; 24 → 34; 25 → 35; 26 → 40; 27 → 41; 28 → 42.
+
+### (c) New references (14)
+| New # | Reference | PMID / DOI | Edit / sentence |
+|---|---|---|---|
+| 5 | Loguercio AD, et al. Five-year effects of chlorhexidine on the in vitro durability of resin/dentin interfaces. J Adhes Dent. 2016;18(1):35–42 (in vitro) | 26814314 / 10.3290/j.jad.a35514 | E6, CHX at 5 years |
+| 6 | Bedir MGA, Karadas M, Bedir F. Dent Mater J. 2023;42(4):581–590 (in vitro) | 37302822 / 10.4012/dmj.2022-282 | E5, MMP inhibitors null at 6 months |
+| 7 | Cao X, et al. J Dent. 2025;154:105610 (in vitro) | 39909140 / 10.1016/j.jdent.2025.105610 | E5, zinc-doped bioactive glass |
+| 8 | Moreira MM, et al. Dent Mater. 2022;38(10):1610–1622 (in vitro) | 36050192 / 10.1016/j.dental.2022.08.008 | E5, cardanol methacrylate |
+| 10 | Karadas M, Bedir F, Demirbuga S. Clin Oral Investig. 2024;28(12):683 (SR/MA of in-vitro studies) | 39633107 / 10.1007/s00784-024-06089-0 | E1, etching mode in caries-affected dentin |
+| 13 | Mancuso E, et al. J Dent. 2023;136:104643 (in vitro) | 37524197 / 10.1016/j.jdent.2023.104643 | E2, glutaraldehyde desensitizer and bonding |
+| 14 | Jiang R, Xu Y, Wang F, Lin H. BMC Oral Health. 2022;22(1):391 (in vitro) | 36088323 / 10.1186/s12903-022-02424-7 | E2, cytotoxicity |
+| 25 | Wendlinger M, et al. Dent Mater. 2023;39(11):1051–1057 (in vitro) | 37793951 / 10.1016/j.dental.2023.09.014 | E4, DMSO 4 years |
+| 26 | Wendlinger M, et al. Dent Mater. 2025;41(7):827–838 (in vitro) | 40404516 / 10.1016/j.dental.2025.05.002 | E4, DMSO ± cross-linkers 6 years |
+| 27 | Mello RMM, et al. J Adhes Dent. 2022;24:49–56 (in vitro) | 35227046 / 10.3290/j.jad.b2701705 | E4, DMSO null on sound dentin |
+| 30 | Hollanders ACC, et al. Effectiveness of adhesive containing MDPB: a practice-based clinical trial. Dent Mater. 2023;39(8):756 (practice-based clinical trial) | 37394389 / 10.1016/j.dental.2023.06.011 | E7, MDPB clinical trial |
+| 36 | Loguercio AD, et al. J Adhes Dent. 2017;19(3):195–201 (in vitro) | 28597005 / 10.3290/j.jad.a38413 | E3, modified phosphoric acids |
+| 37 | Nisar S, Hass V, Wang Y. Dent Mater. 2025;41(5):575–583 (in vitro) | 40118707 / 10.1016/j.dental.2025.03.005 | E3, cross-linker-modified etchants |
+| 38 | Sebold M, et al. Dent Mater. 2022;38(6):907–923 (in vitro) | 35289283 / 10.1016/j.dental.2022.03.001 | E3, alternative etchants negative |
+
+### (d) Text changes
+| Old | New | Edit | Reason |
+|---|---|---|---|
+| "…or secondary caries [4]. CHX remains…" | Added the 5-year in-vitro CHX sentence [5] | E6 | Longest aging test of CHX; qualifies "leaches out" (C2) |
+| "…specific synthetic MMP inhibitors." (uncited) | Added three sentences on the mixed laboratory record [6–8] | E5 | Gives the uncited sentence evidence |
+| "…self-etch mode overall [5]." | Added the 2024 MA sentence [10] | E1 | One in-vitro study vs a MA of 26 in-vitro studies (C1) |
+| "…in the laboratory [6,7]." | Added two glutaraldehyde-desensitizer sentences [13,14] | E2 | Product name (GLUMA) in the report replaced by "a glutaraldehyde–HEMA desensitizer" (book style: chemistry, not brands) |
+| "…reduced collagen degradation in vitro [17]." | Added DMSO 4- and 6-year and null-study sentences [25–27] | E4 | Longer in-vitro data and a null result |
+| "…but clinical confirmation is lacking [20,21]." | "…but the one large clinical test was negative: in a practice-based trial of 10,151 restorations followed for up to 6.29 years (median 3.74), an MDPB-containing adhesive did not differ from a conventional adhesive in overall failure or in failure due to secondary caries [30]." | E7 (replace) | Applied as a replace, as the author did. It supersedes the review-loop wording of 2026-11-22 (R1 #1), which the author had approved; the in-vitro qualifier from R1 #1 ("in laboratory studies they inhibit…") is kept. Old refs 20 and 21 remain cited elsewhere (now 31 and 39). |
+| "…no longer significant after aging [25]. Such…" | Added three etchant sentences [36–38] | E3 | Broadens "etch-and-stabilize" beyond one study; adds a negative result |
+
+### (e) UNVERIFIED items, edits not applied, conflict tables
+- No new reference is UNVERIFIED: all 14 matched PubMed (authors, title, journal, year, pages, DOI) and the new text matches the abstracts.
+- Reference details to confirm at proof stage: Loguercio 2017 (ref 36) — PubMed lists pages 195–201 but no volume/issue; 19(3) kept from the report. Hollanders 2023 (ref 30) — PubMed gives a single page (756); confirm the page range. Mello 2022 (ref 27) — author names set as PubMed indexes them (Mello RMM, Amaral FLBD); the author's Part I copy used "de Mello RMM … do Amaral FLB".
+- "A glutaraldehyde–HEMA desensitizer" (ref 13, 14): the abstracts state only that the product contains glutaraldehyde; the HEMA component is not in the abstracts.
+- Already present: none of the seven edits duplicated existing text.
+- Not applied: Edit 8 (optional; Heintze & Rousson 2012, PMID 23082310; author did not apply). Optional sub-suggestions: Readiness-column note on glutaraldehyde desensitizers (E2), rephrasing of "the only cross-linker … five-year" (N-B), and changing the Readiness sentence "[4,21]" (now "[4,39]") to cite Hollanders (E7).
+- The seven UNVERIFIED claims listed in the 2026-11-22 review loop are unchanged; the "Other inhibitors under study…" sentence (item 3) now has supporting citations [6–8] after it, but the list itself (quaternary-ammonium, zinc, synthetic inhibitors) is supported only by examples, so it stays on the list.
+- Inline conflict tables added (all **UNVERIFIED**, all Minor — no SR/MA, RCT or clinical evidence contradicts a recommendation, takeaway or objective):
+
+| ID | Grade | Location |
+|---|---|---|
+| C2 | Minor | After Protease inhibition, paragraph 1 (CHX "leaches out over time"; Loguercio 2016, PMID 26814314) |
+| C1 | Minor | After Protease inhibition, paragraph 2 (etch-and-rinse vs self-etch [9]; Karadas 2024, PMID 39633107 — a MA, but of in-vitro studies, qualifying a single-study aside) |
+| N-B | Minor | After Collagen cross-linking, paragraph 1 (EDC "the only cross-linker … five-year"; Wendlinger 2025, PMID 40404516) |
+| N-A | Minor | After Collagen cross-linking, paragraph 2 (umbrella review on chitosan; primary studies not PubMed-checked, PMID not confirmed) |
+
+- Orchestrator fix (same day): "glutaraldehyde–HEMA desensitizer" → "glutaraldehyde-based desensitizer" (HEMA content is not stated in the abstracts, PMIDs 37524197, 36088323).
