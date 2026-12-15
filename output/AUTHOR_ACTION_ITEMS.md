@@ -196,3 +196,11 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - UNVERIFIED: thermocycling 5–55 °C / "thousands of cycles" vs ref 5; macro-test stress mechanism vs ref 1; micro-test ~1 mm² and stress distribution vs ref 2.
 - Already open (unchanged): uncited ISO/TS 11405 and ANSI/ADA statements.
 - Review loop ended after 2 rounds (no critical/major in round 2); 8 safe fixes applied.
+
+## Update from the adhesion chapter master — 2026-12-15
+Twelve papers added in Ch 6, 8, 9, 10, 11, 12 and 22 (details in each change log). Reference numbers in older notes for Ch 8, 11, 12 and 22 predate this renumbering.
+- Ch 9: a 2026 in-vitro study recovered bond strength after saliva contamination of the *cured* adhesive; the chapter (and figure p072_51.png) says such a layer cannot be cleaned back. Keep the cautious advice, or soften it?
+- Ch 6: in a 36-month RCT a universal adhesive had lower cumulative failure than the three-step etch-and-rinse reference. Does the benchmark wording need a qualifier?
+- Master, ref 73: add that the ormocer's longitudinal advantage was significant only over the high-viscosity flowable.
+- Master, ref 70: "3-second etching … outperformed" applies to immediate bond strength only.
+- Proof stage: Ch 6 refs 29, 30; Ch 8 refs 21, 22, 30, 31; Ch 9 ref 12; Ch 10 ref 16; Ch 11 ref 13; Ch 12 ref 12; Ch 22 refs 11, 12.

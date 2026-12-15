@@ -162,3 +162,26 @@ Source: the author's Part I Quintessence AI change log, section (a) (Ch 6 edits 
 | C2 | Minor | After the "Universal (multimode)" paragraph (The categories in brief) |
 | C1 | Minor | After the "On enamel the problem is sharper" paragraph (The smear layer and selective etching) |
 | C3 | Minor | After "Acidity as a predictor" (Evidence & controversies) |
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 28 | Haak 2026 (RCT, 36 months, 55 patients) | 42880480 | Evidence: "Is selective etching always worth the step?" |
+| 29 | Barceleiro 2026 (RCT, 7 years, 295 restorations) | 43119820 | New paragraph: "How long do universal-adhesive restorations last?" |
+| 30 | Carpio-Salvatierra 2026 (RCT, 72 months, 183 restorations) | 43109817 | Same new paragraph |
+
+(d) Text changes: Two insertions; no existing sentence changed. Refs 1–27 keep their numbers.
+
+(e) For the author:
+- Ref 28 found lower cumulative failure with the universal adhesive than with the three-step etch-and-rinse reference. The benchmark wording in the table and takeaways was not changed; author to decide.
+- Ref 30: the master gives only the retention rates. The abstract reports a significant longitudinal advantage for the ormocer over the high-viscosity flowable only, and 59.6% of restorations evaluated; the chapter states both.
+- Refs 29 and 30: Epub ahead of print; complete at proof stage.

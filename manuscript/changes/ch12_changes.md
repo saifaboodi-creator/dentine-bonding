@@ -63,3 +63,22 @@ No bibliographic errors found in the PubMed-indexed items.
 - Author-decision findings listed in `reviews/ch12_review.md`.
 - Round 2 (same day): 0 fixes. "Composite does not bond to MTA" (line 65 and table) upgraded to critical — contradicted by refs 7 and 8; proposed wording recorded in `reviews/ch12_review.md` for the author. New minor item: "The resulting 2026 … guideline" wording (#15).
 - Round 3 (same day): 0 fixes. New Author-decision items: the glass-ionomer overlay as "the dependable approach" vs ref 7's conclusion favoring direct composite (PMID 38273289); clinical box "same-visit base" vs text "delay of days". Loop ended at the 3-round limit.
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 12 | Muñoz-Sandoval 2026 (RCT, 30–36 months, 144 lesions) | 42983131 | Evidence, after the S3-guideline sentence |
+
+(d) Text changes: Three sentences inserted. Renumbered: old refs 12–15 are now 13–16. The same trial is already cited in Ch 3 (ref 18).
+
+(e) For the author:
+- Ref 12: no article number in PubMed.

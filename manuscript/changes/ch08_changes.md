@@ -176,3 +176,26 @@ None to existing references. Renumbering map (old → new): 1–4 → 1–4; 5 �
 | N-A | Minor | After Collagen cross-linking, paragraph 2 (umbrella review on chitosan; primary studies not PubMed-checked, PMID not confirmed) |
 
 - Orchestrator fix (same day): "glutaraldehyde–HEMA desensitizer" → "glutaraldehyde-based desensitizer" (HEMA content is not stated in the abstracts, PMIDs 37524197, 36088323).
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 21 | Albuquerque 2026 (RCT, 24 months, 160 restorations) | 43033303 | Collagen cross-linking; clinical box |
+| 22 | Falconí-Páez 2026 (RCT, 12 months, 86 restorations) | 42952254 | Collagen cross-linking; clinical box |
+| 30 | Monteles 2026 (in vitro) | 43033277 | Water management |
+| 31 | Isaac 2026 (SR of 17 in-vitro studies) | 42901908 | Water management |
+
+(d) Text changes: Four insertions (cross-linking paragraph 2, DMSO paragraph, clinical-box bullet on cross-linkers). Renumbered: old refs 21–27 are now 23–29; old refs 28–42 are now 32–46. Earlier log sections, reviews and action items use the old numbers.
+
+(e) For the author:
+- The statement that 3-second etching and alternative etchants outperform 15-second phosphoric acid (master, ref 70) rests on immediate bond strength only; it was not repeated here.
+- Ref 22: Epub ahead of print. Refs 21, 30, 31: no article number in PubMed.

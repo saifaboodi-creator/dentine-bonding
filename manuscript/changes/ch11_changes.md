@@ -61,3 +61,22 @@ No bibliographic errors found.
 - Author-decision findings listed in `reviews/ch11_review.md`.
 - Round 2 (same day): 0 fixes. New Author-decision items: "the modest bonding penalty" (line 82) understates ref 6 ("considerably lower"); the 10-MDP clause on line 37 is uncited (its support is ref 9). New evidence for the author: Vidal 2014 (PMID 24356440, ex vivo) supports "more abundant" MMPs/cathepsins in caries-affected dentin but not "more readily activated".
 - Round 3 (same day): 0 fixes; 1 new minor Author-decision item ("often occluded" in text vs "some occluded" in table, uncited). Loop ended at the 3-round limit with 6 major Author-decision items open (see `reviews/ch11_review.md`).
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 13 | Monteles 2026 (in vitro) | 43033277 | Evidence: "Caries-affected dentin — stabilize the collagen" |
+
+(d) Text changes: One sentence inserted. Renumbered: old refs 13–15 are now 14–16.
+
+(e) For the author:
+- Ref 13: no article number in PubMed.

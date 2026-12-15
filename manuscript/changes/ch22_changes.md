@@ -113,3 +113,23 @@ Approved set: every critical or major row in `reviews/ch22_review.md` (round 1 #
 - "more sclerotic" apical tubules (R1 #6): dropped; not in ref 8 (Ferrari 2000).
 - "Self-adhesive cements trade bond strength for lower technique sensitivity" and "widely used for posts" (R1 #8, R3-1): dropped; no source.
 - Not applied: none. Minor findings (all rounds) not approved and left unchanged, except Q4 (minor R3-11), which had to change once the post-length advice was removed.
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 11 | Hassan 2026 (in vitro, 48 premolars) | 43173401 | Evidence: sealer and timing |
+| 12 | Holiel 2026 (SR of 24 in-vitro studies) | 42958635 | Evidence: dentin pretreatment |
+
+(d) Text changes: Two sentences inserted. Renumbered: old refs 11–13 are now 13–15.
+
+(e) For the author:
+- Ref 11: no article number in PubMed. Ref 12: Epub ahead of print.

@@ -61,3 +61,22 @@ No bibliographic errors found. Renumbering follows first appearance after the ne
 - Round 2 (same day): Techniques, "Protect the enamel margin": "(beveling has no proven advantage over a butt joint in posterior teeth [7])" → "(… posterior teeth, according to a narrative review [7])" (study type added; PMID 39476015).
 - Round 2 new Author-decision items: #9 (moisture/"most clinical failures" claims vs ref 11), #12 (objective 5 / review question 5 not covered), #15 ("never rinse" inaccurate for universal adhesives in etch-and-rinse mode). UNVERIFIED items unchanged.
 - Round 3 (same day): no new findings; 0 fixes. Loop ended at the 3-round limit with 7 major Author-decision items open (see `reviews/ch10_review.md`).
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 16 | Shaalan 2026 (RCT, 74 participants) | 42977742 | New paragraph: "Reading the adhesive layer on a radiograph" |
+
+(d) Text changes: One paragraph inserted; refs 1–15 keep their numbers.
+
+(e) For the author:
+- Ref 16: no article number in PubMed.

@@ -113,3 +113,23 @@ None. Refs 1–10 unchanged; no renumbering needed (the new reference first appe
 - **UNVERIFIED:** "then re-etch; etched enamel tolerates this well" (l.49) — not in the ref 1 abstract and no source found in the book; kept as clinical judgment, uncited. Please confirm or supply a source.
 - **Not applied — R3-1, figure p072_51.png:** the image text ("proteins are not removed by rinsing", "Rinsing alone does not restore the surface", "Re-etch, and often re-prepare") cannot be edited and now disagrees with the revised text ("sometimes re-prepare"; two SRs differ on rinsing). Figure line kept in place; the figure needs redrawing to match the revised text.
 - Still open from earlier logs (minor, not approved): affinity / "cannot push aside" mechanism cited to [1]; handpiece-oil row unsourced; ref 3 article number and ref 10 Epub status at proof stage.
+
+---
+
+## Evidence carried over from the adhesion chapter master, 2026-12-15
+
+Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in PubMed (record and abstract) on 2026-12-15.
+
+(a) Formatting: none.
+(b) Reference corrections: none.
+(c) New references:
+
+| # | Study | PMID | Where |
+|---|---|---|---|
+| 12 | Maia 2026 (in vitro, n = 6 per group) | 43076293 | New paragraph: "Does the stage of saliva contamination decide the salvage?" |
+
+(d) Text changes: One paragraph inserted in Evidence & controversies; no existing sentence changed. Refs 1–11 keep their numbers.
+
+(e) For the author:
+- **Conflict for the author:** ref 12 recovered bond strength after contamination of the cured adhesive; "When contamination happens" says a cured, contaminated adhesive cannot be cleaned back to a bondable state. The advice and figure p072_51.png were left unchanged and the disagreement is stated in the text.
+- Ref 12: Epub ahead of print.
