@@ -9,6 +9,7 @@ Read this first in every session. It is short on purpose; details live in the fi
 - `manuscript/chNN.md` — chapters (01–27); `manuscript/00_front_matter.md`; figures in `manuscript/figures/`.
 - `manuscript/changes/chNN_changes.md` — dated change log per chapter (append; never overwrite earlier sections).
 - `output/AUTHOR_ACTION_ITEMS.md` — open decisions for the author.
+- `sources/adhesion_chapter_master.md` — the author's separate master of the Summitt-based chapter "Adhesion to Enamel and Dentin" (its own "Chapter 9" and reference numbers; not this book's Ch 9). Source material, not part of the build.
 - `output/Bonding_in_Dentistry_updated_<YYYY-MM>.docx` / `.md` — built manuscript; change-log docx beside it.
 
 ## Files to read before working
