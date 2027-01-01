@@ -64,3 +64,18 @@ Post-fix check: citations 1–11 in order and matching the list; figure line int
 
 ### End of Round 1
 Five major findings remain, all Author decisions. Stop condition not met → Round 2.
+
+## Round 2 (2027-01-01)
+
+**Summary.** Three fresh, independent checkers who did not see Round 1. All 11 references confirmed again. Raw findings 45 (D 18, E 18, F 9): 0 critical. All three again rate #2 and #4 major; two rate #1 and #3 major. Everything else repeats Round 1 except one new item. The filter step was done directly by the orchestrator, as only one new item and one severity question arose, and both were checked against the chapter text.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R2-1 | How resin cements cure, line 44: "which makes them the only option where no light can penetrate — a metal crown, a cast post deep in a root canal"; also takeaway line 94 "self-cure where no light penetrates" (D-14, E-15, F-08) | Contradicts line 62 ("needs a self- or dual-cure capability"), Chapter 19 and Chapter 22, which also allow a dual-cure cement with a validated self-cure. | ch19.md line 66: "lute with a self- or dual-cure cement and a validated self-cure"; ch22.md line 38: "a dual- or self-cured resin cement is used". | Line 44: "which makes them suited to sites where no light can penetrate — a metal crown, a cast post deep in a root canal — where the alternative is a dual-cure cement with a validated self-cure." Line 94: "a self-cure, or a dual-cure with a validated self-cure, where no light penetrates". | minor | AUTHOR | |
+
+Severity notes: D and E rate #5 ("unproven") minor, as does F; it stays major because the paragraph also omits the contrary meta-analysis that Chapter 1 cites. E rates #21 (MDP for "metal") major; see Round 3.
+
+**Confirmed: 0 critical, 5 major (repeats), 1 new minor. Fixes: 0.**
+
+### End of Round 2
+Five major findings remain, all Author decisions. Stop condition not met → Round 3.
