@@ -109,3 +109,11 @@ Renumbering: old [8] (Bansal) → [9]; in-text "[1,8]" → "[1,9]".
 - UNVERIFIED, text unchanged: wording credited to Ferracane [3] and Manso [13] beyond their abstracts (#25); uncited statements on solubility and cytotoxicity of under-cured cement, amine color shift and film thickness (#26).
 - Figure p120_407.png still ranks etch-and-rinse ("Highest bond") above self-etch ("High bond") without a source; redraw with "High bond" for both (#24).
 - Check in the full text of Alvarenga [14] which cements were compared (#6).
+
+## 2027-01-01 — Figure p120_407.png redrawn
+
+Redrawn with `scripts/draw_figures.js` to match the current text. Figure line and references unchanged.
+
+- Both conventional rows now read "High bond" (was "Highest" and "High"); self-adhesive reads "Lower bond in vitro". Title "More conditioning steps buy more bond…" → "A separate adhesive buys more bond, and more to get wrong", because the two conventional rows are no longer ranked.
+
+(e) UNVERIFIED and items left open: None.

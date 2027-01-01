@@ -117,3 +117,11 @@ Renumbering map (old → new): 1→1, 2→2, 4→3, (new Ntovas)→4, (new Ivano
 - Ivanovski 2018 (ref 5) is a narrative review; "may make implants more susceptible" is its wording.
 - Minor findings (not approved) left unchanged, e.g. line 44 usage claim citing ref 2 (R2-9), "Chapters 16 to 18" (R1 #15), "aesthetic", "careful removal".
 - Correction (same day, orchestrator check): the Wilson study was described as "uncontrolled"; its abstract reports 20 control implants without inflammation (PMID 19722787). Now: "a single-practice series, with 20 non-inflamed implants as controls and a 30-day follow-up".
+
+## 2027-01-01 — Figure p171_94.png redrawn
+
+Redrawn with `scripts/draw_figures.js` to match the current text. Figure line and references unchanged.
+
+- Glass-ceramic with good retention: "Bond" → "Usually bond"; retention form defined under the column heads; materials named as in the text; subtitle calls it a working rule. Caption: "a safe candidate for conventional cementation; every other quadrant calls for an adhesive bond" → "a reasonable option only in the strong-material, well-retained case; in the other quadrants the balance tips toward an adhesive bond".
+
+(e) UNVERIFIED and items left open: None.

@@ -22,7 +22,7 @@ Approved rows are marked `Y — Done <date>` in the Approve column.
 ## Open items worth knowing
 - `output/AUTHOR_ACTION_ITEMS.md` holds every open decision. Its reference numbers for Ch 1–8 are **out of date**: the QAI renumbering happened after they were written.
 - Ch 8 chlorhexidine wording was aligned with Ch 26 on 2027-01-01. The Ch 11 clinical box was aligned the same day.
-- Ch 9, 15, 17, 21 and 24 each have a figure that needs redrawing. The captions were corrected; the images were not.
+- The figures in Ch 9, 15, 17, 21 and 24 were redrawn on 2027-01-01 with `node scripts/draw_figures.js` (edit the text there and rerun). The other figures have no source file.
 - The "aged bond strength correlated better with 5-year retention" wording (Ch 1, 7, 8, 27; PMID 20006379) rests on a full-text copy from a third-party site. Check it against the publisher's PDF.
 - Ch 6 (selective etching): the author's Google Doc version is older than the master. The master is current.
 - Proof-stage items (article numbers, epub-only refs) are listed per chapter in AUTHOR_ACTION_ITEMS.

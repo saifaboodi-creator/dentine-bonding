@@ -120,3 +120,11 @@ R1 #1, #4 (threshold), #8 and #11 were already corrected by SAFE edits in the re
 - 14. da Silva PL, et al. J Esthet Restor Dent. 2024;36(10):1452–1458. doi:10.1111/jerd.13283 — PMID 39016071 (in vitro; one silane-containing universal adhesive on HF-etched lithium disilicate). Old refs 14–15 renumbered 15–16.
 (d) Text changes: Evidence section, after the meta-analysis [8]: separate-silane advantage is product-dependent — adhesive alone 43.3 vs 31.3 MPa (24 h) and 33.6 vs 30.3 MPa (6 months), degradation in both [14]. Key takeaway on silane: adds that the advantage is product-dependent. Product name not used (chemistry-not-brands rule).
 (e) For the author: source of the candidates was the author's Quintessence AI comparison (23 Nov 2026); every figure above is from the PubMed abstract. Citations renumbered in order; figure line intact.
+
+## 2027-01-01 — Figure p138_414.png redrawn
+
+Redrawn with `scripts/draw_figures.js` to match the current text. Figure line and references unchanged.
+
+- Uncited etch times removed (feldspathic ~60–90 s, leucite ~60 s, LS/ZLS ~20 s). Now: leucite-reinforced CAD 5% HF 20 s; lithium disilicate CAD 5% HF 20 s, pressed 10% HF 60 s; feldspathic and LS/ZLS manufacturer's time. "Less glass means a shorter etch" and the LS/ZLS "highest" strength claim removed.
+
+(e) UNVERIFIED and items left open: UNVERIFIED, removed from the image: the old feldspathic, leucite and LS/ZLS times, and LS/ZLS as the strongest.

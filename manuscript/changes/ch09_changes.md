@@ -133,3 +133,11 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 (e) For the author:
 - **Conflict for the author:** ref 12 recovered bond strength after contamination of the cured adhesive; "When contamination happens" says a cured, contaminated adhesive cannot be cleaned back to a bondable state. The advice and figure p072_51.png were left unchanged and the disagreement is stated in the text.
 - Ref 12: Epub ahead of print.
+
+## 2027-01-01 — Figure p072_51.png redrawn
+
+Redrawn with `scripts/draw_figures.js` to match the current text. Figure line and references unchanged.
+
+- Blood row: "proteins are not removed by rinsing" → "proteins hinder adhesive penetration"; "Re-etch, and often re-prepare" → "Re-etch and reapply adhesive; sometimes re-prepare"; "Rinsing alone does not restore the surface" → "Rinsing may help, but full recovery is not reliable". Cured-adhesive row: "cannot be cleaned back to bondable" → "contaminated after curing"; the advice (refresh the layer) is unchanged.
+
+(e) UNVERIFIED and items left open: The open question on saliva contamination of cured adhesive (ref 12) stays with the author.

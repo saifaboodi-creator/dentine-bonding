@@ -3009,7 +3009,7 @@ The diagram sets this out as the two-by-two it naturally forms. The practical re
 
 *Bond or cement? · retention form × material*
 
-Only the strong-material, well-retained case is a safe candidate for conventional cementation; every other quadrant calls for an adhesive bond.
+Conventional cementation is a reasonable option only in the strong-material, well-retained case; in the other quadrants the balance tips toward an adhesive bond.
 
 ## Choosing the cement
 
@@ -3491,7 +3491,7 @@ When a primary tooth is carious, the material chosen is governed less by maximum
 
 *Material choice in the primary dentition · driven by dry field and caries extent*
 
-The achievable dry field decides the first branch; where it is reliable, the extent of caries decides between a direct composite and full coverage. A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field.
+The achievable dry field decides the first branch; the extent of caries then decides between a direct restoration and full coverage. A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field.
 
 ## Molar-incisor hypomineralization and defective enamel
 

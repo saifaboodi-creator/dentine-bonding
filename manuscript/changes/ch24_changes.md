@@ -72,3 +72,11 @@ Renumbering map (old → new): 1–6 unchanged; 7→8, 8→10, 9→11, 10→12, 
 | Figure caption: "…between a direct composite and full coverage." | adds "A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field." | R2-7 | Flowchart offered crowns only on the dry-field branch; figure itself unchanged |
 | ART paragraph: "…has not survived scrutiny." | "…is only partly borne out." | R1 #2 | Ref 9: conventional restorations significantly more successful than ART at 6 and 12 months (OR 2.67, 2.10) |
 (e) Not applied / for the author: figure p201_51.png still shows crowns only on the dry-field branch — redraw if wanted. Minor findings remain open. Citations 1..14 unchanged; figure line intact.
+
+## 2027-01-01 — Figure p201_51.png redrawn
+
+Redrawn with `scripts/draw_figures.js` to match the current text. Figure line and references unchanged.
+
+- Preformed metal crown can now be reached from both branches (Hall needs no isolation). Title says "restoration", not "bonded material". Caption: "where it is reliable, the extent of caries decides between a direct composite and full coverage" → "the extent of caries then decides between a direct restoration and full coverage".
+
+(e) UNVERIFIED and items left open: UNVERIFIED: "after pulp therapy" as a reason for a crown was in the old figure and is kept, but the chapter text does not discuss or cite it.
