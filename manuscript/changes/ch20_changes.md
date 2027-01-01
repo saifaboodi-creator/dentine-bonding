@@ -109,3 +109,13 @@ Approved set: all major rows in `reviews/ch20_review.md` (R1 #1–#5, R2-1, R2-2
 - No positive reactivation protocol for IDS surfaces was written, because the cited evidence (ref 6, in vitro) only shows that alumina air-abrasion lowered the bond versus no cleaning. Author decision still open.
 - "the match can shift slightly as the real cement cures" (try-in) kept; uncited (minor R1 #12, not approved).
 - All approved major findings were applied; none left unapplied. The rewrite of line 50 also replaced "amine-compatibility caveat" (minor R3-13) as a side effect of R3-1.
+
+## Review 2027-01-01 (color stability aligned with Ch 15; author-approved)
+(a)–(c) None; no reference added (the sources are Ch 15 refs 7 and 19, PMIDs 37653684 and 41003761).
+(d) Text changes:
+| Old | New |
+|---|---|
+| "taking the long working time to seat precisely and clean up thoroughly, and the color stability that matters most in the aesthetic zone." | "taking the long working time to seat precisely and clean up thoroughly, and possibly better color stability in the aesthetic zone: pooled in vitro data favor light-cured cements, but a small 9-year trial under thin veneers found no significant difference (Chapter 15)." |
+| "Thin translucent veneer → light-cured cement (working time, color stability)." | "Thin translucent veneer → light-cured cement (working time, possibly better color stability)." |
+| "light-cure thin translucent veneers (working time, color stability)" | "light-cure thin translucent veneers (working time, possibly better color stability)" |
+(e) None.

@@ -126,7 +126,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 
 ## Chapter 15 — review loop 2027-01-01 (details in `reviews/ch15_review.md`)
 - **Applied 2027-01-01 (author-approved major and minor):** all Author-decision findings done; 8 references added and the list renumbered 1–19; Ch 1 recall wording aligned.
-- Open: figure p120_407.png needs redrawing ("High bond" for both conventional rows, no uncited ranking); Ch 20 (cure-mode paragraph and clinical box) still gives light-cured cement a color-stability advantage without Ch 15's hedge.
+- Open: figure p120_407.png needs redrawing ("High bond" for both conventional rows, no uncited ranking).
 - UNVERIFIED (full text needed): wording credited to refs 3 and 13 (Ferracane, Manso); which cements Alvarenga (ref 14) compared; uncited statements on solubility, cytotoxicity, amine color shift and film thickness.
 
 ## Chapter 16 — review loop 2026-11-22 (details and Approve column in `reviews/ch16_review.md`)
@@ -156,7 +156,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 
 ## Chapter 20 — review loop 2026-11-23 (details and Approve column in `reviews/ch20_review.md`)
 - **Applied 2026-11-23 (author-approved major):** all ten major items done; new ref 13 Pfister 2026 (PMID 41402152, 12-year RCT); references renumbered 1–13; text now states that no reactivation protocol is established and reports ref 6 (uncleaned IDS surface bonded better than air abrasion, in vitro). Still open: onlay-strength sentence softened but uncited (UNVERIFIED).
-- Minor: "strongly supported at the bench"; ref 10 "reliable long-term"/"confirming"; Albanesi survival generalized; cross-references "Chapters 17 and 18" vs "Ch 16–18"; light-cured cement color stability without Ch 15's hedge; "aesthetic"; "randomized trials" plural (one RCT); RCT protocol differs from the recommended one; enamel-preservation claim could cite ref 1; ref 6 "varied materials"; ref 3 50 µm and PRISMA-ScR; ref 12 91% applies to glass-ceramic and feldspathic only; "formalized by Magne"; repeated "less clear-cut"; objective 3 "shade and fit"; open-questions sentence; "IDS raises the ultimate bond strength" uncited; "rubber dam is the standard of care" vs Ch 14/15; "amine-compatibility caveat" vs Ch 15 term.
+- Minor: "strongly supported at the bench"; ref 10 "reliable long-term"/"confirming"; Albanesi survival generalized; cross-references "Chapters 17 and 18" vs "Ch 16–18"; "aesthetic"; "randomized trials" plural (one RCT); RCT protocol differs from the recommended one; enamel-preservation claim could cite ref 1; ref 6 "varied materials"; ref 3 50 µm and PRISMA-ScR; ref 12 91% applies to glass-ceramic and feldspathic only; "formalized by Magne"; repeated "less clear-cut"; objective 3 "shade and fit"; open-questions sentence; "IDS raises the ultimate bond strength" uncited; "rubber dam is the standard of care" vs Ch 14/15; "amine-compatibility caveat" vs Ch 15 term.
 - UNVERIFIED: onlay strength recovery; "rubber dam is the standard of care"; onlay vs crown; cure-related shade shift; amine caveat; glycerin step; "sets without competing shrinkage stress".
 - Loop ended after 3 rounds (limit); 6 safe fixes applied (incl. ref 3 author initials).
 

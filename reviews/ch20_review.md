@@ -19,7 +19,7 @@
 | 11 | Ref 4 (Albanesi) | Veneer-survival sentence overgeneralizes (C) | — | Name the restoration type | minor | AUTHOR | |
 | 12 | Box/text | Uncited: "rubber dam is the standard of care", onlay vs crown, cure-related shade shift, amine caveat, glycerin step (A, B, C) | — | Cite or soften | minor | UNVERIFIED | |
 | 13 | Lines 24, 64 | Cross-references differ: "(Chapters 17 and 18)" vs "(Ch 16–18)" (A, C) | — | Align | minor | AUTHOR | |
-| 14 | Text | Light-cured cement color stability stated without Ch 15's hedge; "tooth side" for re-abrasion to avoid confusion with Ch 16 (B) | ch15.md, ch16.md | Align | minor | AUTHOR | |
+| 14 | Text | Light-cured cement color stability stated without Ch 15's hedge; "tooth side" for re-abrasion to avoid confusion with Ch 16 (B) | ch15.md, ch16.md | Align | minor | AUTHOR | Color stability: Y — Done 2027-01-01; "tooth side" wording open |
 | 15 | Text | "aesthetic" vs US "esthetic" (book-wide mixed) (A, C) | — | Book-wide decision | minor | AUTHOR | |
 
 ### Fixes applied (round 1)
