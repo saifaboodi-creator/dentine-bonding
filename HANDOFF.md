@@ -11,7 +11,7 @@ Read `CLAUDE.md` first. This note records where the work stands so the next sess
 Approved rows are marked `Y — Done <date>` in the Approve column.
 - **Ch 1–9, 16–27:** review loop done; the major findings the author approved are applied. Ch 25 had only consistency items applied.
 - **Ch 10–14:** review loop done, but **no findings have been applied yet**. Open major rows: Ch 11 (12), Ch 12 (20), Ch 13 (9), Ch 14 (5). Ch 10 shows none. Next step: `/apply-review NN`. The author has no Y marks, so ask which to apply; every time so far they chose "Critical + major".
-- **Ch 15:** **never reviewed** (there is no `reviews/ch15_review.md`). Next step: `/review-loop 15`.
+- **Ch 15:** review loop done 2027-01-01; no findings applied yet beyond 3 safe fixes. Open major rows: 6. Next step: `/apply-review 15`. These 3 small text fixes are not in the 2026-12 build.
 - A few rows still count as open majors in Ch 1, 17, 23, 25 and 27. They were deliberately left for the author, or were fixed as SAFE edits without a Done mark. Check each before acting.
 
 ## Quintessence AI (QAI) work

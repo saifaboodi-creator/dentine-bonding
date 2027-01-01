@@ -53,3 +53,4 @@ Renumbering: old [8] (Bansal) → [9]; in-text "[1,8]" → "[1,9]".
 (e) For the author:
 - UNVERIFIED: wording credited to refs 2 and 6 beyond their abstracts ("lower and shallower bond", "applies chiefly to retentive preparations"; "improving", "marketing claims"); uncited statements on solubility and cytotoxicity of under-cured cement, amine color shift and film thickness (lines 24, 44, 48).
 - Author-decision findings are listed in `reviews/ch15_review.md`.
+- Rounds 2 and 3 (same day): 0 fixes. Loop ended at the 3-round limit with 0 critical and 6 major Author-decision items open.

@@ -79,3 +79,28 @@ Severity notes: D and E rate #5 ("unproven") minor, as does F; it stays major be
 
 ### End of Round 2
 Five major findings remain, all Author decisions. Stop condition not met → Round 3.
+
+## Round 3 (2027-01-01)
+
+**Summary.** Three fresh, independent checkers who did not see Rounds 1–2. All 11 references confirmed again (details correct, no retraction or erratum notices). Raw findings 50 (G 19, H 14, I 17): 0 critical. All three again rate #2 and #4 major. The orchestrator did the filter step directly: one severity was raised, one new minor item was confirmed, and extra evidence was checked for two earlier items.
+
+| # | Location | Problem | Evidence | Suggested fix | Severity | Class | Approve (Y/N) |
+|---|---|---|---|---|---|---|---|
+| R3-1 | Lines 64 and 72 (upgrades R1 #21): "air-abrasion plus an MDP primer for zirconia and metal" | Raised from minor to **major**. E (Round 2) and I (Round 3) rate it major: the clinical box gives one primer for all metals, and a reader following it on a gold crown would use the chemistry that Chapters 16 and 19 advise against for noble alloys. | ch19.md line 30: "On a noble alloy, MDP has much less to bond to, and a phosphate-only protocol gives a weaker, less reliable bond"; ch16.md lines 36 and 66. | As in R1 #21. Approve here or there; it is one change. | major | AUTHOR | |
+| R3-2 | Clinical box, line 70: "then clean and dry both surfaces" (adds to R1 #22) (G-18) | No warning against overdrying the dentin, which the chapter's own source raises for self-adhesive cement. | PMID 37800873 full text: early debonding "may possibly be attributed to overdrying of the dentin during try-in and cementation under rubber-dam" (the authors' hypothesis, not a result). | Add to the R1 #22 wording: "Dry the restoration, but do not desiccate the dentin." | minor | AUTHOR | |
+
+Extra evidence for earlier items:
+- **#7 (set pH), stays minor:** a further in vitro study of seven self-adhesive products in self-cure mode gave 24-h pH values from 5.89 down to 3.90 or lower (PMID 22464870). With PMID 27664153, most measured products stayed acidic; only PMID 42146125 (two products, light-cured) reached 7.0–7.5. G rates it major. The ref 2 full text was not available, so it may support the original wording.
+- **#1 (self-cure), stays major:** in a 2022 in vitro study, self-cure conversion at 24 h ranged from 62.7 to 81.7% across five self-adhesive and three conventional cements, and five of the eight converted less without light (PMID 34924201). The gap is therefore smaller at 24 h than the 30-minute values in #1 suggest, but it still depends on the product.
+- **#11 (two-step etch-and-rinse adhesives), stays minor:** I rates it major, and itself notes that the general rule in line 58 partly covers it.
+- **Meta-analysis in #5:** Alghauli 2023 abstract re-read and confirmed; its authors describe the observation time as "relatively short".
+
+**Confirmed: 0 critical, 6 major (5 repeats, 1 upgraded), 1 new minor. Fixes: 0.**
+
+## Loop result
+- **Rounds run:** 3 (maximum). **Stopped because** the round limit was reached; the stop condition was not met.
+- **Open:** 0 critical, **6 major** (#1, #2, #3, #4, #5, R3-1), 20 minor Author decisions (#6–8, #10–12, #14–20, #22–24, R2-1, R3-2 and the two UNVERIFIED items #25–26).
+- **Why:** every remaining major needs the author's wording, a new reference or a change of advice.
+- **Fixes made over the loop:** 3 edits, all in Round 1: one time interval ("a decade" → "six years") and "in vitro" added twice. Reference-detail fixes: 0. Epub completions: 0.
+- **Limit:** refs 2–8 and 11 were checked from abstracts only.
+- **Next step:** mark **Approve (Y/N)**, then `/apply-review 15`.
