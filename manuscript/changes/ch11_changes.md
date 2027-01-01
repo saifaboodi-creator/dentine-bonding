@@ -80,3 +80,34 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 
 (e) For the author:
 - Ref 13: no article number in PubMed.
+
+## Review 2027-01-01 (author-approved: findings in reviews/ch11_review.md)
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 7→9, 8→10, 9→11, 10→13, 11→7, 12→14, 13→8, 14→15, 15→16, 16→17. Unlisted numbers are unchanged. Citation numbers in the table below are the old ones.
+(c) New references (record and abstract checked in PubMed on this date):
+
+| New # | Reference | PMID | Supports |
+|---|---|---|---|
+| 12 | Hamdi K, Zaeneldin A, Samaha AH, Hamama HH. Surface pretreatments for enhancing bond strength of resin composite to sclerotic dentin in non-carious cervical lesions: a systematic review. J Dent. 2025;163:106123. doi:10.1016/j.jdent.2025.106123 | 40987393 | SR of 8 in-vitro studies, high risk of bias: a prolonged phosphoric-acid etch, alone or with roughening, may raise bond strength to sclerotic dentin |
+
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| why mechanical surface treatment is the reliable remedy. | why mechanical surface treatment is the best-supported remedy (in vitro). | 11-6 | Evidence is laboratory only |
+| distinguishing it from the soft, denatured, infected dentin that is excavated away. | distinguishing it from the soft, denatured, infected dentin that is normally excavated, except near the pulp in deep lesions, where some is deliberately left. | 11-1 | PMID 27099358 |
+| A **mild self-etch or universal adhesive** is logical, conserving what mineral remains, and a **conservative or short etch** is preferable where an etch-and-rinse approach is used. | The preference for a **mild self-etch or universal adhesive** is therefore reasoning from mechanism — it conserves what mineral remains — not a proven advantage: one 2026 in-vitro study obtained higher bond strength to artificial CAD in etch-and-rinse than in self-etch mode [11], and another found no difference between modes [13]. Where an etch-and-rinse approach is used, keep the etch **short**. | 11-2 | PMIDs 39633107, 42668588 |
+| The remedy is mechanical, not chemical: **disrupt the acid-resistant surface** before bonding. Roughening with a bur, or better **air abrasion with aluminum oxide**, breaks up the glassy layer | The best-supported remedy, in vitro, is to **disrupt the acid-resistant surface** before bonding. Roughening with a bur or **air abrasion with aluminum oxide** breaks up the glassy layer; air abrasion is the better-studied option [8,9]. Either works by opening the surface | 11-6 | The adhesive also mattered in ref 9 (11-6); no study compares bur with air abrasion (11-4) |
+| Simply etching longer or harder is a far less reliable substitute, because the obstacle is a physical surface layer, not merely low reactivity. | Simply etching longer is a less certain route, because the hypermineralized surface resists phosphoric acid as well as self-etching primers [7]. It is not ruled out: a 2025 systematic review of eight in-vitro studies concluded that a prolonged phosphoric-acid etch, alone or combined with mechanical roughening, may raise bond strength to sclerotic dentin, although the quality of the evidence is low [new 12]. | 11-5 | PMIDs 15001284, 40987393; now agrees with Ch 2 |
+| Mild/short etch; 10-MDP; collagen stabilization | Mild self-etch or universal adhesive, or a short etch; collagen stabilization | 11-3 | No evidence specific to 10-MDP on CAD |
+| - Excavate to firm (not necessarily hard) dentin; stop before exposing the pulp. | - Excavate to firm dentin in shallow or moderately deep lesions; in deep lesions, use selective removal to soft dentin (or stepwise removal) near the pulp [1,2]. Stop before exposing the pulp. | 11-1 | PMIDs 27099358, 42017497 |
+| - Do not over-etch — prefer a mild self-etch/universal adhesive, or a short etch in etch-and-rinse. | - Do not over-etch: a mild self-etch or universal adhesive, or a short etch in etch-and-rinse, are both reasonable; laboratory data do not show either mode to be clearly better. | 11-2 | As in the text |
+| - Roughen or, preferably, air-abrade the sclerotic surface to disrupt the glassy layer. | - Roughen or air-abrade the sclerotic surface to disrupt the glassy layer. Keep air abrasion for dentin that is genuinely sclerotic: in vitro it lowered the bond on non-sclerotic dentin [8]. | 11-4, 11-6 | PMID 42670772 |
+| **Sclerotic dentin — disrupt the surface, don't out-etch it.** | **Sclerotic dentin — disrupt the surface first.** | 11-5 | A prolonged etch may help (Hamdi 2025) |
+| and disrupting it, rather than conditioning harder, is the fix — although | and disrupting it is the better-supported fix, with the choice of adhesive also influencing the bond [9] — although | 11-6 | PMID 42645444: both adhesive and surface treatment were significant |
+| Caries-affected dentin is managed gently and biologically: mild/short etch, 10-MDP, and collagen stabilization; do not out-etch it. | Caries-affected dentin is managed gently: a mild self-etch or universal adhesive, or a short etch, with collagen stabilization as an adjunct. The preference for self-etch is reasoning from mechanism, not a proven advantage. | 11-2, 11-3 | As in the text |
+| Sclerotic dentin is managed mechanically: disrupt the glassy surface by air abrasion or bur, then bond with a 10-MDP adhesive; out-etching does not substitute. | Sclerotic dentin: the best-supported remedy (in vitro) is to disrupt the glassy surface by air abrasion or bur, then bond with a 10-MDP adhesive; a prolonged etch may also help, on low-quality evidence. | 11-5, 11-6 | As in the text |
+| Distinguish caries-affected dentin from the infected dentin that is excavated, and explain why the former is left in place. | Distinguish caries-affected dentin from infected dentin, explain why the former is left in place, and say when some soft dentin is deliberately left as well. | 11-1 | As in the text |
+
+(e) For the author: The box still offers chlorhexidine as one possible collagen-stabilization adjunct, with the clinical caveat; Ch 8 and Ch 26 now advise against its routine use. Align if wanted. Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
