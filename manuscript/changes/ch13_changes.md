@@ -55,3 +55,30 @@ No renumbering of existing citations was needed (new references appear after [9]
 - Author-decision findings listed in `reviews/ch13_review.md` (incl. the Class V C-factor "roughly 1 to 2", which contradicts the chapter's own definition).
 - Round 2 (same day): 0 fixes. New minor Author-decision items: uncited "Class I … so prone to shrinkage-related failure"; clinical box "peak stress" vs ref 6, which measured stress at 5 min–24 h; ref 7 three-letter initials (valid Vancouver, differ from PubMed's initials field); "post-operative" vs "postoperative" (book-wide, no settled form).
 - Round 3 (same day): 0 fixes. New Author-decision items: Class V C-factor — additional in-vitro source confirms C = 5 for a box Class V (PMID 21187613); paragraph break before "Curing protocol". Loop ended at the 3-round limit.
+
+## Review 2027-01-01 (author-approved: findings in reviews/ch13_review.md)
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 4→6, 5→7, 6→8, 7→9, 8→10, 9→11, 10→12, 11→13, 12→14. Unlisted numbers are unchanged. Citation numbers in the table below are the old ones.
+(c) New references (record and abstract checked in PubMed on this date):
+
+| New # | Reference | PMID | Supports |
+|---|---|---|---|
+| 4 | Bhushan S, Logani A, Shah N. Effect of prepolymerized composite megafiller on the marginal adaptation of composite restorations in cavities with different C-factors: an SEM study. Indian J Dent Res. 2010;21(4):500–505. doi:10.4103/0970-9290.74218 | 21187613 | In vitro (SEM): Class V C-factor 5, Class II box 2 |
+| 5 | Alomari QD, Barrieshi-Nusair K, Ali M. Effect of C-factor and LED curing mode on microleakage of Class V resin composite restorations. Eur J Dent. 2011;5(4):400–408. | 21912498 | In vitro: V-shaped Class V C-factor ≈1.5, box-shaped ≈4 |
+
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| matters most of all [1,2]. | matters as well [1,2]. | 13-3 | Ref 2 says the factors cannot be ranked (PMID 16085301) |
+| has a C-factor of about 5, the highest in routine restorative work, and the reason | has a C-factor of about 5, among the highest in routine restorative work, and the reason | 13-1 | A box-shaped Class V is similar |
+| A Class II box is somewhat lower; Class III and Class V cavities, with fewer bonded walls relative to their openings, sit lower still at roughly 1 to 2; | A Class II box is lower, about 2 in one in-vitro study [new 4]. A Class V depends on its shape: about 1.5 when it is V-shaped, but about 4 to 5 when it is cut as a box [new 5,new 4]. Class III cavities, with fewer bonded walls relative to their openings, sit at roughly 1 to 2; | 13-1 | PMIDs 21912498, 21187613 (in vitro) |
+| drives post-operative sensitivity — the sharp, brief pain to cold or to biting that so often follows a deep posterior composite, and which is frequently a mechanical consequence of shrinkage stress rather than a sign of pulpal inflammation. | may contribute to post-operative sensitivity — the sharp, brief pain to cold or to biting that can follow a deep posterior composite — once a high occlusal contact has been excluded (Chapter 14). | 13-5 | Original frequency claim had no source |
+| genuinely lowered volumetric shrinkage but bonded poorly through its own dedicated adhesive and has been largely withdrawn — and in a meta-analysis of 11 randomized clinical trials its restorations performed no better than conventional methacrylate composites [7]; more durable have been high-molecular-weight and modified dimethacrylates — urethane- and TCD-based monomers — that shrink less | lowered volumetric shrinkage, but in a meta-analysis of 11 randomized clinical trials its restorations performed no better than conventional methacrylate composites [7]. Another route is high-molecular-weight and modified dimethacrylates — urethane- and TCD-based monomers — that shrink less | 13-4 | "Bonded poorly … withdrawn" had no source (PMID 27695714) |
+| Ferracane's broader review of the state of the art of resin composites makes the same cautionary point about the field's recurring hope for a low-shrinkage fix: real reductions in volumetric shrinkage have not always translated into proportionate reductions in clinically meaningful stress, because stiffness and configuration intervene [1]. | The meta-analysis of silorane trials makes the clinical version of the same point about the recurring hope for a low-shrinkage fix: the low-shrinkage material did no better than conventional composites, and the authors concluded that low polymerization shrinkage is not the principal factor that determines the superiority of a resin [7]. | 13-2 | Ref 1 could not be confirmed for this point; ref 7 states it (PMID 27695714) |
+| It is highest in Class I (≈5) and lowest in veneers and Class IV (<1). | It is highest in Class I (≈5) and box-shaped Class V (≈4–5), lower in V-shaped Class V (≈1.5), and lowest in veneers and Class IV (<1). | 13-1 | As in the text |
+| rank Class I, Class IV, and Class V cavities by the shrinkage-stress burden they impose. | rank a Class I, a Class IV, a box-shaped Class V, and a V-shaped Class V cavity by the shrinkage-stress burden they impose. | 13-1 | As in the text |
+| Explain the likely mechanical cause and how it might have been reduced. | Which cause would you exclude first, how might shrinkage stress have contributed, and how might it have been reduced? | 13-5 | As in the text |
+
+(e) For the author: UNVERIFIED and removed from the text: the cautionary point about low-shrinkage materials attributed to Ferracane 2011 (ref 1); the abstract does not state it. Ref 1 stays cited in the opening section. New ref 5 (Alomari 2011) has no DOI in PubMed. Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
