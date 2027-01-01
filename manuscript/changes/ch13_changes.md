@@ -82,3 +82,24 @@ No renumbering of existing citations was needed (new references appear after [9]
 | Explain the likely mechanical cause and how it might have been reduced. | Which cause would you exclude first, how might shrinkage stress have contributed, and how might it have been reduced? | 13-5 | As in the text |
 
 (e) For the author: UNVERIFIED and removed from the text: the cautionary point about low-shrinkage materials attributed to Ferracane 2011 (ref 1); the abstract does not state it. Ref 1 stays cited in the opening section. New ref 5 (Alomari 2011) has no DOI in PubMed. Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 13→14, 14→15. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 13 | Hatipoğlu Ö, Güney EN, Par M, Hatipoğlu FP. Marginal adaptation of bulk-fill resin composites: a network meta-analysis of randomized clinical trials. J Dent. 2026;178:107272. doi:10.1016/j.jdent.2026.107272 | 43228085 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| with failure below 5% in both groups over 1 to 10 years [12]. | with failure below 5% in both groups over 1 to 10 years [12]. A Bayesian network meta-analysis of 17 randomized trials (2,122 restorations) looked at marginal adaptation by material class, at follow-ups nearest 24 months: flowable bulk-fills had lower odds of a worse score than conventional sculptable composite (odds ratio 0.24; 95% credible interval 0.06–0.82), but only 0.42% of restorations were clinically unacceptable, confidence in the estimates was low or very low, and the authors found the evidence insufficient to establish either clinically meaningful differences or equivalence [13]. |
+| in clinical trials, bulk-fill and incremental placement perform equivalently, and | in clinical trials, bulk-fill and incremental placement have performed similarly, and |
+
+(e) For the author: The takeaway now says "have performed similarly" because the new review found equivalence not established.

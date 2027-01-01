@@ -133,3 +133,23 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 
 (e) For the author:
 - Ref 11: no article number in PubMed. Ref 12: Epub ahead of print.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 13→14, 14→15, 15→16. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 13 | Baldi A, Palopoli P, Comba A, Alovisi M, Scocca J, Rolando C, et al. Bond strength to root dentin: a long-term evaluation of simplified adhesive strategies. J Adhes Dent. 2026;28:219–226. doi:10.3290/j.jad.c_2863 | 43191277 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| the heterogeneity of the studies and the absence of clinical data preclude a standard protocol [12]. | the heterogeneity of the studies and the absence of clinical data preclude a standard protocol [12]. Long aging is sobering: in an in-vitro push-out study that stored specimens in artificial saliva for 5 years, bond strength to root dentin fell with all the strategies tested — a universal adhesive in etch-and-rinse or self-etch mode, and a dual-cure resin cement — and the initial advantage of the universal adhesive was no longer significant. Ethanol pretreatment had no immediate effect but reduced the loss with the universal adhesive in etch-and-rinse mode [13]. |
+
+(e) For the author: The abstract calls the third strategy a self-adhesive cement, but the product (Panavia V5) is listed in the paper's own table as an adhesive resin cement; the text says "dual-cure resin cement". Full text read (PMC13874613).

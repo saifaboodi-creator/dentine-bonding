@@ -122,3 +122,26 @@ Approved set: every critical or major row in `reviews/ch18_review.md` (round 1: 
 - 15. Aziz AM, El-Mowafy O. J Oral Rehabil. 2023;50(12):1481–1486. doi:10.1111/joor.13580 — PMID 37638559 (retrospective, 176 crowns, 5 years). Old refs 14–17 renumbered 16–19.
 (d) Text changes: Evidence section, after Blatz 2018's "no long-term clinical data … monolithic zirconia" [13]: adds mid-term clinical data — 93.3% survival, no fractures at a mean 40 months (RCT, resin-cemented) [14]; 100% 5-year survival, no loss of retention, no effect of cement type (retrospective, two self-adhesive cements) [15]; notes these report crown survival, not surface-treatment comparisons.
 (e) For the author: source of the candidates was the author's Quintessence AI comparison (23 Nov 2026); every figure above is from the PubMed abstract. Citations renumbered in order; figure line intact.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 16→17, 17→18, 18→19, 19→20. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 16 | Fabbri G, Ruggiero G, Blatz MB, Zarone F, Sorrentino R. Medium-term clinical performance of resin-bonded monolithic zirconia occlusal veneers: a retrospective study. J Dent. 2026:107270. Epub ahead of print. doi:10.1016/j.jdent.2026.107270 | 43228087 |
+| 21 | Sirirangsee P, Sanon K, Thongthai P, Chavanavesh J, Chiwasuchin I, Tagami J. MDP-based cleaner restores the bond strength and chemical interaction of a self-adhesive resin cement to blood-contaminated zirconia. J Adhes Dent. 2026;28:199–207. doi:10.3290/j.jad.c_2865 | 43023248 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| with no loss of retention and no effect of cement type [15]. | with no loss of retention and no effect of cement type [15]. For partial coverage, a 2026 retrospective study described 220 resin-bonded monolithic zirconia occlusal veneers in 28 patients treated for tooth wear, 95% of them on teeth with less than half of the enamel remaining: at a median follow-up of 48 months there was no debonding or zirconia fracture, and the one failure was a root fracture at 108 months [16]. The data are descriptive, without a control group, and come from few patients, so prospective confirmation is needed. |
+| so the cleaners' performance appears to vary between studies and protocols. | so the cleaners' performance appears to vary between studies and protocols. Blood may behave differently from saliva: in a 2026 in-vitro study, an MDP-based cleaner (Katana Cleaner, one of the agents that fell short in the saliva study) returned the bond of a self-adhesive resin cement to air-abraded, blood-contaminated zirconia to the level of uncontaminated controls and held it through 5,000 thermocycles, although some blood protein remained on the surface [21]. |
+| and a cleaning solution alone may not fully restore the bond. | and a cleaning solution alone may not fully restore the bond. After blood contamination, an MDP-based cleaner did restore it in one in-vitro study. |
+
+(e) For the author: The cleaner is named because the same product gave lower bond strengths than control in ref 12 (saliva and silicone disclosing agent). Full text read for Sirirangsee (PMC13760832); sheep blood was used. Fabbri 2026 has no volume number yet.

@@ -80,3 +80,27 @@ Redrawn with `scripts/draw_figures.js` to match the current text. Figure line an
 - Preformed metal crown can now be reached from both branches (Hall needs no isolation). Title says "restoration", not "bonded material". Caption: "where it is reliable, the extent of caries decides between a direct composite and full coverage" → "the extent of caries then decides between a direct restoration and full coverage".
 
 (e) UNVERIFIED and items left open: UNVERIFIED: "after pulp therapy" as a reason for a crown was in the old figure and is kept, but the chapter text does not discuss or cite it.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 8→9, 9→10, 10→12, 11→13, 12→15, 13→16, 14→17. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 8 | Lee DW, Mohamed N, Dao XMQ, Le VNT. Retention and caries outcomes of pit-and-fissure sealants with versus without a bonding agent: a systematic review. BMC Oral Health. 2026;26(1). doi:10.1186/s12903-026-09842-x | 43120447 |
+| 11 | Garbim JR, Toviansky SH, Oliveira RC, Tedesco TK, Raggio DP. Success rates of adhesive materials in atraumatic restorative treatment (ART) restorations for primary and permanent molars: a systematic review and network meta-analysis. Aust Dent J. 2026. Epub ahead of print. doi:10.1111/adj.70095 | 43146634 |
+| 14 | Amend S, Boutsiouki C, Bekes K, Kloukos D, Gizani S, Lygidakis NN, et al. Clinical effectiveness of restorative materials for the restoration of carious lesions in pulp treated primary teeth: a systematic review. Eur Arch Paediatr Dent. 2022;23(5):761–776. doi:10.1007/s40368-022-00744-4 | 36056991 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| leaving glass-ionomer a viable alternative where isolation is difficult [7]. | leaving glass-ionomer a viable alternative where isolation is difficult [7]. Whether a bonding agent under a resin sealant adds anything is less clear. A 2026 systematic review of nine randomized split-mouth trials (581 children) found better retention with a bonding agent in several trials and little or no benefit in others, with no consistent additional effect on caries; the certainty of evidence was very low for retention and low for new caries [8]. |
+| outperforming both ART and conventional restorations up to 24 months [9]. | outperforming both ART and conventional restorations up to 24 months [10]. The choice of material within ART is also open. In a 2026 network meta-analysis of randomized trials comparing adhesive materials for ART, resin-modified glass-ionomer had the highest success in primary molars at 12 months, with no significant differences between materials at 24 months, and ranked highest in permanent molars at both times; high-viscosity glass-ionomer also did well, and the certainty of evidence was low to moderate [11]. |
+| rather than chasing every last carious fragment, is a defensible and often superior strategy in the primary dentition. | rather than chasing every last carious fragment, is a defensible and often superior strategy in the primary dentition. ¶ **Crowns after pulp therapy.** A preformed metal crown is also an established restoration for a primary molar that has had pulp therapy. The Cochrane review notes that crowns are recommended for pulp-treated primary molars, and in both of its trials of conventionally fitted crowns every tooth had first had a pulpotomy [13]. A 2022 systematic review of five randomized trials in pulp-treated primary teeth reported annual failure rates after pulpotomy of 2.4–2.5% for preformed metal crowns, 0% for composite, 8.9% for compomer, and 14.3% for amalgam; it concluded that either composite or a preformed metal crown can be recommended, although all the trials were at high risk of bias [14]. |
+
+(e) For the author: The paragraph on crowns after pulp therapy (Amend 2022, found by PubMed search, not from the radar sheet; approved separately the same day) closes the open item on the figure, which is unchanged. The review supports composite as well as a crown after pulpotomy, whereas the figure sends that case to a crown only. Garbim 2026 has no volume or pages yet; Lee 2026 has no article number in PubMed. The clinical box still names high-viscosity glass-ionomer for ART.

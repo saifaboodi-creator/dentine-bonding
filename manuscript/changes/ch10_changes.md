@@ -105,3 +105,23 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 | Most clinical bond failures trace to one identifiable step — usually desiccation or over-wetting, under-scrubbing, retained solvent, or an inadequate cure. | When a bond fails early, audit the steps in order — isolation, moisture, scrubbing, solvent evaporation, and cure — bearing in mind that the evidence for most of them is from the laboratory. | 10-7 | No clinical source for the original claim |
 
 (e) For the author: Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. No renumbering of existing references.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 17 | Nogueira IAD, Martins FNP, Moreira ACL, Santiago SL, Peixoto RF. Impact of in-office bleaching with 35% hydrogen peroxide on the adhesive performance of direct and indirect resin composites. J Esthet Restor Dent. 2026. Epub ahead of print. doi:10.1111/jerd.70310 | 43224963 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| This is an immediate, diagnostic benefit; the trial did not test durability. | This is an immediate, diagnostic benefit; the trial did not test durability. ¶ **Bonding after in-office bleaching.** Recent bleaching lowers the bond. In a 2026 in-vitro study of 50 molars, composite placed one day after bleaching with 35% hydrogen peroxide had a mean microtensile bond strength of 26.2 MPa, against 45.0 MPa on unbleached teeth. By 21 days no difference from controls was detected on enamel or dentin, for direct or indirect restorations [17]. The finding supports postponing bonding for about three weeks after in-office bleaching, but the groups were small (ten teeth per interval) and a difference that is not detected is not proof of full recovery. |
+
+(e) For the author: Nogueira 2026 has no volume or pages yet.

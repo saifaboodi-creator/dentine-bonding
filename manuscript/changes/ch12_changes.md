@@ -117,3 +117,24 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 | and what single factor most determines whether it succeeds? | and on what does its success chiefly depend? | 12-10 | As in the takeaway |
 
 (e) For the author: UNVERIFIED in the abstract: ref 2 (Cox 1987, PMID 3468243) has no abstract in PubMed; it is now cited only for the leakage principle. New ref 5 (Torstenson 1982) has no DOI. Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 17→19. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 17 | Asiri HA, Almutairi RM, Aljashash AA, Saeedi HA, Alarifi WS, AlNajdi LN, et al. Clinical periodontal outcomes following deep margin elevation in posterior teeth: a systematic review and meta-analysis. Cureus. 2026;18(10):e118760. doi:10.7759/cureus.118760 | 43107323 |
+| 18 | Ghadage HA, Sanyal P. Deep margin elevation versus conventional subgingival restoration and surgical crown lengthening in posterior teeth: a systematic review. Cureus. 2026;18(11):e119488. doi:10.7759/cureus.119488 | 43178758 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| and probing depths below 4 mm in all groups (moderate certainty of evidence) [16]. | and probing depths below 4 mm in all groups (moderate certainty of evidence) [16]. A second 2026 systematic review and meta-analysis, of 13 clinical studies with at least 12 months of follow-up (four of them pooled), agrees: the odds of bleeding on probing were about twice as high at elevated margins as at control margins (odds ratio 2.14; 95% CI 1.27–3.61), with no meaningful difference in probing depth or plaque index, on a small and methodologically weak evidence base [17]. Direct comparison with surgical crown lengthening is thinner still. A 2026 systematic review found a single randomized trial, of 20 proximal cavities, in which clinical attachment level (0.85 versus 1.39 mm) and probing depth (2.10 versus 2.61 mm) at 12 months favored margin elevation; the reviewers concluded that neither long-term superiority nor equivalence has been established [18]. |
+
+(e) For the author: Nothing open.

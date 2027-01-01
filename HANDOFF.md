@@ -21,6 +21,7 @@ Approved rows are marked `Y — Done <date>` in the Approve column.
 
 ## Open items worth knowing
 - `output/AUTHOR_ACTION_ITEMS.md` holds every open decision. Its reference numbers for Ch 1–8 are **out of date**: the QAI renumbering happened after they were written.
+- Ten papers from the Adhesion Literature Radar sheet were added on 2027-01-01 to Ch 9, 10, 12, 13, 18, 22 and 24, plus Amend 2022 in Ch 24. None of these is in Zotero yet. Six optional papers are listed in AUTHOR_ACTION_ITEMS.
 - Ch 8 chlorhexidine wording was aligned with Ch 26 on 2027-01-01. The Ch 11 clinical box was aligned the same day.
 - The figures in Ch 9, 15, 17, 21 and 24 were redrawn on 2027-01-01 with `node scripts/draw_figures.js` (edit the text there and rerun). The other figures have no source file.
 - The "aged bond strength correlated better with 5-year retention" wording (Ch 1, 7, 8, 27; PMID 20006379) rests on a full-text copy from a third-party site. Check it against the publisher's PDF.

@@ -141,3 +141,25 @@ Redrawn with `scripts/draw_figures.js` to match the current text. Figure line an
 - Blood row: "proteins are not removed by rinsing" → "proteins hinder adhesive penetration"; "Re-etch, and often re-prepare" → "Re-etch and reapply adhesive; sometimes re-prepare"; "Rinsing alone does not restore the surface" → "Rinsing may help, but full recovery is not reliable". Cured-adhesive row: "cannot be cleaned back to bondable" → "contaminated after curing"; the advice (refresh the layer) is unchanged.
 
 (e) UNVERIFIED and items left open: The open question on saliva contamination of cured adhesive (ref 12) stays with the author.
+
+## New articles 2027-01-01 (approved by the author)
+
+Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 10→11, 11→12, 12→13. Unlisted numbers are unchanged. Numbers in the Old column below are the old ones; numbers in the New column are the new ones.
+(c) New references:
+
+| New # | Reference | PMID |
+|---|---|---|
+| 10 | Kawashima S, Thomas JC, Matkovich M, Jain A, Kolker J, Caplan D, et al. Association between isolation methods and longevity of direct restorations: an open cohort study using electronic dental records. Dent Mater. 2026. Epub ahead of print. doi:10.1016/j.dental.2026.12.020 | 43251336 |
+
+(d) Text changes:
+
+| Old | New |
+|---|---|
+| with the dam 53% more expensive and no difference in pain or behavior [6]. | with the dam 53% more expensive and no difference in pain or behavior [6]. A 2026 retrospective cohort of 10,169 direct restorations in adults, drawn from one dental school's electronic records, found no significant association between isolation method and time to reintervention for composite (rubber dam versus cotton roll, hazard ratio 0.99; 95% CI 0.78–1.24) or amalgam; for glass-ionomer, suction-based isolation carried a higher hazard than cotton roll (1.41; 1.03–1.94) [10]. The isolation method was not randomized, so confounding by case difficulty is possible. |
+| it shows that the trial base is thin and that at least in primary molars, careful relative isolation may perform comparably. | it shows that the trial base is thin and that careful relative isolation may perform comparably, on trial evidence in primary molars and observational evidence in adults. |
+| and in primary molars cotton-roll isolation was non-inferior at two years. | and in primary molars cotton-roll isolation was non-inferior at two years; in a large retrospective cohort of adults, isolation method was not associated with the longevity of composite restorations. |
+
+(e) For the author: Kawashima 2026 has no volume or pages yet.

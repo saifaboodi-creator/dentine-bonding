@@ -10,7 +10,7 @@ Full detail per chapter: `manuscript/changes/chNN_changes.md` (also combined in 
 - Ch 27 — ISO/TS 11405 described but not cited.
 
 ## Complete at proof stage (no volume/pages/article number yet in PubMed)
-Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026); Ch 8 refs 12, 15, 24, 25; Ch 9 refs 3, 10; Ch 10 ref 10 (year inferred 2026); Ch 11 (de Abreu 2026); Ch 13 (von Knobloch 2026); Ch 14 (network MA, Eur J Oral Sci); Ch 17 refs 9, 12; Ch 19 (two refs); Ch 21 (one ref without DOI); Ch 23 ref 17; Ch 24 refs 8, 14; Ch 26 (Tuygunov 2026).
+Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026); Ch 8 refs 12, 15, 24, 25; Ch 9 refs 3, 10, 11; Ch 10 refs 10 (year inferred 2026), 17; Ch 11 (de Abreu 2026); Ch 13 (von Knobloch 2026); Ch 14 (network MA, Eur J Oral Sci); Ch 17 refs 9, 12; Ch 19 (two refs); Ch 21 (one ref without DOI); Ch 23 ref 17; Ch 18 ref 16; Ch 24 refs 8, 9, 11, 17; Ch 26 (Tuygunov 2026).
 
 ## Content decisions
 - Ch 5 and Ch 2 clinical boxes: dentin etch now "no longer than recommended (typically 15 s or less)" — a 2026 lab-only review links ≥15 s to incompletely infiltrated hybrid layers; shorten further? Ch 7 (box, "≤ 15 s") and Ch 10 (table) still use the old wording.
@@ -214,4 +214,9 @@ Twelve papers added in Ch 6, 8, 9, 10, 11, 12 and 22 (details in each change log
 - Ch 6: in a 36-month RCT a universal adhesive had lower cumulative failure than the three-step etch-and-rinse reference. Does the benchmark wording need a qualifier?
 - Master, ref 73: add that the ormocer's longitudinal advantage was significant only over the high-viscosity flowable.
 - Master, ref 70: "3-second etching … outperformed" applies to immediate bond strength only.
-- Proof stage: Ch 6 refs 31, 32; Ch 8 refs 21, 22, 30, 31; Ch 9 ref 12; Ch 10 ref 16; Ch 11 ref 8; Ch 12 ref 3; Ch 22 refs 11, 12.
+- Proof stage: Ch 6 refs 31, 32; Ch 8 refs 21, 22, 30, 31; Ch 9 ref 13; Ch 10 ref 16; Ch 11 ref 8; Ch 12 ref 3; Ch 22 refs 11, 12.
+
+## New articles from the Adhesion Literature Radar — 2027-01-01 (approved by the author)
+Ten papers added in Ch 9, 10, 12, 13, 18, 22 and 24, plus Amend 2022 in Ch 24 (crowns after pulp therapy). Details and old-to-new reference numbers are in each change log; reference numbers in older notes for Ch 9, 12, 13, 18, 22 and 24 predate this renumbering.
+- Ch 24: the cited review supports composite as well as a preformed metal crown after pulpotomy; the figure shows the crown only. Keep, or adjust the figure?
+- Six radar papers were rated optional and not added: PMIDs 43070719, 43214493, 43132213, 43161168, 43174619, 43169562.
