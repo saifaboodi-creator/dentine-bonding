@@ -147,3 +147,22 @@ The report has no check notes (N-…) for Chapter 1.
 
 ## Review 2027-01-01 (consistency with Ch 15)
 (d) Evidence paragraph "Why immediate strength misleads", ref 21 (PMID 37800873): "although only 56% of patients were recalled" → "although only 19 of the 43 patients were examined at 15 years" (full-text counts; approved by the author as Ch 15 finding #16).
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| the first diagnostic question is whether it failed adhesively (cleanly, at an interface) or cohesively (through the tooth, the resin, or the restorative), and the two answers point to different causes and different fixes. | the first clue is whether it failed adhesively (cleanly, at an interface) or cohesively (through the tooth, the resin, or the restorative), and the two answers suggest different causes and different fixes. | C6 | Failure mode is a clue, not a diagnosis |
+| cleaning with pumice or prophylaxis paste, | cleaning enamel with pumice or prophylaxis paste, | C2 | PMID 36422719 shows a slight loss on dentin |
+| the trouble is that those bonds degrade, losing strength over months and years in a warm, wet, cyclically loaded mouth. | the trouble is that those bonds degrade, losing strength over months and years in a warm, wet, cyclically loaded mouth, although how much is lost depends on the adhesive and the aging conditions. | C8 | PMID 34549929 |
+| especially in high-C-factor cavities. | especially in high-C-factor cavities (a rough guide). The mechanism is sound, but clinical trials have not shown an advantage for low-shrinkage composites or for incremental over bulk placement [9,10]. | C3, C4 | PMIDs 27695714, 37402908 |
+| the most durable interfaces combine micromechanical | the most durable interfaces appear to combine micromechanical | C7 | No controlled comparison found |
+| immediate bond strength predicts clinical retention poorly; aged | immediate bond strength from a single laboratory predicts clinical retention poorly; aged | C1 | PMIDs 21594222, 38724332 |
+| - Immediate bond strength predicts clinical longevity poorly; | - Immediate bond strength from a single laboratory predicts clinical longevity poorly; | C1 | As in the text |
+
+(e) For the author: All 8 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C5.

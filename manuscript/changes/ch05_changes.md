@@ -152,3 +152,24 @@ Source: the author's Part I Quintessence AI (QAI) change log (section (a), Chapt
 | C1 | Major | After the Evidence & controversies paragraph "Etching time and application technique" (partly addressed by E1) |
 
 - The report has no check notes (N-…) for Chapter 5. Book-wide note Ch 6 C2 refers to a "built around 10-MDP" sentence at "Chapter 5 line 409" of the Part I PDF; that sentence is not in this chapter's master text, so no table was added here.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 16→18, 17→19, 18→20, 19→21, 20→22, 21→23, 22→24, 23→25, 24→26, 25→27, 26→28, 27→29, 28→30, 29→31. Unlisted numbers are unchanged. Citation numbers in the table below are the old ones.
+(c) New references (record and abstract checked in PubMed on this date):
+
+| New # | Reference | PMID | Supports |
+|---|---|---|---|
+| 16 | Sato K, Hosaka K, Takahashi M, Ikeda M, Tian F, Komada W, et al. Dentin bonding durability of two-step self-etch adhesives with improved of degree of conversion of adhesive resins. J Adhes Dent. 2017;19(1):31–37. doi:10.3290/j.jad.a37726 | 28195277 | In vitro: higher-conversion adhesive kept its bond strength after 1 year of water storage |
+| 17 | Ferreira SQ, Costa TR, Klein-Júnior CA, Accorinte MD, Meier MM, Loguercio AD, et al. Improvement of exposure times: effects on adhesive properties and resin-dentin bond strengths of etch-and-rinse adhesives. J Adhes Dent. 2011;13(3):235–241. doi:10.3290/j.jad.a19229 | 21734956 | In vitro: 40-s cure raised conversion and bond strength but did not reduce nanoleakage |
+
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| a higher degree of conversion yields a denser, better-sealed hybrid layer. | a higher degree of conversion yields a stronger, more water-resistant adhesive in vitro [new 16], although longer curing has not been shown to reduce nanoleakage [new 17]. | C2 | PMIDs 28195277, 21734956 |
+| leaving fewer exposed-collagen defects at the base. | leaving fewer exposed-collagen defects at the base. This is an argument about hybrid-layer quality; whether it improves clinical retention depends on the adhesive. | C1 | PMIDs 34549921, 35142923, 35691823 |
+| — the two lessons of this chapter, spare the dentin and etch the enamel, in one trial. | — in line with the two lessons of this chapter, spare the dentin and etch the enamel, although the first is an argument about hybrid-layer quality before it is one about retention. | C1 | As above |
+
+(e) For the author: All 3 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C3. C3: a 30-s etch of old dentin bonded better in one in-vitro study (Lopes 2011, PMID 21594227); noted here, not added to the text. Zanchi 2010 stays UNVERIFIED.

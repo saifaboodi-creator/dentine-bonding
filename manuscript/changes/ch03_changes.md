@@ -131,3 +131,23 @@ Source: the author's Part I Quintessence AI update (change log section (a), Chap
   - C1, Major: after the figure caption paragraph closing "The three components" (statement: "why the simplest systems are also the least durable"); Dreweck 2021 PMID 34060299, Peumans 2023 PMID 37435814, Mahn 2015 PMID 26525003.
   - N-A, Minor (note): after the remaining-dentin-thickness paragraph ("a millimeter or more of intact dentin …"); no source PMID available.
   - C2, Major: after the "Estrogenicity and bisphenol A" paragraph ("advises minimizing their placement during pregnancy"); Bao 2022 PMID 35119241.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 15→16, 16→17, 17→18, 18→19, 19→20, 20→21, 21→22, 22→23, 23→24. Unlisted numbers are unchanged. Citation numbers in the table below are the old ones.
+(c) New references (record and abstract checked in PubMed on this date):
+
+| New # | Reference | PMID | Supports |
+|---|---|---|---|
+| 15 | Bao J, Huang X, Wang L, He Y, Rasubala L, Ren YF. Clinical practice guidelines for oral health care during pregnancy: a systematic evaluation and summary recommendations for general dental practitioners. Quintessence Int. 2022;53(4):362–373. doi:10.3290/j.qi.b2644863 | 35119241 | Guidelines regard dental care, including restorations, as safe throughout pregnancy |
+
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| why the simplest systems are also the least durable. | why the simplest systems tend to be the least durable, mainly in laboratory aging; clinical retention differences in cervical lesions are smaller than this logic predicts (Chapter 6). | C1 | PMIDs 34060299, 37435814, 26525003 |
+| a millimeter or more of intact dentin adsorbs | a substantial layer of intact dentin (often cited as about 1 mm) adsorbs | N-A | No primary source for the threshold |
+| but advises minimizing their placement during pregnancy where possible [14]. | but advises minimizing their placement during pregnancy where possible [14]. Clinical practice guidelines, however, consistently regard restorative treatment as safe throughout pregnancy and advise treating dental disease promptly [new 15]; the precaution is best read as avoiding elective resin placement, not deferring needed care. | C2 | PMID 35119241 |
+
+(e) For the author: All 3 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log.

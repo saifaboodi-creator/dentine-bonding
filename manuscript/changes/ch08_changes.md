@@ -199,3 +199,24 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 (e) For the author:
 - The statement that 3-second etching and alternative etchants outperform 15-second phosphoric acid (master, ref 70) rests on immediate bond strength only; it was not repeated here.
 - Ref 22: Epub ahead of print. Refs 21, 30, 31: no article number in PubMed.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables and the chlorhexidine wording)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Explain how chlorhexidine works, why its benefit fades, and | Explain how chlorhexidine works, why its laboratory benefit has not carried over to the clinic, and | CHX | Aligned with Ch 26; PMID 41878562 |
+| lacks durable attachment, and leaches out over time, | lacks durable attachment, and is thought to leach out over time, | C2 | PMID 26814314: still present at 5 years |
+| CHX remains a reasonable, inexpensive chairside adjunct — but it is a first-generation inhibitor, not a durable fix. | The evidence therefore does not support its routine use to prolong the bond; it may still be considered for its antimicrobial effect in high-caries-risk patients [4]. | CHX | Aligned with Ch 26; PMID 41878562 |
+| it is also the only cross-linker among the studies cited here with five-year in-vitro data, | it is also the only cross-linker used alone, among the studies cited here, with five-year in-vitro data, | N-B | PMID 40404516 |
+| Available now as an adjunct; benefit fades with time | Available now; no clinical gain in bond longevity, so not for routine use | CHX | Aligned with Ch 26 |
+| - **Consider chlorhexidine** as a low-cost rewetting adjunct in higher-risk cases, understanding that its laboratory benefit fades and pooled clinical trials have not shown longer-lasting restorations. | - **Do not use chlorhexidine routinely to prolong the bond:** its laboratory benefit fades, and pooled clinical trials have not shown longer-lasting restorations [4]. It may still be considered for its antimicrobial effect in high-caries-risk patients. | CHX | Aligned with Ch 26; PMID 41878562 |
+| Promising but not proven clinically: chlorhexidine (short-to-medium laboratory benefit, but no clinical advantage in pooled trials [2–4]), carbodiimide | Tested, without clinical advantage in pooled trials: chlorhexidine, despite a short-to-medium laboratory benefit [2–4]. Promising but not proven clinically: carbodiimide | CHX | Aligned with Ch 26 |
+| Chlorhexidine inhibits dentin proteases but leaches out, so its benefit is modest and fades; it is a reasonable low-cost adjunct, not a fix. | Chlorhexidine inhibits dentin proteases in the laboratory but is thought to leach out, and pooled clinical trials show no gain in bond longevity; it is not for routine use to prolong the bond, though it may be considered for its antimicrobial effect in high-caries-risk patients. | C2, CHX | Aligned with Ch 26; PMID 41878562 |
+| and why does its clinical benefit fade? | and why has its laboratory benefit not translated into longer-lasting restorations? | CHX | No clinical benefit was shown |
+
+(e) For the author: All 4 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C1, N-A. N-A: the primary chitosan studies behind the table stay UNVERIFIED (PMIDs not confirmed). Chlorhexidine now matches Ch 26.

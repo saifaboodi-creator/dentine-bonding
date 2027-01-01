@@ -173,3 +173,20 @@ Text of each insertion is the author-applied wording from the QAI report; "in-vi
 | C3 | Minor | Collagen degradation, para 2 (after C1) | Zhou 2025 review (40409703); Armstrong 2006 in vitro (16830661) |
 
 - Earlier UNVERIFIED items stand: ISO/TS 11405:2015 edition and content (now ref 15); "≥10,000 thermocycles … 500 cycles of the older ISO protocol" (now ref 16); "chiefly MMP-2, -8, and -9"; r = 0.58 for ref 18 (Van Meerbeek 2010) from a third-party copy.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| say which is the principal biological cause of bond loss. | say which is a major biological cause of bond loss. | C1 | PMID 16830661: the enzyme share is unknown |
+| lowers the baseline water sorption that drives the whole process. | lowers the baseline water sorption that drives the whole process; this is a laboratory finding, and trials in cervical lesions have not shown better retention with multi-step systems (Chapter 6). | C4 | PMIDs 37435814, 34060299 |
+| release and activate these enzymes [14]. | release and activate these enzymes, at least the MMPs [14]. | C2 | PMID 25202748: cathepsin activity fell after phosphoric acid |
+| Three features make this the principal biological cause of bond loss. | Three features make this a major biological cause of bond loss. | C1 | As above |
+| the enzymes come from the tooth, not from saliva or bacteria. | the collagen-degrading enzymes come from the tooth, not from saliva or bacteria. | C3 | PMIDs 40409703, 16830661 |
+
+(e) For the author: All 4 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. C2: the cathepsin data (Zhang 2014, PMID 25202748; Sebold 2022, PMID 35289283) were not added to the text; the sentence now claims activation only for MMPs.

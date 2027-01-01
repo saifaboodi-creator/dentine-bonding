@@ -153,3 +153,18 @@ Source: QAI comparison report for Chapter 4 and the author's Part I change log (
   - N2 — Minor — after the first paragraph of "10-MDP and the functional-monomer hierarchy" (spacer-chain hydrolysis claim; already listed as UNVERIFIED on 2026-11-22).
   - C2 — Minor — after the Clinical application bullet "Prefer 10-MDP chemistry, but judge the product".
   - C1 — Major — after the Clinical application bullet "Bonding zirconia"; also quotes the Kern & Wegner sentence in "Why this chemistry connects everything".
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| and demineralization halts as | and demineralization slows as | N1 | No study attributes acid resistance to the salt itself |
+| also makes 10-MDP relatively hydrolysis-resistant | is also thought to make 10-MDP relatively hydrolysis-resistant | N2 | No comparative data found |
+| air-abrade and use an MDP primer — the MDP–metal-oxide bond is what makes it possible (Part III). | air-abrade and use an MDP-containing primer or cement. In the laboratory the surface treatment adds substantially to the aged bond, although clinically some restoration types have done well without it (Part III). | C1 | PMIDs 36125875, 38061871 |
+
+(e) For the author: All 4 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C2.

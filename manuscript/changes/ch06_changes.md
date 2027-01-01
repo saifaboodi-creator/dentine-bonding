@@ -185,3 +185,25 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 - Ref 28 found lower cumulative failure with the universal adhesive than with the three-step etch-and-rinse reference. The benchmark wording in the table and takeaways was not changed; author to decide.
 - Ref 30: the master gives only the retention rates. The abstract reports a significant longitudinal advantage for the ormocer over the high-viscosity flowable only, and 59.6% of restorations evaluated; the chapter states both.
 - Refs 29 and 30: Epub ahead of print; complete at proof stage.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. References renumbered, old → new: 23→25, 24→26, 25→27, 26→28, 27→29, 28→30, 29→31, 30→32. Unlisted numbers are unchanged. Citation numbers in the table below are the old ones.
+(c) New references (record and abstract checked in PubMed on this date):
+
+| New # | Reference | PMID | Supports |
+|---|---|---|---|
+| 23 | Iwasa M, Tsubota K, Shimamura Y, Ando S, Miyazaki M, Platt JA. pH changes upon mixing of single-step self-etching adhesives with powdered dentin. J Adhes Dent. 2011;13(3):207–212. doi:10.3290/j.jad.a19240 | 21734952 | In vitro: dentin powder raised adhesive pH from 0.97–2.83 to 6.30–7.11 within 180 s |
+| 24 | Fehrenbach J, Lacerda-Santos R, Machado LS, Miotti LL, de Carvalho FG, Münchow EA. Which self-etch acidic composition may result in higher dental bonds at the long-term? A network meta-analysis review of in vitro studies. J Dent. 2022;126:104283. doi:10.1016/j.jdent.2022.104283 | 36087873 | SR/network MA of in-vitro studies: acidic monomer composition affects aged dentin bonds |
+
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Mild self-etch chemistry, usually + 10-MDP; | Mild self-etch chemistry, often + 10-MDP; | C2 | PMID 41054813 |
+| built on mild self-etch chemistry, usually around 10-MDP, | built on mild self-etch chemistry, often around 10-MDP, | C2 | PMID 41054813 |
+| It is the single most useful number for anticipating how a self-etch adhesive will behave on dentin. | It is the most useful single label for anticipating how a self-etch adhesive will behave on dentin, although in vitro dentin rapidly buffers the acid [new 23] and the functional monomer also affects the aged bond [new 24]. | C3 | PMIDs 21734952, 36087873 |
+| mild-acidity system, usually built on 10-MDP, | mild-acidity system, often built on 10-MDP, | C2 | PMID 41054813 |
+
+(e) For the author: All 3 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C1. C1: Takamizawa 2017 stays UNVERIFIED (PMID not confirmed).

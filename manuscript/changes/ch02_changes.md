@@ -149,3 +149,20 @@ Source: the author's Part I QAI change log (section (a): Ch 2 Edits 1–7 applie
   - C3 — Minor — after the Clinical application "Fluorosed enamel" bullet; also flags takeaway 3 (Ateyah 2000, PMID 11203819).
   - C4 — Minor — after the Evidence paragraph "Bonding to sclerotic dentin" (Luque-Martinez 2018, PMID 30417895; Ramos 2024, PMID 38461887).
 - The report had no check notes (N-…), so no note tables were added.
+
+## Review 2027-01-01 (author-approved: the inline conflict tables)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| Condition, keep moist, prime with amphiphile | Condition, avoid desiccation, prime with amphiphile | C1 | Table row aligned with the box |
+| and do not desiccate — leave it visibly moist. | and avoid desiccation; visible moisture is not clinically necessary with current etch-and-rinse and universal adhesives [6]. | C1 | PMID 39613137 |
+| lengthen the etch and confirm a frosty pattern before bonding. | lengthen the etch (in-vitro evidence only) and confirm a frosty pattern before bonding. | C3 | PMID 11203819 |
+| (e.g., sodium hypochlorite) after etching (lower-strength evidence); | (e.g., sodium hypochlorite) before or after etching; the best sequence is unsettled (lower-strength evidence); | C2 | PMID 34269539 |
+| a longer etch helps fluorosed and possibly sclerotic substrates but | a longer etch may help fluorosed and sclerotic substrates (in-vitro evidence) but | C3 | PMIDs 11203819, 40987393 |
+
+(e) For the author: All 4 inline conflict tables removed from the chapter; the evidence they quoted stays in the earlier sections of this log. Text kept as it was, table only removed: C4.
