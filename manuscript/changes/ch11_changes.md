@@ -111,3 +111,13 @@ Source: `sources/adhesion_chapter_master.md`. Every paper below was checked in P
 | Distinguish caries-affected dentin from the infected dentin that is excavated, and explain why the former is left in place. | Distinguish caries-affected dentin from infected dentin, explain why the former is left in place, and say when some soft dentin is deliberately left as well. | 11-1 | As in the text |
 
 (e) For the author: The box still offers chlorhexidine as one possible collagen-stabilization adjunct, with the clinical caveat; Ch 8 and Ch 26 now advise against its routine use. Align if wanted. Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
+
+## Chlorhexidine alignment 2027-01-01 (approved by the author)
+(a)–(c) None. Citations unchanged.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| - Consider a collagen-stabilization adjunct (chlorhexidine, or a cross-linker/MMP inhibitor where practical), knowing that clinical trials have not yet shown chlorhexidine to extend restoration life. | - Do not use chlorhexidine routinely to prolong the bond: pooled clinical trials have not shown longer-lasting restorations. It may still be considered for its antimicrobial effect in high-caries-risk patients (Chapter 8). Cross-linkers and natural MMP inhibitors remain experimental. | Consistency with Ch 8 and Ch 26 | PMID 41878562 (SR/MA of 11 clinical trials; ref 15 here) |
+
+(e) For the author: this closes the alignment note in the section above.

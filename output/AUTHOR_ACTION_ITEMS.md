@@ -31,7 +31,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Loop ended after 3 rounds (limit); 2 safe study-type fixes applied. Approve items in `reviews/ch10_review.md`, then `/apply-review 10`.
 
 ## Chapter 11 — review loop 2026-11-22 (details and Approve column in `reviews/ch11_review.md`)
-- **Applied 2027-01-01 (author-approved):** all 6 major findings; Hamdi 2025 added (PMID 40987393); now agrees with Ch 2 on etching sclerotic dentin. References renumbered 1–17. Optional: the box still offers chlorhexidine as one possible adjunct, while Ch 8 and Ch 26 advise against routine use.
+- **Applied 2027-01-01 (author-approved):** all 6 major findings; Hamdi 2025 added (PMID 40987393); now agrees with Ch 2 on etching sclerotic dentin. References renumbered 1–17. The chlorhexidine bullet in the box now matches Ch 8 and Ch 26.
 - Minor: overstated wording for refs 6, 7, 11, 14 ("poorer durability", "especially self-etch", "on sound dentin"); "modest bonding penalty" vs ref 6 "considerably lower"; uncited superlatives ("least reliable bond of any common clinical scenario", "among the most common restorations in older adults"); 10-MDP clause on line 37 uncited (support is ref 9); "often" vs "some" occluded tubules.
 - UNVERIFIED: MMPs/cathepsins "more abundant and more readily activated" in caries-affected dentin [3–5] (Vidal 2014, PMID 24356440, ex vivo, supports "more abundant" only — candidate reference; same sentence in Ch 2); "on sound dentin" for ref 14.
 - Loop ended after 3 rounds (limit); 2 safe study-type fixes applied. Approve items, then `/apply-review 11`.

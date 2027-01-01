@@ -44,6 +44,7 @@ Read this first in every session. It is short on purpose; details live in the fi
 - 2026-11-17 — Write reports and summaries for the author in English.
 - 2026-11-22 — When work is finished, merge the working branch into `main` without asking (not quarterly-update branches).
 - 2026-12-15 — Before editing anything, fetch `origin/main` and bring the working branch up to date with it (other sessions push to `main`).
+- 2027-01-01 — Chlorhexidine: same advice in every chapter (Ch 8, 11, 26): no routine use to prolong the bond; only possibly for its antimicrobial effect in high-caries-risk patients.
 
 ## Commit
 Commit in logical steps on `claude/fervent-cori-cjbmsv`, then, when a piece of work is finished, fast-forward merge it into `main` and push (no need to ask). Quarterly updates are the exception: they stay on their own `quarterly-update-<YYYY-MM>` branch until the author reviews and merges them (see `QUARTERLY_UPDATE.md`).
