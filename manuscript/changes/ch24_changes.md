@@ -104,3 +104,11 @@ Source: Adhesion Literature Radar sheet; records checked in PubMed on this date.
 | rather than chasing every last carious fragment, is a defensible and often superior strategy in the primary dentition. | rather than chasing every last carious fragment, is a defensible and often superior strategy in the primary dentition. ¶ **Crowns after pulp therapy.** A preformed metal crown is also an established restoration for a primary molar that has had pulp therapy. The Cochrane review notes that crowns are recommended for pulp-treated primary molars, and in both of its trials of conventionally fitted crowns every tooth had first had a pulpotomy [13]. A 2022 systematic review of five randomized trials in pulp-treated primary teeth reported annual failure rates after pulpotomy of 2.4–2.5% for preformed metal crowns, 0% for composite, 8.9% for compomer, and 14.3% for amalgam; it concluded that either composite or a preformed metal crown can be recommended, although all the trials were at high risk of bias [14]. |
 
 (e) For the author: The paragraph on crowns after pulp therapy (Amend 2022, found by PubMed search, not from the radar sheet; approved separately the same day) closes the open item on the figure, which is unchanged. The review supports composite as well as a crown after pulpotomy, whereas the figure sends that case to a crown only. Garbim 2026 has no volume or pages yet; Lee 2026 has no article number in PubMed. The clinical box still names high-viscosity glass-ionomer for ART.
+
+## 2027-01-01 — Figure p201_51.png: composite or crown after pulp therapy (author-approved)
+
+- Figure: pulp therapy removed from the "large lesion" question, which sent those teeth only to a crown; a new box under the crown and composite boxes reads "After pulp therapy: either a crown or composite". Both lesion questions now read "Large or multi-surface lesion?".
+- Caption: added "After pulp therapy, either composite or a preformed metal crown can be used (see Evidence & controversies)."
+- Basis: the "Crowns after pulp therapy" paragraph, ref 14 (Amend 2022). References and figure line unchanged.
+
+(e) UNVERIFIED and items left open: none. This closes the figure item in the two 2027-01-01 sections above.

@@ -3505,7 +3505,7 @@ When a primary tooth is carious, the material chosen is governed less by maximum
 
 *Material choice in the primary dentition · driven by dry field and caries extent*
 
-The achievable dry field decides the first branch; the extent of caries then decides between a direct restoration and full coverage. A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field.
+The achievable dry field decides the first branch; the extent of caries then decides between a direct restoration and full coverage. A preformed metal crown fitted by the Hall technique needs no isolation, so full coverage remains an option for a carious primary molar whatever the field. After pulp therapy, either composite or a preformed metal crown can be used (see Evidence & controversies).
 
 ## Molar-incisor hypomineralization and defective enamel
 

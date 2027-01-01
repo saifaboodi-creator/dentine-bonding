@@ -89,20 +89,23 @@ const figs = {
     box(360, 394, 457, 190, 'Bond', ['the bond supplies the retention'], { k: 'blue', z: 25 }) +
     box(845, 394, 457, 190, 'Conventional cement', ['or self-adhesive resin cement'], { k: 'green', z: 25 })],
   // Ch 24: carious primary tooth
-  p201_51: () => [850, title('Choosing a restoration for a carious primary tooth') +
+  p201_51: () => [930, title('Choosing a restoration for a carious primary tooth') +
     arrow(672, 148, 672, 184) + box(494, 84, 356, 64, 'Carious primary tooth') +
     diamond(672, 250, 170, 64, ['Reliable dry field', 'and cooperation?']) +
     arrow(502, 250, 236, 250, 236, 352) + t(369, 236, 'no', { a: 'm', c: GREY }) +
     arrow(842, 250, 1108, 250, 1108, 352) + t(975, 236, 'yes', { a: 'm', c: GREY }) +
-    diamond(236, 420, 170, 66, ['Large or multi-', 'surface lesion?']) + diamond(1108, 420, 170, 66, ['Large lesion, or', 'after pulp therapy?']) +
+    diamond(236, 420, 170, 66, ['Large or multi-', 'surface lesion?']) + diamond(1108, 420, 170, 66, ['Large or multi-', 'surface lesion?']) +
     arrow(236, 486, 236, 580) + t(252, 538, 'no', { c: GREY }) + arrow(1108, 486, 1108, 580) + t(1124, 538, 'no', { c: GREY }) +
     arrow(406, 420, 590, 420, 590, 580) + t(498, 406, 'yes', { a: 'm', c: GREY }) +
     arrow(938, 420, 754, 420, 754, 580) + t(846, 406, 'yes', { a: 'm', c: GREY }) +
     box(42, 582, 388, 136, 'Glass-ionomer / RMGIC', ['tolerates a damp field,', 'releases fluoride']) +
     box(478, 582, 388, 136, 'Preformed metal crown', ['Hall (no isolation needed) or', 'conventional; for primary molars'], { k: 'blue' }) +
     box(914, 582, 388, 136, 'Composite', ['etch, prime, bond', 'under isolation']) +
-    t(672, 772, 'If conventional treatment is not tolerated: ART (hand excavation and high-viscosity glass-ionomer),', { a: 'm', c: GREY, z: 19 }) +
-    t(672, 800, 'or a Hall crown on a primary molar.', { a: 'm', c: GREY, z: 19 })],
+    // after pulp therapy: either of the two boxes above
+    arrow(672, 768, 672, 722) + arrow(1108, 768, 1108, 722) +
+    box(478, 768, 824, 64, 'After pulp therapy: either a crown or composite', [], { z: 20 }) +
+    t(672, 882, 'If conventional treatment is not tolerated: ART (hand excavation and high-viscosity glass-ionomer),', { a: 'm', c: GREY, z: 19 }) +
+    t(672, 910, 'or a Hall crown on a primary molar.', { a: 'm', c: GREY, z: 19 })],
 };
 
 (async () => {
