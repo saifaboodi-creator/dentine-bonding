@@ -50,3 +50,24 @@ Renumbering: old [7]→[8], [8]→[9], [9]→[11], [10]→[12]; all in-text brac
 - Author-decision findings listed in `reviews/ch14_review.md`.
 - Round 2 (same day): ref 9 labeled "retrospective, practice-based study" (PMID 35221128). "Failure is usually a margin problem" upgraded to critical (Author decision). New Author item: UK spelling "desensitise" inside figure p110_474 (redraw).
 - Round 3 (same day): 0 fixes. Loop ended at the 3-round limit with 1 critical and 6 major Author-decision items open (see `reviews/ch14_review.md`).
+
+## Review 2027-01-01 (author-approved: findings in reviews/ch14_review.md)
+
+(a) Formatting: none.
+(b) Reference corrections: none. Numbering unchanged.
+(c) New references: none.
+(d) Text changes:
+
+| Old | New | Finding | Reason |
+|---|---|---|---|
+| This kind of sensitivity is mechanical, not inflammatory, and it typically settles | This kind of sensitivity comes mainly from fluid movement, but where a gap persists bacteria can enter as well and irritate the pulp (Chapter 3), so it should be followed up rather than dismissed. It typically settles | 14-5 | Conflicted with Ch 3 and Ch 9 |
+| Saliva, blood, crevicular fluid, or the oil mist from a handpiece landing on an etched or primed surface contaminates it and prevents the adhesive from wetting and infiltrating the dentin; the bond that forms is weak from the start [2]. | Saliva or blood landing on an etched or primed surface contaminates it, and a systematic review of in-vitro studies found that any such contamination impaired the bond strength of resin-based materials to dentin [2]. Crevicular fluid and oil mist from a handpiece deserve the same caution, although that review did not cover them. | 14-4 | PMID 37395344 |
+| Isolation comes first and matters most: a rubber dam, | Isolation comes first: a rubber dam, | 14-3 | Low-certainty evidence (PMID 33998662) |
+| through the critical minutes of etching and adhesive placement [4]. | through the critical minutes of etching and adhesive placement. A Cochrane review found low-certainty evidence that rubber dam may lower the failure rate of direct restorations at 6 months compared with cotton rolls, and very uncertain evidence at later times [4] (Chapter 9). | 14-3 | PMID 33998662 |
+| and, as the evidence section discusses, extends the serviceable life of the restoration. | and, as the evidence section discusses, performs comparably to replacement in clinical trials while preserving tooth structure. | 14-2 | PMIDs 30189230, 41483821 |
+| Together these establish that longevity is governed more by the patient and the operator than by the choice of composite, and that failure is usually a margin problem rather than a bulk-material one. | Together these indicate that longevity depends more on the patient and the operator than on the choice among well-performing composites, and that the main long-term failures are secondary caries and fracture. Material class still matters: in the umbrella review, ormocer-based composites had significantly higher failure rates (12.1%) [10]. | 14-1 | Critical. PMIDs 22192253, 35221128, 41159592 |
+| brief cold or air pain is hydrodynamic (seal-related, usually self-limiting); | brief cold or air pain is hydrodynamic (seal-related, usually self-limiting, but review it, because bacteria can enter a persisting gap); | 14-5 | As in the text |
+| it conserves tooth structure and extends service life; reserve | it conserves tooth structure and performs comparably to replacement in clinical trials; reserve | 14-2 | As in the text |
+| Secondary caries and fracture, not the choice of composite, dominate long-term failure; longevity is driven by the patient and the operator. | Secondary caries and fracture dominate long-term failure; longevity depends more on the patient and the operator than on the choice among well-performing composites, although material class still matters. | 14-1 | As in the text |
+
+(e) For the author: Minor and UNVERIFIED items in the review file were not part of this approval and stay open.
