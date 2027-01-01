@@ -4,14 +4,14 @@ Read `CLAUDE.md` first. This note records where the work stands so the next sess
 
 ## Repository state
 - `main` and `claude/fervent-cori-cjbmsv` are identical (last commit `a696ab7`, "CLAUDE.md: pull main before editing"). Nothing is uncommitted.
-- Latest build: `output/Bonding_in_Dentistry_updated_2026-12.docx` / `.md`, built 2026-12-15. It is current with `manuscript/`. A 262-page PDF of it, plus the docx, is in Google Drive in the folder "Bonding in Dentistry — book (2026-12)".
+- Latest build: `output/Bonding_in_Dentistry_updated_2027-01.docx` / `.md`, built 2027-01-01 with `scripts/build_book.py`. The 2026-12 PDF and docx are in Google Drive in the folder "Bonding in Dentistry — book (2026-12)".
 - Another session works on `main` too (it added `sources/adhesion_chapter_master.md` and 12 papers from 2026 to Ch 6, 8–12 and 22). **Fetch and fast-forward from `origin/main` before editing** (CLAUDE.md rule, 2026-12-15).
 
 ## Review status by chapter (`reviews/chNN_review.md`)
 Approved rows are marked `Y — Done <date>` in the Approve column.
 - **Ch 1–9, 16–27:** review loop done; the major findings the author approved are applied. Ch 25 had only consistency items applied.
 - **Ch 10–14:** review loop done, but **no findings have been applied yet**. Open major rows: Ch 11 (12), Ch 12 (20), Ch 13 (9), Ch 14 (5). Ch 10 shows none. Next step: `/apply-review NN`. The author has no Y marks, so ask which to apply; every time so far they chose "Critical + major".
-- **Ch 15:** review loop done 2027-01-01; no findings applied yet beyond 3 safe fixes. Open major rows: 6. Next step: `/apply-review 15`. These 3 small text fixes are not in the 2026-12 build.
+- **Ch 15:** review loop done and all approved findings (major and minor) applied 2027-01-01.
 - A few rows still count as open majors in Ch 1, 17, 23, 25 and 27. They were deliberately left for the author, or were fixed as SAFE edits without a Done mark. Check each before acting.
 
 ## Quintessence AI (QAI) work
@@ -23,7 +23,7 @@ Approved rows are marked `Y — Done <date>` in the Approve column.
 ## Open items worth knowing
 - `output/AUTHOR_ACTION_ITEMS.md` holds every open decision. Its reference numbers for Ch 1–8 are **out of date**: the QAI renumbering happened after they were written.
 - Ch 8 box/takeaway still calls chlorhexidine "a reasonable low-cost adjunct". Ch 26 was aligned to ref 8 (no routine use for bond longevity). The author was offered a matching change for Ch 8 and hasn't answered.
-- Ch 9, 17, 21 and 24 each have a figure that needs redrawing. The captions were corrected; the images were not.
+- Ch 9, 15, 17, 21 and 24 each have a figure that needs redrawing. The captions were corrected; the images were not.
 - The "aged bond strength correlated better with 5-year retention" wording (Ch 1, 7, 8, 27; PMID 20006379) rests on a full-text copy from a third-party site. Check it against the publisher's PDF.
 - Ch 6 (selective etching): the author's Google Doc version is older than the master. The master is current.
 - Proof-stage items (article numbers, epub-only refs) are listed per chapter in AUTHOR_ACTION_ITEMS.
@@ -36,5 +36,5 @@ Approved rows are marked `Y — Done <date>` in the Approve column.
 ## Environment (personal environment "اساسيات")
 - Network secret: a Zotero API key with **write** access for `api.zotero.org` (header `Zotero-API-Key`). It is injected by the proxy; scripts should send `proxy-injected` as the value.
 - Allowed hosts: `quintessence-ai.com` and `eutils.ncbi.nlm.nih.gov` (PubMed E-utilities, for bulk reference checks).
-- Build: pandoc is installed. The build script was in the old scratchpad and must be rewritten. It concatenates front matter and Ch 1–27, strips the `*Mon D, YYYY · @…*` date stamps, and inserts an OpenXML page break before Contents, each Part heading, each chapter and the Glossary. Then it runs `pandoc … --toc --toc-depth=1 --resource-path=manuscript`. Check that the structure matches the previous build (`^# ` lines and page breaks).
-- Citation check: for each chapter, expand ranges and check that first appearances run 1..n and match the count of the reference list. The old `citecheck.py` is gone; rewrite it (about 20 lines).
+- Build: pandoc is installed. Run `python3 scripts/build_book.py YYYY-MM`. It concatenates front matter and Ch 1–27, strips the `*Mon D, YYYY · @…*` date stamps, and inserts an OpenXML page break before Contents, each Part heading, each chapter and the Glossary. Then it runs `pandoc … --toc --toc-depth=1 --resource-path=manuscript`. Check that the structure matches the previous build (`^# ` lines and page breaks).
+- Citation check: for each chapter, expand ranges and check that first appearances run 1..n and match the count of the reference list. Run `python3 scripts/citecheck.py manuscript/ch*.md`.

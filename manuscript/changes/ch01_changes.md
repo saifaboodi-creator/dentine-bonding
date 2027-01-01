@@ -144,3 +144,6 @@ No existing reference changed. Ten references inserted at first citation; list r
 | C1 | Major | Evidence, "Why immediate strength misleads" |
 
 The report has no check notes (N-…) for Chapter 1.
+
+## Review 2027-01-01 (consistency with Ch 15)
+(d) Evidence paragraph "Why immediate strength misleads", ref 21 (PMID 37800873): "although only 56% of patients were recalled" → "although only 19 of the 43 patients were examined at 15 years" (full-text counts; approved by the author as Ch 15 finding #16).

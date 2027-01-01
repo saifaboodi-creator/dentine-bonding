@@ -16,7 +16,6 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Ch 5 and Ch 2 clinical boxes: dentin etch now "no longer than recommended (typically 15 s or less)" — a 2026 lab-only review links ≥15 s to incompletely infiltrated hybrid layers; shorten further? Ch 7 (box, "≤ 15 s") and Ch 10 (table) still use the old wording.
 - Ch 20: no reactivation method for an immediately sealed dentin surface is established by the cited evidence (the text now says so; ref 6 found the uncleaned IDS surface bonded better than air abrasion, in vitro). Add a positive protocol if a verified source exists? ("gap-free layer" and Review Q2 "outperforms" were corrected 2026-11-23.)
 - Ch 21: zinc-oxide cement — one review: least residue; another: more bone loss. Reported both, no recommendation (round-3 review 2026-11-23 confirmed both statements match their abstracts; the bone-loss finding is an association).
-- Ch 15: heading says "three classes" of resin cement but the text describes two families.
 - Ch 13: text names three authors of the Van Ende review; the paper has four.
 - Ch 17: the 30-s rinse claim rests only on a case report (ref 4).
 - Ch 25 ref 1: the "repeat restoration cycle" needs a primary source.
@@ -119,11 +118,10 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Proof stage: ref 3 article number (publisher: 26(1):1540); ref 10 still Epub ahead of print.
 - Loop ended after 3 rounds (limit); 14 safe fixes applied.
 
-## Chapter 15 — review loop 2027-01-01 (details and Approve column in `reviews/ch15_review.md`)
-- Major: (#1) clinical box and line 58 offer a self-adhesive cement for any thick or opaque restoration, with no retention condition and no warning that self-cure varies by product — contradicts line 62, ref 8 and Ch 20; (#2) line 88 cites refs 1 and 10 for thin ceramic and opaque zirconia/metal claims they did not test; (#3) glass-ionomer and polycarboxylate said to have "little or no true bond" — contradicts Ch 5, 12, 21 (PMID 10728971); (#4) ref 3 cited for a lower dentin bond but reports the opposite; cite Miotti 2020 (PMID 32101496); (#5) "unproven" understates the inferior survival in ref 8, and Alghauli 2023 (PMID 36566829, already in Ch 1) is omitted; (R3-1) MDP primer advised for all "metal", against Ch 16 and 19 (noble alloys need a sulfur-containing primer).
-- Minor: meta-analysis [7] without its dissenting trial (#6); set pH "near-neutral" for the whole class (#7); co-initiator effect and attribution of refs 4–5 (#8); activators only partly effective (#10); two-step etch-and-rinse adhesives missing from the incompatibility list (#11); bench evidence stated as clinical failure (#12); "longest trial to date" (#14); p = 0.141 between the adhesive arms (#15); 56% recall vs 19 of 43 patients, also in Ch 1 (#16); color-stability advantage unhedged, also in Ch 20 (#17); ref 10, not ref 1, supports thickness (#18); light-cure dual-cure cements wherever light reaches (#19); selective enamel etching missing from box and takeaways (#20); cleaning after try-in, and not desiccating dentin (#22, R3-2); "three classes" heading (#23); figure step count and bond ranking (#24); self-cure as "the only option" without light (R2-1).
-- UNVERIFIED (full text needed): wording credited to refs 2 and 6 (#25); uncited statements on solubility, cytotoxicity, amine color shift and film thickness (#26).
-- Loop ended after 3 rounds (limit); 3 safe fixes applied.
+## Chapter 15 — review loop 2027-01-01 (details in `reviews/ch15_review.md`)
+- **Applied 2027-01-01 (author-approved major and minor):** all Author-decision findings done; 8 references added and the list renumbered 1–19; Ch 1 recall wording aligned.
+- Open: figure p120_407.png needs redrawing ("High bond" for both conventional rows, no uncited ranking); Ch 20 (cure-mode paragraph and clinical box) still gives light-cured cement a color-stability advantage without Ch 15's hedge.
+- UNVERIFIED (full text needed): wording credited to refs 3 and 13 (Ferracane, Manso); which cements Alvarenga (ref 14) compared; uncited statements on solubility, cytotoxicity, amine color shift and film thickness.
 
 ## Chapter 16 — review loop 2026-11-22 (details and Approve column in `reviews/ch16_review.md`)
 - **Applied 2026-11-22 (author-approved critical/major):** both critical items and major (1)–(6), (9) done; new refs May 2022 (PMID 33865557), Bourgi 2023 (PMID 37233396), Matsuda 2010 (PMID 20157664); references renumbered 1–17. Still open: (7) learning objective 6 promises an HF-parameter appraisal the Evidence section does not give (minor in the review); (8) Ch 17 text now agrees with Ch 16; only its figure p138_414.png (leucite ~60 s) needs redrawing (Ch 19 line 46 resolved 2026-11-23).
