@@ -4,7 +4,7 @@ Full detail per chapter: `manuscript/changes/chNN_changes.md` (also combined in 
 
 ## Sources not in PubMed (check manually)
 - Ch 2 ref 5 — Boyde & Bromage, CRC Press 2021 (book chapter; may not support the bonding claim it is cited for).
-- Ch 2 ref 16, Ch 3 ref 4, Ch 12 ref 6 — Schmalz & Arenholt-Bindslev, *Biocompatibility of Dental Materials*, Springer 2009, "Chapter 5": confirm chapter/pages (8 citations in Ch 3).
+- Ch 2 ref 16, Ch 3 ref 4, Ch 12 ref 8 — Schmalz & Arenholt-Bindslev, *Biocompatibility of Dental Materials*, Springer 2009, "Chapter 5": confirm chapter/pages (8 citations in Ch 3).
 - Ch 7 — ISO/TS 11405:2015: confirm current edition; "≥10,000 thermocycles" (ADM guidance) should be checked against the full text.
 - Ch 23 — Reynolds 6–8 MPa benchmark has no citation (Br J Orthod 1975; not in PubMed).
 - Ch 27 — ISO/TS 11405 described but not cited.
@@ -24,52 +24,53 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Ch 27: the book Glossary sits at the end of Ch 27 — move to separate back matter?
 
 ## Chapter 10 — review loop 2026-11-22 (details and Approve column in `reviews/ch10_review.md`)
-- Major: active-application claim cites a review that doesn't cover it and one in-vitro single-mode study (#1); hydrophobic-coat/degree-of-conversion sentence cites refs 12–13 that don't address it, and "permeability" is unsourced (#2, #3); the 36-month RCT is framed as a "clinical cost" of short application but compares two different adhesives (#4); selective etching called "the default" on low-certainty evidence (#5); "best record" for three-step etch-and-rinse contradicts ref 15 (#6).
+- **Applied 2027-01-01 (author-approved):** all 7 major findings. References renumbered.
 - Minor: hydrophobic coat in box but not in the universal protocol (#7); agitation 20 s vs 20–30 s (#8); several uncited claims (#9); "generally" on one study (#10); "10-MDP" implied in all universal adhesives (#11); six vs five fundamentals (#12); "converge" vs table (#13).
 - UNVERIFIED (full text needed): etch times (ref 1), collagen collapse (ref 2), curing-light check (ref 6).
-- Added by Round 2: Major — moisture and "most clinical bond failures trace to one step" claims (line 57, line 55, takeaway 5) conflict with ref 11 (no clinical effect of dentin moisture) (R2 #9). Minor — objective 5 / review question 5 ask what each failure looks like, but the chapter never says (R2 #12); "never rinse and re-wet dentin" is wrong for universal adhesives in etch-and-rinse mode (R2 #15); the intro list at line 23 is a third, different list of fundamentals (R2 #11).
+- Added by Round 2: Minor — objective 5 / review question 5 ask what each failure looks like, but the chapter never says (R2 #12); "never rinse and re-wet dentin" is wrong for universal adhesives in etch-and-rinse mode (R2 #15); the intro list at line 23 is a third, different list of fundamentals (R2 #11).
 - Loop ended after 3 rounds (limit); 2 safe study-type fixes applied. Approve items in `reviews/ch10_review.md`, then `/apply-review 10`.
 
 ## Chapter 11 — review loop 2026-11-22 (details and Approve column in `reviews/ch11_review.md`)
-- Major: (1) clinical box "excavate to firm dentin" for all lesions contradicts ref 1 and the chapter's own text (selective removal to soft dentin in deep lesions); (2) preferring mild self-etch on caries-affected dentin conflicts with refs 6, 11, 12; (3) "10-MDP" for caries-affected dentin appears only in the table and takeaway 3, unsupported; (4) "bur, or better air abrasion" — no comparative source; (5) "etching longer is a far less reliable substitute" is uncited and contradicts Ch 2 / Hamdi 2025 (PMID 40987393) — resolve the cross-chapter conflict; (6) box, takeaways and objective 3 drop ref 8's finding that air abrasion lowered the bond on non-sclerotic dentin ("the reliable remedy" overstates two in-vitro studies).
+- **Applied 2027-01-01 (author-approved):** all 6 major findings; Hamdi 2025 added (PMID 40987393); now agrees with Ch 2 on etching sclerotic dentin. References renumbered 1–17. Optional: the box still offers chlorhexidine as one possible adjunct, while Ch 8 and Ch 26 advise against routine use.
 - Minor: overstated wording for refs 6, 7, 11, 14 ("poorer durability", "especially self-etch", "on sound dentin"); "modest bonding penalty" vs ref 6 "considerably lower"; uncited superlatives ("least reliable bond of any common clinical scenario", "among the most common restorations in older adults"); 10-MDP clause on line 37 uncited (support is ref 9); "often" vs "some" occluded tubules.
 - UNVERIFIED: MMPs/cathepsins "more abundant and more readily activated" in caries-affected dentin [3–5] (Vidal 2014, PMID 24356440, ex vivo, supports "more abundant" only — candidate reference; same sentence in Ch 2); "on sound dentin" for ref 14.
 - Loop ended after 3 rounds (limit); 2 safe study-type fixes applied. Approve items, then `/apply-review 11`.
 
 ## Chapter 13 — review loop 2026-11-22 (details and Approve column in `reviews/ch13_review.md`)
-- Major: (1) Class V C-factor "roughly 1 to 2" (line 32, Review Q2) contradicts the chapter's own definition; in-vitro sources give ≈5 for a box Class V (PMID 21187613) and ≈1.5 V-shaped / ≈4 box (PMID 21912498) — correct and cite; (2) "geometry … matters most of all [1,2]" — Braga [2] says the factors cannot be ranked; (3) silorane "bonded poorly … largely withdrawn" — uncited; (4) postoperative sensitivity "frequently a mechanical consequence" — uncited and at odds with ref 10 (almost no sensitivity with either technique).
-- UNVERIFIED: Ferracane [1] cautionary point on line 78; "stress-relieving modulators"/capping requirement attributed to [5].
+- **Applied 2027-01-01 (author-approved):** all 5 major findings; Alomari 2011 (PMID 21912498) and Bhushan 2010 (PMID 21187613) added. References renumbered 1–14.
+- UNVERIFIED: "stress-relieving modulators"/capping requirement attributed to [5].
 - Minor: "secondary caries, the leading reason" vs Ch 14 (secondary caries and fracture); takeaway "perform equivalently" overstates "no significant difference"; ref 12 framed as questioning the light-cure depth limit; clinical box "peak stress" vs ref 6 (stress at 5 min–24 h); uncited numbers (1.5–3%, 2 mm, 4–5 mm); paragraph break before "Curing protocol"; ref 7 three-letter initials (valid Vancouver, differ from PubMed's field).
 - Book-wide: "post-operative" (21×) vs "postoperative" (16×) — choose one form.
 - Loop ended after 3 rounds (limit); 5 safe fixes applied (citation format, author name, 3 study-type labels).
 
 ## Chapter 12 — review loop 2026-11-22 (details, proposed wording and Approve column in `reviews/ch12_review.md`)
-- **Critical:** "Composite does not bond to MTA" (line 65 and table row) — the chapter's own refs 7 and 8 (in vitro; PMIDs 38273289, 29674824) measured that bond. Proposed wording is recorded in the review file (Round 2).
-- Major: (1) "a delay of days gives the most reliable bond" — ref 7 found 12 min adequate for Biodentine; ref 8 advises ≥2 weeks for MTA; (2) the glass-ionomer overlay called "the dependable approach" runs against ref 7's conclusion (prefer direct composite); (3) indirect capping places a calcium-silicate liner by default — contradicts the clinical box, takeaways and guideline [4] (review Q1 then has two answers); (4) Murray [1] overstated (thermal/chemical/bacterial; inflammation not affected by dentin thickness), study type not named; (5) Cox [2] is a primate study of exposed pulps cited for a lined-vs-unlined claim; (6) "a liner usually degrades the seal" and the Brännström attribution are uncited; (7) "strongly favors" overstates [4,5]; (8) Srirama [9] reports no marginal-integrity data or comparison with conventional margins; Chun [13] does not address gap formation; (9) deep margin elevation "depends entirely on isolation" conflicts with ref 15 (adhesive strategy matters).
+- **Applied 2027-01-01 (author-approved):** the critical and all 10 major findings; Torstenson 1982 added (PMID 6960501). References renumbered 1–17.
 - Minor: clinical box "same-visit base" vs text "delay of days"; ref 7 comparator (glass hybrid) and "regardless of waiting time"; Ricucci "extraction-enriched" caveat; "abandoned" vs "largely"; "total-etch", "un-restorable"; uncited material claims (setting time, TheraCal composition, hypochlorite hemostasis, indirect-capping success).
 - UNVERIFIED: ref 6 (book) and the 1990s adhesive-capping history that rests on it — candidate primary source Hebling 1999, J Endod (PMID 10687527).
 - Loop ended after 3 rounds (limit); 3 safe fixes applied (Pinto, Ricucci, guideline wording).
 
 ## Chapter 14 — review loop 2026-11-22 (details and Approve column in `reviews/ch14_review.md`)
-- **Critical:** "failure is usually a margin problem rather than a bulk-material one" (line 80) — the chapter's own refs 8 and 9 name fracture (a bulk failure) as a main failure mode, and ref 10 says longevity is "influenced by material class".
-- Major: (1) "longevity governed more by the patient and operator than the choice of composite" (line 80, takeaway 7) — ref 10 (ormocers 12.1% failure); (2) repair "extends the serviceable life … as the evidence section discusses" (line 60, takeaway 6) — the evidence section reports no difference vs replacement [12,13]; (3) "isolation … matters most" [4] — Cochrane evidence low certainty; at odds with Ch 9; (4) ref 2 is a systematic review of in-vitro studies of blood and saliva only — crevicular fluid and handpiece oil are not covered, and study type is not named; (5) "nearly all [early failures] … moisture control" — contradicted in the same paragraph; (6) cold sensitivity "mechanical, not inflammatory" — conflicts with Ch 3 and Ch 9 (seal/bacterial problem).
+- **Applied 2027-01-01 (author-approved):** the critical and all 4 major findings. Still open, rated minor in the review file: "nearly all [early failures] are errors of moisture control" is contradicted in the same paragraph.
 - UNVERIFIED: nanoleakage "even where the margin looks intact" and cysteine cathepsins attributed to [3] (PMID 17442386).
 - Minor: "unusually well supported" vs the section's own low-certainty conclusion; ref 12 rates repair evidence high (overall moderate); "the operator, not the bottle" vs ref 10; "total-etch" and "commonest"; uncited time course of sensitivity and "often without anesthesia"; takeaways omit debond and incomplete cure; no pointers to Ch 9 and Ch 25; UK spelling "desensitise" inside figure p110_474 (redraw).
 - Ref 13 year: text 2025 (Oper Dent vol 50 = 2025); PubMed date 2026 Feb — confirm with the journal (also used in Ch 25).
 - Loop ended after 3 rounds (limit); 2 safe fixes applied.
 
 ## Chapter 1 — review loop 2026-11-22 (details and Approve column in `reviews/ch01_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 8 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved critical/major):** all done (see change log). Still open: major (6) etching "works the same way" as cleaning (wetting paragraph) — not applied; the source check had lowered it to minor; say if you want it changed. Summitt chapter now cited as ref 4 (book; place and pages to confirm).
 - Minor: "Strategy, not product" overstates ref 12 (NCCL-only); ref 11 universal-adhesive arms not significantly different (p = 0.141), only 16 of 48 patients examined; resin-tag attribution (Buonocore vs Gwinnett & Matsui in Ch 5); incremental placement vs Ch 13; C-factor undefined; repeated phrases; "Acknowledgement" spelling (no settled book form; the brief itself uses it).
 - Summitt book chapter: now cited as Ch 1 ref 4 — confirm place of publication and pages.
 - Loop ended after 3 rounds (limit); 2 safe fixes applied.
 
 ## Chapter 2 — review loop 2026-11-22 (details and Approve column in `reviews/ch02_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 4 inline conflict tables settled and removed (see change log). The sclerotic-dentin conflict with Ch 11 below is resolved.
 - **Applied 2026-11-22 (author-approved major):** items (2)–(6) done; 5 verified references added. Still open: (1) sclerotic dentin — Ch 2 now follows Hamdi 2025 (SR of in-vitro studies, PMID 40987393: prolonged phosphoric-acid etch, alone or with roughening, may raise bond strength; low-quality evidence), which conflicts with Ch 11 lines 37 and 78 ("etching longer is a far less reliable substitute") — decide when Ch 11 is revised.
 - Minor: 70/20/10 wt% and 96% figures not in the abstracts of refs 1–2; table "~20% collagen" vs text "20% organic matrix"; "crystallite cores" should read "prism cores"; macrotag/microtag terms attributed to a paper without an abstract; uncited etch times; "etching caries-affected dentin harder is counterproductive" vs the Ch 11 meta-analysis (no change); review Q4 vs text; ref 13 aging period; erosion missing from the box; book entries (refs 5, 16) incomplete.
 - Loop ended after 3 rounds (limit); 2 safe fixes applied (refs 15 and 9 wording restored to the abstracts).
 
 ## Chapter 3 — review loop 2026-11-22 (details and Approve column in `reviews/ch03_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 3 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved critical/major):** BPA paragraph, major (1)–(7) and GPDM row done. Still open: GPDM row points to Chapter 4 instead of citing Ch 4 refs 9 and 14 (citing them would renumber all 15 references); sensitivity wording should be checked against Ch 14 item (6).
 - Minor: 1 mm remaining-dentin threshold (book only; Ch 12 says 0.5 mm); calcium hydroxide offered as equal to calcium silicate (Ch 12 prefers calcium silicate); "simplest systems … least durable" vs ref 15 (no clinical difference at 6 years); "suppress" pulp-cell function and "especially TEGDMA" stronger than ref 6; elution "first hours to days" (book only).
 - UNVERIFIED: ref 4 (book) and the claims resting only on it; ref 2 figures (25–50% unreacted; viscosity values) not in the abstract.
@@ -77,6 +78,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Loop ended after 3 rounds (limit); 3 safe fixes applied.
 
 ## Chapter 4 — review loop 2026-11-22 (details and Approve column in `reviews/ch04_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 4 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved critical/major):** nano-layering, "uniquely" (new ref 7, PMID 23768795), zirconia/base metals, "Prefer 10-MDP", GPDM, purity and the Ch 7/8 cross-reference done. References renumbered: proof-stage items below are now ref 16 and ref 19.
 - Minor: "~4-nm periodicity" not in the cited abstracts (ref 12 gives ~3.7 nm); ref 2 does not report nano-layering; ref 18 "improves conversion" overstated; "Most universal adhesives are built around 10-MDP" uncited; Ch 4 vs Ch 18 on the strength of zirconia clinical evidence; "the brand's chemistry"; repeated "at a stroke".
 - UNVERIFIED: ~4-nm figure; spacer-chain hydrolysis claim.
@@ -84,6 +86,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Loop ended after 3 rounds (limit); 1 safe fix applied.
 
 ## Chapter 5 — review loop 2026-11-22 (details and Approve column in `reviews/ch05_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 3 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved major):** items (1)–(7) done; new ref 14 (PMID 18800944). Still open: the box now says "typically 15 s or less", but 15 s itself is in the range ref 8 links to poorer infiltration — shorten? (see Content decisions). References renumbered: proof-stage item below is now ref 19.
 - Minor: "named the hybrid layer [4]" — the term is in ref 6 (proposed fix: cite [4,5] and swap refs 5/6, recorded in the review file); "across sixty years" (≈70 from 1955, 59 from 1967 — wording); "evaporate the solvent fully" vs ref 10 ("nearly impossible"); ref 7 does not state the mild self-etch claim; uncited claims (microtags give most retention; glass-ionomer lower immediate strength; degree of conversion); review question 1 and objective 4.
 - UNVERIFIED: enamel etch "30–40%, 15–30 s" and "roughly doubling the surface area and energy" [5] (no abstract; ref 10 gives 32–37%; the Summitt chapter supports doubling of surface energy only).
@@ -91,6 +94,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Loop ended after 3 rounds (limit); 0 fixes applied.
 
 ## Chapter 6 — review loop 2026-11-22 (details and Approve column in `reviews/ch06_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 3 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved critical/major):** critical and major (1)–(4), (6)–(8) done (crosswalk handled in Ch 1). Major (5) "best long-term clinical record" was a minor finding and is unchanged.
 - Minor: "likewise" joining refs 13 and 14 (ref 14 found no selective-etch retention gain over self-etch); universal adhesives described only as "mild"; network meta-analysis [12] wording slightly broad; "mainstream recommendation / default" stronger than ref 11's "might consider"; uncited dual-cure warning (cross-refer to Ch 15); clinical box "avoid one-step self-etch" vs universal default; ref 11 cited for a rationale it does not cover; brand names (open decision).
 - UNVERIFIED: "little postoperative sensitivity [4,5]"; "explicitly discouraged [1]" / "not a new generation [1]" (ref 1 uses "newest generation"); pH thresholds attributed to ref 2.
@@ -99,14 +103,16 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 
 - **Updated 2026-11-23 (selective enamel etching):** Ma 2023 NMA and two 5-year RCTs (Ñaupari-Villasante 2023, Omoto 2025) added (refs 12, 17, 18). Open: the Google Doc version is older and its suggestions use different numbering — accept/reject there, or treat this master as current; second-brain note on retention is outdated (outside this repo); optional Omoto 2025 point for Ch 11.
 ## Chapter 7 — review loop 2026-11-22 (details and Approve column in `reviews/ch07_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 4 inline conflict tables settled and removed (see change log).
 - **Applied 2026-11-22 (author-approved critical/major):** critical and major (1)–(9) done, carried to Ch 1 ref 10 and Ch 8 lines 82/84; new refs Malacarne 2006 (PMID 16405987) and Vidal 2014 (PMID 24356440). Still open: confirm r = 0.58 (ref 12, Van Meerbeek 2010) against the publisher's PDF — it was read from a third-party copy and is not quoted in the text.
 - Minor: chlorhexidine "transient" attached to ref 13 (stable at 14 months); ref 6 measured permeability, not water uptake; ref 5 clause beyond its abstract; "≤ 15 s" etch rule (linked to Ch 5); enamel-margin advice uncited; "single largest scientific advance"; "Don't"; uncited water-sorption ranking (line 29) and Review Q2 premise; "not from saliva"; add [2] for incomplete polymerization; vague "exaggerating other parts"; line 63 sentence too long (split); "principal biological cause", "self-inflicted", "resin loss exposes more collagen" uncited; "over months to years [1]"; "from the group that did much to establish the model".
 - UNVERIFIED: "≥10,000 thermocycles … 500 cycles of the older ISO protocol" (not in the ref 10 abstract); ISO/TS 11405:2015 edition and content (ref 9); "chiefly MMP-2, -8, and -9".
 - Loop ended after 3 rounds (limit); 9 safe fixes applied.
 
 ## Chapter 8 — review loop 2026-11-22 (details and Approve column in `reviews/ch08_review.md`)
+- **Applied 2027-01-01 (author-approved):** all 4 inline conflict tables settled and removed (see change log). Chlorhexidine now matches Ch 26 (no routine use to prolong the bond).
 - **Applied 2026-11-22 (author-approved major):** items (1)–(9) done; new refs 26–28 (PMIDs 41318227, 42042267, 20006379). Still open: MDPB adhesive's current market status not checked — the text says only that one "has been commercially available [21]".
-- Minor: ethanol-wet "first long-term clinical test" / "the one long-term trial" (earlier trials exist; Ch 26 ref 9, PMID 27107550); Review Q2 and objective "why its benefit fades" assume a clinical CHX benefit ref 4 does not show; chlorhexidine still presented as a reasonable adjunct (box, takeaway) vs ref 4; "first-generation inhibitor"; table "especially in caries-affected dentin" (one in-vitro study, no aging); refs [6,7] cited for EGCG/riboflavin/glutaraldehyde (ref 11 covers them); zirconium-oxynitrate "eliminating the extra chairside time" (30 s vs 15 s); umbrella review's main plasma result omitted; chitosan disagreement between refs 11 and 13; "protease-silencing" labels; optional single-group caveat (PMID 42966425, Ch 26); long sentences at lines 33 and 53.
+- Minor: ethanol-wet "first long-term clinical test" / "the one long-term trial" (earlier trials exist; Ch 26 ref 9, PMID 27107550); chlorhexidine still presented as a reasonable adjunct (box, takeaway) vs ref 4; "first-generation inhibitor"; table "especially in caries-affected dentin" (one in-vitro study, no aging); refs [6,7] cited for EGCG/riboflavin/glutaraldehyde (ref 11 covers them); zirconium-oxynitrate "eliminating the extra chairside time" (30 s vs 15 s); umbrella review's main plasma result omitted; chitosan disagreement between refs 11 and 13; "protease-silencing" labels; optional single-group caveat (PMID 42966425, Ch 26); long sentences at lines 33 and 53.
 - UNVERIFIED (7): CHX chelation of Zn/Ca; CHX "binds only electrostatically … leaches out"; "other inhibitors under study …"; EDC "without becoming part of the structure"; CHX inhibits cysteine cathepsins; cross-linking "can outlast CHX"; polyphenols "inhibit the enzymes".
 - Proof stage: refs 12, 24, 25 still Epub ahead of print; ref 15 article number not in PubMed.
 - Loop ended after 3 rounds; 14 safe fixes applied (incl. ref 7 year 2023 → 2022).
@@ -188,7 +194,7 @@ Ch 3 refs 13, 15; Ch 4 (Karaduman 2026); Ch 5–6 (Aydemir 2026); Ch 4 (Fu 2026)
 - Review loop ended after 3 rounds; 10 safe fixes applied.
 
 ## Chapter 26 — review loop 2026-11-23 (details and Approve column in `reviews/ch26_review.md`)
-- **Applied 2026-11-23 (author-approved major):** chlorhexidine in the box and last takeaway now follows ref 8 (no routine use for bond longevity; possible antimicrobial use in high-caries-risk patients). Still open: Ch 8 box/takeaway call it "a reasonable low-cost adjunct" — align if wanted.
+- **Applied 2026-11-23 (author-approved major):** chlorhexidine in the box and last takeaway now follows ref 8 (no routine use for bond longevity; possible antimicrobial use in high-caries-risk patients). Ch 8 aligned 2027-01-01.
 - Minor: "Reviews … [13]" (single review; ref 14 carries the payload point); figure "four strategies" vs three failure modes; ion-releasing materials favored for high-risk patients vs refs 5, 12; ethanol-wet bonding vs ref 9; microcapsule mechanism wording; "self-healing" used for two things, refs 13–14 are composites; one-study basis for antibacterial fading; "two findings temper this"; "that balance"; silver "finite" vs "persistent"; filler ("honest" ×3, "stated plainly").
 - UNVERIFIED: MDPB primer marketed/available and its deep-dentin indication (ref 3 abstract in vitro only; cf. Ch 8); "recurrent caries is the commonest reason restorations are replaced"; microcapsule size; S-PRG ion list; particle-loading effects; QAM decline mechanism, resistance and MMP inhibition; mineral-reinforced collagen; pH-responsive paragraph; riboflavin "ultraviolet"; MMP activation by acid [1,2]; silver claims; fluoride burst/recharge; cross-linker discoloration; bioactive universal adhesives; light/warmth triggers.
 - Proof stage: ref 14 epub-only.
@@ -207,4 +213,4 @@ Twelve papers added in Ch 6, 8, 9, 10, 11, 12 and 22 (details in each change log
 - Ch 6: in a 36-month RCT a universal adhesive had lower cumulative failure than the three-step etch-and-rinse reference. Does the benchmark wording need a qualifier?
 - Master, ref 73: add that the ormocer's longitudinal advantage was significant only over the high-viscosity flowable.
 - Master, ref 70: "3-second etching … outperformed" applies to immediate bond strength only.
-- Proof stage: Ch 6 refs 29, 30; Ch 8 refs 21, 22, 30, 31; Ch 9 ref 12; Ch 10 ref 16; Ch 11 ref 13; Ch 12 ref 12; Ch 22 refs 11, 12.
+- Proof stage: Ch 6 refs 31, 32; Ch 8 refs 21, 22, 30, 31; Ch 9 ref 12; Ch 10 ref 16; Ch 11 ref 8; Ch 12 ref 3; Ch 22 refs 11, 12.

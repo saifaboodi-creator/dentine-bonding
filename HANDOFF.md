@@ -10,19 +10,18 @@ Read `CLAUDE.md` first. This note records where the work stands so the next sess
 ## Review status by chapter (`reviews/chNN_review.md`)
 Approved rows are marked `Y — Done <date>` in the Approve column.
 - **Ch 1–9, 16–27:** review loop done; the major findings the author approved are applied. Ch 25 had only consistency items applied.
-- **Ch 10–14:** review loop done, but **no findings have been applied yet**. Open major rows: Ch 11 (12), Ch 12 (20), Ch 13 (9), Ch 14 (5). Ch 10 shows none. Next step: `/apply-review NN`. The author has no Y marks, so ask which to apply; every time so far they chose "Critical + major".
+- **Ch 10–14:** review loop done and all approved critical and major findings applied 2027-01-01 (34). Minor and UNVERIFIED rows are still open.
 - **Ch 15:** review loop done and all approved findings (major and minor) applied 2027-01-01.
 - A few rows still count as open majors in Ch 1, 17, 23, 25 and 27. They were deliberately left for the author, or were fixed as SAFE edits without a Done mark. Check each before acting.
 
 ## Quintessence AI (QAI) work
-- **Part I (Ch 1–8):** the author's 49 QAI edits and 77 new references are in the master (2026-11-26). There are **33 inline conflict tables** headed `> **UNVERIFIED — Major/Minor conflict (Cn).**` (9 major, 24 minor), and they show in the built book. When the author decides a conflict, change the text as decided and delete its table. Details are in each chapter's change log, section "QAI update 2026-11-26".
-- Three Minor grades could go either way: Ch 6 C3, Ch 7 C1 and Ch 8 C1.
+- **Part I (Ch 1–8):** the author's 49 QAI edits and 77 new references are in the master (2026-11-26). The 33 inline conflict tables were settled by the author and removed 2027-01-01. Details are in each chapter\'s change log.
 - Also added: Ch 15 (Pfister 2023), Ch 17 (da Silva 2024) and Ch 18 (Gardell 2021, Aziz 2023), from the author's 3-question comparison.
 - Not done: QAI question 3 (bulk-fill vs incremental, Ch 13), because the quota ran out. `output/QUINTESSENCE_QUESTIONS.md` has 17 open questions. This session can't use QAI: the site needs the author's login, and Remote Control from the Mac never offered a folder to cloud sessions.
 
 ## Open items worth knowing
 - `output/AUTHOR_ACTION_ITEMS.md` holds every open decision. Its reference numbers for Ch 1–8 are **out of date**: the QAI renumbering happened after they were written.
-- Ch 8 box/takeaway still calls chlorhexidine "a reasonable low-cost adjunct". Ch 26 was aligned to ref 8 (no routine use for bond longevity). The author was offered a matching change for Ch 8 and hasn't answered.
+- Ch 8 chlorhexidine wording was aligned with Ch 26 on 2027-01-01. The Ch 11 box still lists chlorhexidine as one possible adjunct.
 - Ch 9, 15, 17, 21 and 24 each have a figure that needs redrawing. The captions were corrected; the images were not.
 - The "aged bond strength correlated better with 5-year retention" wording (Ch 1, 7, 8, 27; PMID 20006379) rests on a full-text copy from a third-party site. Check it against the publisher's PDF.
 - Ch 6 (selective etching): the author's Google Doc version is older than the master. The master is current.
